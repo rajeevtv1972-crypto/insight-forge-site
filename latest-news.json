@@ -735,7 +735,8 @@
     "date": "2026-10-09",
     "url": "fall-2026-anime-season-guide-october-lineup.html",
     "image": "image/latest-anime.svg",
-    "alt": "Fall 2026 Anime Season Guide: What to Watch This October"
+    "alt": "Fall 2026 Anime Season Guide: What to Watch This October",
+    "description": "A practical guide to the Fall 2026 anime season, returning favorites and how to build a watchlist."
   },
   {
     "category": "Anime",
@@ -743,7 +744,8 @@
     "date": "2026-10-09",
     "url": "dragon-ball-super-beerus-arc-october-2026-what-to-know.html",
     "image": "image/latest-anime.svg",
-    "alt": "Dragon Ball Super: Beerus Arc — What Fans Should Know"
+    "alt": "Dragon Ball Super: Beerus Arc — What Fans Should Know",
+    "description": "A spoiler-light primer on the Beerus storyline, why it matters and what viewers should revisit before watching."
   },
   {
     "category": "Movies",
@@ -751,7 +753,8 @@
     "date": "2026-10-09",
     "url": "october-2026-streaming-movies-tv-guide.html",
     "image": "image/latest-movies.svg",
-    "alt": "October 2026 Streaming Guide: New Movies and Shows to Track"
+    "alt": "October 2026 Streaming Guide: New Movies and Shows to Track",
+    "description": "A viewer-friendly guide to October’s streaming slate, from returning dramas to new films and documentaries."
   },
   {
     "category": "Movies",
@@ -759,7 +762,8 @@
     "date": "2026-10-09",
     "url": "star-wars-movies-tv-shows-road-to-2027.html",
     "image": "image/latest-movies.svg",
-    "alt": "Star Wars on the Road to 2027: Movies and Series to Watch"
+    "alt": "Star Wars on the Road to 2027: Movies and Series to Watch",
+    "description": "A look at Star Wars projects discussed for 2027 and beyond, separating announced plans from projects still in development."
   },
   {
     "category": "Technology",
@@ -767,7 +771,8 @@
     "date": "2026-10-09",
     "url": "ai-agents-2026-trust-permissions-shopping.html",
     "image": "image/latest-tech.svg",
-    "alt": "AI Agents in 2026: Convenience, Permissions and Trust"
+    "alt": "AI Agents in 2026: Convenience, Permissions and Trust",
+    "description": "AI agents are moving from chat replies toward actions. Here are the benefits, risks and safeguards users should understand."
   },
   {
     "category": "Technology",
@@ -775,7 +780,8 @@
     "date": "2026-10-09",
     "url": "ai-smart-glasses-privacy-everyday-use-2026.html",
     "image": "image/latest-tech.svg",
-    "alt": "AI Smart Glasses in 2026: Useful Assistant or Privacy Headache?"
+    "alt": "AI Smart Glasses in 2026: Useful Assistant or Privacy Headache?",
+    "description": "Smart glasses promise hands-free help, cameras and voice AI, but usefulness depends on comfort, consent and privacy."
   },
   {
     "category": "Space",
@@ -783,7 +789,8 @@
     "date": "2026-10-09",
     "url": "nasa-crew-12-splashdown-iss-science-october-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "NASA Crew-12 Returns to Earth: What the ISS Mission Achieved"
+    "alt": "NASA Crew-12 Returns to Earth: What the ISS Mission Achieved",
+    "description": "NASA’s SpaceX Crew-12 mission returned after months aboard the International Space Station. Here is why the science matters."
   },
   {
     "category": "Space",
@@ -791,7 +798,8 @@
     "date": "2026-10-09",
     "url": "spacex-crs-35-iss-resupply-october-13-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "SpaceX CRS-35: What NASA’s October Station Resupply Will Deliver"
+    "alt": "SpaceX CRS-35: What NASA’s October Station Resupply Will Deliver",
+    "description": "NASA and SpaceX are targeting an October 13 launch for a cargo mission carrying supplies and science investigations to the ISS."
   },
   {
     "category": "Gaming",
@@ -799,7 +807,8 @@
     "date": "2026-10-09",
     "url": "steam-september-2026-record-revenue-pc-gaming.html",
     "image": "image/latest-gaming.svg",
-    "alt": "Steam’s September 2026 Revenue Record: What It Says About PC Gaming"
+    "alt": "Steam’s September 2026 Revenue Record: What It Says About PC Gaming",
+    "description": "Reported record spending on Steam suggests PC gaming demand remains strong despite rising hardware costs."
   },
   {
     "category": "Gaming",
@@ -807,7 +816,8 @@
     "date": "2026-10-09",
     "url": "october-2026-game-release-calendar-what-to-play.html",
     "image": "image/latest-gaming.svg",
-    "alt": "October 2026 Game Release Calendar: Sequels, Horror and Indie Picks"
+    "alt": "October 2026 Game Release Calendar: Sequels, Horror and Indie Picks",
+    "description": "October’s calendar is packed with action, horror, remasters and indie releases. Here is how to plan your backlog."
   },
   {
     "category": "Anime",
@@ -815,7 +825,8 @@
     "date": "2026-09-29",
     "url": "black-clover-season-2-october-3-2026-return.html",
     "image": "image/latest-anime.svg",
-    "alt": "Black Clover Season 2 returns October 3 2026"
+    "alt": "Black Clover Season 2 returns October 3 2026",
+    "description": "Black Clover Season 2 premieres October 3, 2026. Here is what to know about the return, Episode 171, staff, themes and Crunchyroll streaming."
   },
   {
     "category": "Movies",
@@ -823,7 +834,8 @@
     "date": "2026-09-29",
     "url": "september-2026-movie-week-endgame-encore-toy-story-5.html",
     "image": "image/latest-movies.svg",
-    "alt": "September 2026 movie releases and streaming"
+    "alt": "September 2026 movie releases and streaming",
+    "description": "September 2026 is mixing theatrical nostalgia with streaming releases. Here is how Endgame Encore, Toy Story 5 and the latest home releases are shaping movie week."
   },
   {
     "category": "Technology",
@@ -831,7 +843,8 @@
     "date": "2026-09-29",
     "url": "nvidia-open-agent-safety-platform-openshell-sentry-september-2026.html",
     "image": "image/latest-tech.svg",
-    "alt": "NVIDIA Open Agent Safety Platform"
+    "alt": "NVIDIA Open Agent Safety Platform",
+    "description": "NVIDIA's Open Agent Safety Platform adds runtime and hardware controls for autonomous AI agents. Here is how OpenShell and Sentry work."
   },
   {
     "category": "Space",
@@ -839,7 +852,8 @@
     "date": "2026-09-29",
     "url": "nasa-crew-13-october-1-2026-final-countdown.html",
     "image": "image/latest-space.svg",
-    "alt": "NASA Crew-13 October 1 launch mission"
+    "alt": "NASA Crew-13 October 1 launch mission",
+    "description": "NASA's SpaceX Crew-13 mission is targeting October 1, 2026 for launch to the International Space Station. Meet the crew and learn what the mission will do."
   },
   {
     "category": "Gaming",
@@ -847,7 +861,8 @@
     "date": "2026-09-29",
     "url": "minecraft-dungeons-ii-sift-launch-september-29-2026.html",
     "image": "image/latest-gaming.svg",
-    "alt": "Minecraft Dungeons II and the Sift"
+    "alt": "Minecraft Dungeons II and the Sift",
+    "description": "Minecraft Dungeons II launches September 29, 2026 and introduces the Sift, an interconnected world and new gameplay systems."
   },
   {
     "category": "Anime",
@@ -855,7 +870,8 @@
     "date": "2026-09-27",
     "url": "one-piece-anime-2027-return-after-episode-1180.html",
     "image": "image/articles/one-piece-anime-2027-return-after-episode-1180.svg",
-    "alt": "One Piece Anime Ends 2026 Run After Episode 1180: What the 2027 Return Means"
+    "alt": "One Piece Anime Ends 2026 Run After Episode 1180: What the 2027 Return Means",
+    "description": "One Piece has finished its 2026 anime run after Episode 1180 and is set to return in 2027. Here is what the schedule change means for Elbaph."
   },
   {
     "category": "Technology",
@@ -863,7 +879,8 @@
     "date": "2026-09-27",
     "url": "apple-siri-ai-2026-apple-intelligence.html",
     "image": "image/articles/apple-siri-ai-2026-apple-intelligence.svg",
-    "alt": "Apple Siri AI Is Here: What the New Apple Intelligence Update Changes"
+    "alt": "Apple Siri AI Is Here: What the New Apple Intelligence Update Changes",
+    "description": "Apple has begun rolling out Siri AI with personal context, onscreen awareness and systemwide actions across its latest software platforms."
   },
   {
     "category": "Movies",
@@ -871,7 +888,8 @@
     "date": "2026-09-27",
     "url": "netflix-september-29-2026-lego-one-piece-mononoke.html",
     "image": "image/articles/netflix-september-29-2026-lego-one-piece-mononoke.svg",
-    "alt": "Netflix September 29: LEGO ONE PIECE and Mononoke The Movie Arrive"
+    "alt": "Netflix September 29: LEGO ONE PIECE and Mononoke The Movie Arrive",
+    "description": "Netflix adds LEGO ONE PIECE and Mononoke The Movie: Chapter III on September 29, 2026, expanding its anime lineup."
   },
   {
     "category": "Gaming",
@@ -879,7 +897,8 @@
     "date": "2026-09-27",
     "url": "minecraft-sift-new-dimension-2027.html",
     "image": "image/articles/minecraft-sift-new-dimension-2027.svg",
-    "alt": "Minecraft's Sift Dimension Revealed: The New World Coming in 2027"
+    "alt": "Minecraft's Sift Dimension Revealed: The New World Coming in 2027",
+    "description": "Minecraft's Sift is the first new dimension in more than 14 years and will move from Minecraft Dungeons II into the main game in 2027."
   },
   {
     "category": "Space",
@@ -887,7 +906,8 @@
     "date": "2026-09-27",
     "url": "nasa-crew-13-launch-preparations-september-2026.html",
     "image": "image/articles/nasa-crew-13-launch-preparations-september-2026.svg",
-    "alt": "NASA Crew-13: Launch Preparations Enter the Final Stage"
+    "alt": "NASA Crew-13: Launch Preparations Enter the Final Stage",
+    "description": "NASA and SpaceX are moving through final preparations for Crew-13, with the astronauts arriving at Kennedy Space Center ahead of launch."
   },
   {
     "category": "Sports",
@@ -895,7 +915,8 @@
     "date": "2026-09-27",
     "url": "india-west-indies-odi-kohli-gill-centuries-september-27-2026.html",
     "image": "image/articles/india-west-indies-odi-kohli-gill-centuries-september-27-2026.svg",
-    "alt": "India vs West Indies: Kohli and Gill Centuries Lead India to ODI Win"
+    "alt": "India vs West Indies: Kohli and Gill Centuries Lead India to ODI Win",
+    "description": "Virat Kohli and Shubman Gill scored centuries as India chased down West Indies in the first ODI at Thiruvananthapuram on September 27, 2026."
   },
   {
     "title": "Googlebook Arrives for Pre-Order: What Google's Gemini-Centered Laptop Strategy Means",
@@ -953,7 +974,9 @@
     "date": "2026-09-25",
     "url": "minecraft-wilderness-bound-september-2026.html",
     "image": "image/articles/minecraft-wilderness-bound-september-2026.svg",
-    "alt": "Minecraft Wilderness Bound Dappled Forest and abandoned camp editorial artwork"
+    "alt": "Minecraft Wilderness Bound Dappled Forest and abandoned camp editorial artwork",
+    "description": "Minecraft's Wilderness Bound game drop is out in September 2026, adding a Dappled Forest, Poplar trees, abandoned camps, maps and new building details.",
+    "keywords": "Minecraft Wilderness Bound, Minecraft 2026, Dappled Forest, Poplar trees, Minecraft update, abandoned camps, Minecraft Java 26.3"
   },
   {
     "title": "Technoblade: How a Minecraft YouTuber Built a Lasting Legacy",
@@ -961,7 +984,9 @@
     "date": "2026-09-25",
     "url": "technoblade-minecraft-youtube-legacy.html",
     "image": "image/articles/technoblade-minecraft-youtube-legacy.svg",
-    "alt": "Technoblade Minecraft YouTube legacy editorial artwork"
+    "alt": "Technoblade Minecraft YouTube legacy editorial artwork",
+    "description": "A look at Technoblade's Minecraft career, Hypixel roots, major creator moments, final video, and lasting place in gaming culture.",
+    "keywords": "Technoblade, Minecraft YouTuber, Technoblade legacy, Hypixel, Dream SMP, Minecraft Monday, So Long Nerds, gaming creator history"
   },
   {
     "title": "SEKIRO: NO DEFEAT TV Anime Confirmed for January 2027: 8 Episodes and New Footage",
@@ -969,7 +994,8 @@
     "date": "2026-09-25",
     "url": "sekiro-no-defeat-tv-anime-january-2027-eight-episodes.html",
     "image": "image/articles/sekiro-no-defeat-tv-anime-january-2027-eight-episodes.svg",
-    "alt": "SEKIRO: NO DEFEAT TV Anime Confirmed for January 2027: 8 Episodes and New Footage"
+    "alt": "SEKIRO: NO DEFEAT TV Anime Confirmed for January 2027: 8 Episodes and New Footage",
+    "description": "SEKIRO: NO DEFEAT has been confirmed as an eight-episode TV anime for January 2027, with new episodes and additional cuts rebuilding the film story."
   },
   {
     "title": "The Vvaan: Force of the Forrest Releases September 25 — Cast, Story and Folk-Horror Setup",
@@ -977,7 +1003,8 @@
     "date": "2026-09-25",
     "url": "the-vvaan-force-of-the-forrest-release-september-25-2026.html",
     "image": "image/articles/the-vvaan-force-of-the-forrest-release-september-25-2026.svg",
-    "alt": "The Vvaan: Force of the Forrest Releases September 25 — Cast, Story and Folk-Horror Setup"
+    "alt": "The Vvaan: Force of the Forrest Releases September 25 — Cast, Story and Folk-Horror Setup",
+    "description": "Sidharth Malhotra and Tamannaah Bhatia lead The Vvaan: Force of the Forrest, a new Hindi folk-horror mystery releasing in India on September 25, 2026."
   },
   {
     "title": "Google Project Suncatcher: Why Google Wants to Put AI Compute in Space",
@@ -985,7 +1012,8 @@
     "date": "2026-09-25",
     "url": "google-project-suncatcher-ai-data-centers-space-2026.html",
     "image": "image/articles/google-project-suncatcher-ai-data-centers-space-2026.svg",
-    "alt": "Google Project Suncatcher: Why Google Wants to Put AI Compute in Space"
+    "alt": "Google Project Suncatcher: Why Google Wants to Put AI Compute in Space",
+    "description": "Google's Project Suncatcher is preparing to test Tensor Processing Units in orbit, exploring whether solar-powered satellites could eventually host scalable AI compute."
   },
   {
     "title": "NASA and SpaceX Target October 1 for Crew-13: Final Preparations Underway",
@@ -993,7 +1021,8 @@
     "date": "2026-09-25",
     "url": "nasa-crew-13-october-1-2026-launch-preparations.html",
     "image": "image/articles/nasa-crew-13-october-1-2026-launch-preparations.svg",
-    "alt": "NASA and SpaceX Target October 1 for Crew-13: Final Preparations Underway"
+    "alt": "NASA and SpaceX Target October 1 for Crew-13: Final Preparations Underway",
+    "description": "NASA and SpaceX are targeting October 1, 2026 for the earliest launch opportunity of Crew-13 to the International Space Station."
   },
   {
     "title": "ARC Raiders Frozen Trail Update Arrives October 8: New Map Conditions and Content",
@@ -1001,7 +1030,8 @@
     "date": "2026-09-25",
     "url": "arc-raiders-frozen-trail-update-october-8-2026.html",
     "image": "image/articles/arc-raiders-frozen-trail-update-october-8-2026.svg",
-    "alt": "ARC Raiders Frozen Trail Update Arrives October 8: New Map Conditions and Content"
+    "alt": "ARC Raiders Frozen Trail Update Arrives October 8: New Map Conditions and Content",
+    "description": "ARC Raiders' Frozen Trail update arrives October 8, 2026, bringing new content and a colder challenge to the extraction shooter."
   },
   {
     "title": "Avengers: Endgame Encore Explained: Spoilers, What Changed and How Public Opinion Shifted",
@@ -1009,7 +1039,8 @@
     "date": "2026-09-24",
     "url": "avengers-endgame-encore-review-spoilers-public-opinion-2026.html",
     "image": "image/articles/avengers-endgame-encore-review-spoilers-public-opinion-2026.svg",
-    "alt": "Avengers Endgame Encore spoilers and public opinion"
+    "alt": "Avengers Endgame Encore spoilers and public opinion",
+    "description": "Spoiler-heavy breakdown of Avengers: Endgame Encore, including new scenes, visual changes, the Doomsday setup, fan reactions and how public opinion has changed since 2019."
   },
   {
     "title": "MCU Movie Watch Order: Phase One to Avengers: Doomsday",
@@ -1017,7 +1048,8 @@
     "date": "2026-09-24",
     "url": "mcu-movie-watch-order-phase-one-to-avengers-doomsday-2026.html",
     "image": "image/articles/mcu-movie-watch-order-phase-one-to-avengers-doomsday-2026.svg",
-    "alt": "MCU movie watch order to Avengers Doomsday"
+    "alt": "MCU movie watch order to Avengers Doomsday",
+    "description": "The complete MCU movie watch order from Iron Man and Phase One through Avengers: Doomsday, organized phase by phase with the essential movies to catch up before December 18, 2026."
   },
   {
     "title": "Breaking Bad Complete Series Review: Why Critics Still Praise Walter White's Descent",
@@ -1025,7 +1057,8 @@
     "date": "2026-09-24",
     "url": "breaking-bad-complete-series-review-critics-consensus.html",
     "image": "image/articles/breaking-bad-complete-series-review-critics-consensus.svg",
-    "alt": "Breaking Bad complete series review"
+    "alt": "Breaking Bad complete series review",
+    "description": "A complete Breaking Bad review compiling major critic reactions to all five seasons, Walter White, Jesse Pinkman, the writing, performances, morality and the Felina finale."
   },
   {
     "title": "Stranger Things Complete Series Review: What Critics Loved, What Divided Them, and Did the Finale Work?",
@@ -1033,7 +1066,8 @@
     "date": "2026-09-24",
     "url": "stranger-things-complete-series-review-2026.html",
     "image": "image/articles/stranger-things-complete-series-review-2026.svg",
-    "alt": "Stranger Things complete series review"
+    "alt": "Stranger Things complete series review",
+    "description": "A spoiler-aware review of all five Stranger Things seasons, compiling critic consensus from Rotten Tomatoes, Metacritic, The Guardian, Variety, Ars Technica and other major outlets."
   },
   {
     "title": "The Exiled Heavy Knight Part 2 Reveals New Trailer, Visual, Cast and Themes",
@@ -1041,7 +1075,8 @@
     "date": "2026-09-24",
     "url": "the-exiled-heavy-knight-part-2-trailer-fall-2026.html",
     "image": "image/articles/the-exiled-heavy-knight-part-2-trailer-fall-2026.svg",
-    "alt": "The Exiled Heavy Knight Part 2 Reveals New Trailer, Visual, Cast and Themes"
+    "alt": "The Exiled Heavy Knight Part 2 Reveals New Trailer, Visual, Cast and Themes",
+    "description": "The Exiled Heavy Knight Knows How to Game the System Part 2 has revealed a new visual, trailer, four additional cast members and new opening and ending themes for Fall 2026."
   },
   {
     "title": "Toy Story 5 Is Now Streaming on Disney+: What the New Movie Changes",
@@ -1049,7 +1084,8 @@
     "date": "2026-09-24",
     "url": "toy-story-5-disney-plus-streaming-september-23-2026.html",
     "image": "image/articles/toy-story-5-disney-plus-streaming-september-23-2026.svg",
-    "alt": "Toy Story 5 Is Now Streaming on Disney+: What the New Movie Changes"
+    "alt": "Toy Story 5 Is Now Streaming on Disney+: What the New Movie Changes",
+    "description": "Disney and Pixar's Toy Story 5 is now streaming on Disney+ from September 23, 2026. Here are the story, cast, runtime and new Toy-meets-Tech setup."
   },
   {
     "title": "GitHub Copilot Adds Local Sandboxing: What the New Security Controls Change",
@@ -1057,7 +1093,8 @@
     "date": "2026-09-24",
     "url": "github-copilot-local-sandboxing-september-2026.html",
     "image": "image/articles/github-copilot-local-sandboxing-september-2026.svg",
-    "alt": "GitHub Copilot Adds Local Sandboxing: What the New Security Controls Change"
+    "alt": "GitHub Copilot Adds Local Sandboxing: What the New Security Controls Change",
+    "description": "GitHub has introduced local sandboxing in the GitHub Copilot app, adding project-level controls for filesystem access, networking and credentials in public preview."
   },
   {
     "title": "NASA Hubble Reaches 200,000 Orbits While Tracking a Lensed Supernova",
@@ -1065,7 +1102,8 @@
     "date": "2026-09-24",
     "url": "hubble-200000-orbits-lensed-supernova-september-2026.html",
     "image": "image/articles/hubble-200000-orbits-lensed-supernova-september-2026.svg",
-    "alt": "NASA Hubble Reaches 200,000 Orbits While Tracking a Lensed Supernova"
+    "alt": "NASA Hubble Reaches 200,000 Orbits While Tracking a Lensed Supernova",
+    "description": "NASA's Hubble Space Telescope completed its 200,000th orbit on September 19, 2026, while monitoring supernova Athena and the gravitational lens MACS J0417."
   },
   {
     "title": "Silent Hill: Townfall Launches September 24, 2026: Platforms, Story and PS5 Features",
@@ -1073,7 +1111,8 @@
     "date": "2026-09-24",
     "url": "silent-hill-townfall-launches-september-24-2026.html",
     "image": "image/articles/silent-hill-townfall-launches-september-24-2026.svg",
-    "alt": "Silent Hill: Townfall Launches September 24, 2026: Platforms, Story and PS5 Features"
+    "alt": "Silent Hill: Townfall Launches September 24, 2026: Platforms, Story and PS5 Features",
+    "description": "Konami's Silent Hill: Townfall launches September 24, 2026, on PS5, Steam and Epic Games Store, bringing a first-person psychological horror story set on the Scottish island of St. Amelia."
   },
   {
     "title": "Dragon Ball Super: Beerus Premieres October 11, 2026: Trailer, Themes and NYCC Panel",
@@ -1081,7 +1120,8 @@
     "date": "2026-09-23",
     "url": "dragon-ball-super-beerus-october-11-2026-premiere.html",
     "image": "image/articles/dragon-ball-super-beerus-october-11-2026-premiere.svg",
-    "alt": "Dragon Ball Super Beerus anime"
+    "alt": "Dragon Ball Super Beerus anime",
+    "description": "Dragon Ball Super: Beerus premieres in Japan October 11, 2026, with a new Super Surge trailer, opening and ending themes, and a world-premiere screening at New York Comic Con."
   },
   {
     "title": "Heart of the Beast: Brad Pitt Survival Thriller Opens September 25",
@@ -1089,7 +1129,8 @@
     "date": "2026-09-23",
     "url": "heart-of-the-beast-release-review-september-25-2026.html",
     "image": "image/articles/heart-of-the-beast-release-review-september-25-2026.svg",
-    "alt": "Heart of the Beast movie"
+    "alt": "Heart of the Beast movie",
+    "description": "Brad Pitt stars in David Ayer's Heart of the Beast, a survival thriller about a Special Forces veteran and his combat dog stranded in Alaska."
   },
   {
     "title": "Snapdragon 8 Elite Gen 6 Arrives on 2nm: What the New Mobile Chips Change",
@@ -1097,7 +1138,8 @@
     "date": "2026-09-23",
     "url": "snapdragon-8-elite-gen-6-2nm-ai-chips-september-2026.html",
     "image": "image/articles/snapdragon-8-elite-gen-6-2nm-ai-chips-september-2026.svg",
-    "alt": "Snapdragon 8 Elite Gen 6"
+    "alt": "Snapdragon 8 Elite Gen 6",
+    "description": "Qualcomm has launched Snapdragon 8 Elite Extreme Gen 6 and Snapdragon 8 Elite Gen 6 on a 2nm process, adding new AI, gaming, camera and connectivity capabilities."
   },
   {
     "title": "SpaceX Starship Flight 14 Targets September 28 for First Planned Orbital Test",
@@ -1105,7 +1147,8 @@
     "date": "2026-09-23",
     "url": "starship-flight-14-september-28-2026-first-orbital-test.html",
     "image": "image/articles/starship-flight-14-september-28-2026-first-orbital-test.svg",
-    "alt": "Starship Flight 14"
+    "alt": "Starship Flight 14",
+    "description": "SpaceX is targeting September 28, 2026 for Starship Flight 14, a mission designed to attempt the program's first planned trip around Earth and deploy 26 Starlink V3 satellites."
   },
   {
     "title": "BGMI Gully Wars 2026: Registration, Qualifiers and ₹10 Lakh Prize Pool",
@@ -1113,7 +1156,8 @@
     "date": "2026-09-23",
     "url": "bgmi-gully-wars-2026-registration-october.html",
     "image": "image/articles/bgmi-gully-wars-2026-registration-october.svg",
-    "alt": "BGMI Gully Wars"
+    "alt": "BGMI Gully Wars",
+    "description": "KRAFTON India has announced BGMI Gully Wars, an open-for-all 2026 tournament with registration through October 6 and a ₹10 lakh prize pool."
   },
   {
     "title": "BLACK TORCH Ends After 12 Episodes: Creator Shares Season 2 Hopes",
@@ -1121,7 +1165,8 @@
     "date": "2026-09-22",
     "url": "black-torch-12-episode-finale-season-2-hopes-2026.html",
     "image": "image/articles/black-torch-12-episode-finale-season-2-hopes-2026.svg",
-    "alt": "BLACK TORCH anime finale"
+    "alt": "BLACK TORCH anime finale",
+    "description": "BLACK TORCH has finished its 12-episode anime run, adapting its available manga material, while creator Tsuyoshi Takaki has expressed hope for an original continuation."
   },
   {
     "title": "Heart of the Beast: Brad Pitt's Survival Thriller Arrives September 25",
@@ -1129,7 +1174,8 @@
     "date": "2026-09-22",
     "url": "heart-of-the-beast-brad-pitt-release-september-25-2026.html",
     "image": "image/articles/heart-of-the-beast-brad-pitt-release-september-25-2026.svg",
-    "alt": "Heart of the Beast movie"
+    "alt": "Heart of the Beast movie",
+    "description": "Brad Pitt stars in Heart of the Beast, David Ayer's survival thriller about a Special Forces veteran and his combat dog stranded in the Alaskan wilderness."
   },
   {
     "title": "Apple's New Mac mini and Mac Studio Launch September 22 with a Local AI Focus",
@@ -1137,7 +1183,8 @@
     "date": "2026-09-22",
     "url": "apple-new-mac-mini-mac-studio-local-ai-september-2026.html",
     "image": "image/articles/apple-new-mac-mini-mac-studio-local-ai-september-2026.svg",
-    "alt": "Apple Mac mini and Mac Studio local AI"
+    "alt": "Apple Mac mini and Mac Studio local AI",
+    "description": "Apple's refreshed Mac mini and Mac Studio launch September 22, pairing M6, M5 Max and M5 Ultra chips with large-memory configurations aimed at local AI workloads."
   },
   {
     "title": "ISRO and ESA Extend Space Cooperation Through 2032: Human Exploration and Space Weather Added",
@@ -1145,7 +1192,8 @@
     "date": "2026-09-22",
     "url": "isro-esa-space-cooperation-2032-september-2026.html",
     "image": "image/articles/isro-esa-space-cooperation-2032-september-2026.svg",
-    "alt": "ISRO ESA space cooperation"
+    "alt": "ISRO ESA space cooperation",
+    "description": "ISRO and the European Space Agency have extended their cooperation agreement through January 8, 2032, expanding work into space weather, human and robotic exploration and space sustainability."
   },
   {
     "title": "Helldivers 2 Ironclad Democracy Warbond Launches September 22: New Weapons and Armor",
@@ -1153,7 +1201,8 @@
     "date": "2026-09-22",
     "url": "helldivers-2-ironclad-democracy-warbond-september-22-2026.html",
     "image": "image/articles/helldivers-2-ironclad-democracy-warbond-september-22-2026.svg",
-    "alt": "Helldivers 2 Ironclad Democracy Warbond"
+    "alt": "Helldivers 2 Ironclad Democracy Warbond",
+    "description": "Helldivers 2's Ironclad Democracy Warbond launches September 22 with three new weapons, two throwables, two armor sets, boosters and the game's first tank-exclusive cosmetic patterns."
   },
   {
     "title": "Apex Legends x Street Fighter 6 Event Launches September 22: New Modes, Cosmetics and Olympus",
@@ -1161,7 +1210,8 @@
     "date": "2026-09-22",
     "url": "apex-legends-street-fighter-6-event-september-22-2026-latest.html",
     "image": "image/articles/apex-legends-street-fighter-6-event-september-22-2026-latest.svg",
-    "alt": "Apex Legends Street Fighter 6 event"
+    "alt": "Apex Legends Street Fighter 6 event",
+    "description": "Apex Legends begins its Street Fighter 6 crossover event on September 22, bringing Street Fighter-themed cosmetics and a remixed Olympus to the Outlands."
   },
   {
     "title": "NASA's SpaceX Crew-13 Enters Final Preparation for Early October ISS Mission",
@@ -1169,7 +1219,8 @@
     "date": "2026-09-22",
     "url": "nasa-crew-13-early-october-launch-preparations-2026.html",
     "image": "image/articles/nasa-crew-13-early-october-launch-preparations-2026.svg",
-    "alt": "NASA SpaceX Crew-13 ISS mission"
+    "alt": "NASA SpaceX Crew-13 ISS mission",
+    "description": "NASA and SpaceX are preparing Crew-13 for an early October launch to the International Space Station, with the astronauts entering quarantine in September."
   },
   {
     "title": "Alibaba Unveils Zhenwu V900 AI Chip and Plans a 10 Trillion-Parameter Model",
@@ -1177,7 +1228,8 @@
     "date": "2026-09-22",
     "url": "alibaba-zhenwu-v900-ai-chip-10-trillion-model-2026.html",
     "image": "image/articles/alibaba-zhenwu-v900-ai-chip-10-trillion-model-2026.svg",
-    "alt": "Alibaba Zhenwu V900 AI chip"
+    "alt": "Alibaba Zhenwu V900 AI chip",
+    "description": "Alibaba has unveiled its new Zhenwu V900 AI chip and outlined plans for a model with up to 10 trillion parameters as China's AI competition intensifies."
   },
   {
     "title": "Nani's The Paradise Gets an A Certificate After 21 CBFC Changes",
@@ -1185,7 +1237,8 @@
     "date": "2026-09-22",
     "url": "the-paradise-a-certificate-21-changes-september-2026.html",
     "image": "image/articles/the-paradise-a-certificate-21-changes-september-2026.svg",
-    "alt": "Nani The Paradise movie certification"
+    "alt": "Nani The Paradise movie certification",
+    "description": "Nani's The Paradise has received an A certificate from the CBFC after 21 modifications and is scheduled for worldwide theatrical release on September 24, 2026."
   },
   {
     "title": "The Apothecary Diaries Season 3 Starts October 2: What Fans Need to Know",
@@ -1193,7 +1246,8 @@
     "date": "2026-09-22",
     "url": "apothecary-diaries-season-3-october-2-2026-latest.html",
     "image": "image/articles/apothecary-diaries-season-3-october-2-2026-latest.svg",
-    "alt": "The Apothecary Diaries Season 3"
+    "alt": "The Apothecary Diaries Season 3",
+    "description": "The Apothecary Diaries Season 3 begins October 2, 2026, ahead of its December 11 theatrical sequel film. Here are the latest confirmed details from the September 2026 anime festival."
   },
   {
     "title": "Apex Legends Suspends 258 Predator Players in Account-Sharing Enforcement",
@@ -1201,7 +1255,8 @@
     "date": "2026-09-21",
     "url": "apex-legends-predator-account-sharing-suspensions-september-2026.html",
     "image": "image/articles/apex-legends-predator-account-sharing-suspensions-september-2026.svg",
-    "alt": "Apex Legends competitive integrity enforcement"
+    "alt": "Apex Legends competitive integrity enforcement",
+    "description": "Respawn says 258 Apex Predator players received 60-day suspensions after an investigation into account sharing across multiple devices."
   },
   {
     "title": "Apex Legends Marked Midseason Patch: Split 2 Changes Ranked, Legends and Loot",
@@ -1209,7 +1264,8 @@
     "date": "2026-09-21",
     "url": "apex-legends-marked-midseason-patch-september-2026.html",
     "image": "image/articles/apex-legends-marked-midseason-patch-september-2026.svg",
-    "alt": "Apex Legends Marked midseason patch"
+    "alt": "Apex Legends Marked midseason patch",
+    "description": "Apex Legends Season 30: Marked Split 2 brings a new ranked map rotation, Legend balance changes, weapon buffs and expanded anti-cheat enforcement."
   },
   {
     "title": "Apex Legends Marked Split 2 Brings New Anti-Cheat Systems and Ranked Changes",
@@ -1217,7 +1273,8 @@
     "date": "2026-09-21",
     "url": "apex-legends-marked-split-2-anti-cheat-september-2026.html",
     "image": "image/articles/apex-legends-marked-split-2-anti-cheat-september-2026.svg",
-    "alt": "Apex Legends Marked Split 2 update"
+    "alt": "Apex Legends Marked Split 2 update",
+    "description": "Apex Legends Marked Split 2 is live with new ranked maps, Legend and weapon changes, and expanded anti-cheat detection across all platforms."
   },
   {
     "title": "Apex Legends x Street Fighter 6 Event Arrives September 22: What to Expect",
@@ -1225,7 +1282,8 @@
     "date": "2026-09-21",
     "url": "apex-legends-street-fighter-6-event-september-2026.html",
     "image": "image/articles/apex-legends-street-fighter-6-event-september-2026.svg",
-    "alt": "Apex Legends Street Fighter 6 event"
+    "alt": "Apex Legends Street Fighter 6 event",
+    "description": "Apex Legends is crossing over with Street Fighter 6 in a new event launching September 22, bringing themed cosmetics and a remixed Olympus."
   },
   {
     "title": "NASA Finds a 'Once-in-a-Century' New Moon Crater: What the Discovery Reveals",
@@ -1233,7 +1291,8 @@
     "date": "2026-09-21",
     "url": "nasa-moon-once-in-century-crater-2026.html",
     "image": "image/articles/nasa-moon-once-in-century-crater-2026.svg",
-    "alt": "New Moon crater discovered by NASA"
+    "alt": "New Moon crater discovered by NASA",
+    "description": "NASA's Lunar Reconnaissance Orbiter has identified a newly formed 221.9-meter-wide crater on the Moon, offering scientists a rare fresh impact site to study."
   },
   {
     "title": "SpaceX Starship Targets First Orbital Test on September 22: What to Watch",
@@ -1241,7 +1300,8 @@
     "date": "2026-09-21",
     "url": "spacex-starship-first-orbital-test-september-22-2026.html",
     "image": "image/articles/spacex-starship-first-orbital-test-september-22-2026.svg",
-    "alt": "SpaceX Starship first orbital test"
+    "alt": "SpaceX Starship first orbital test",
+    "description": "SpaceX is targeting September 22, 2026 for Starship's first orbital test flight, a major milestone that could test the vehicle's full launch-to-orbit architecture."
   },
   {
     "title": "Resident Evil Reboot Scores Franchise-Best $60 Million Opening Weekend",
@@ -1249,7 +1309,8 @@
     "date": "2026-09-21",
     "url": "resident-evil-2026-franchise-best-opening-box-office.html",
     "image": "image/latest-movies.svg",
-    "alt": "Resident Evil 2026 box office"
+    "alt": "Resident Evil 2026 box office",
+    "description": "Zach Cregger's new Resident Evil opened to an estimated $60 million in North America and $108.3 million worldwide, giving the video-game movie franchise its biggest opening."
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth Trailer Is Here: Brad Pitt Returns to 1977 Hollywood",
@@ -1257,7 +1318,8 @@
     "date": "2026-09-21",
     "url": "further-mis-adventures-cliff-booth-trailer-2026.html",
     "image": "image/latest-movies.svg",
-    "alt": "The Further Mis-Adventures of Cliff Booth trailer"
+    "alt": "The Further Mis-Adventures of Cliff Booth trailer",
+    "description": "Netflix has released the first official trailer for The Further Mis-Adventures of Cliff Booth, starring Brad Pitt and directed by David Fincher from Quentin Tarantino's screenplay."
   },
   {
     "title": "Daemons of the Shadow Realm Season 2 Announced: Teaser, Characters and What Comes Next",
@@ -1265,7 +1327,8 @@
     "date": "2026-09-21",
     "url": "daemons-shadow-realm-season-2-announced-2026.html",
     "image": "image/latest-anime.svg",
-    "alt": "Daemons of the Shadow Realm Season 2"
+    "alt": "Daemons of the Shadow Realm Season 2",
+    "description": "Daemons of the Shadow Realm Season 2 has officially been announced after the first season finale, with a teaser featuring Yuru, Asa and other returning characters."
   },
   {
     "title": "My Hero Academia Ultra Expo Announced for April 2027: Everything We Know",
@@ -1273,7 +1336,8 @@
     "date": "2026-09-21",
     "url": "my-hero-academia-ultra-expo-april-2027.html",
     "image": "image/latest-anime.svg",
-    "alt": "My Hero Academia Ultra Expo 2027"
+    "alt": "My Hero Academia Ultra Expo 2027",
+    "description": "My Hero Academia announces its largest anime event yet, Ultra Expo, set for April 17-18, 2027 at Makuhari Messe as the finale of the 10th anniversary project."
   },
   {
     "title": "Pokémon Horizons Reaches Episode 150 With a Pokémon GO Collaboration",
@@ -1281,7 +1345,8 @@
     "date": "2026-09-19",
     "url": "anime-pokemon-horizons-150th-episode-pokemon-go-collab-2026.html",
     "image": "image/latest-anime.svg",
-    "alt": "Pokémon Horizons 150th episode and Pokémon GO collaboration"
+    "alt": "Pokémon Horizons 150th episode and Pokémon GO collaboration",
+    "description": "Pokémon Horizons marks its 150th episode with a Pokémon GO collaboration, including a special costumed Charmander and a wider in-game event."
   },
   {
     "title": "Best of the Best Arrives on Netflix: What the New Bollywood-Fusion Comedy Is About",
@@ -1289,7 +1354,8 @@
     "date": "2026-09-19",
     "url": "movie-best-of-the-best-netflix-september-2026.html",
     "image": "image/latest-movies.svg",
-    "alt": "Best of the Best Netflix movie"
+    "alt": "Best of the Best Netflix movie",
+    "description": "Best of the Best arrives on Netflix on September 18, 2026, following two friends who join UCLA's competitive Bollywood-fusion dance team."
   },
   {
     "title": "MediaTek Dimensity 9600 Pro Brings 2nm Chips to Flagship Phones",
@@ -1297,7 +1363,8 @@
     "date": "2026-09-19",
     "url": "tech-mediatek-dimensity-9600-pro-2nm-2026.html",
     "image": "image/latest-tech.svg",
-    "alt": "MediaTek Dimensity 9600 Pro 2nm chip"
+    "alt": "MediaTek Dimensity 9600 Pro 2nm chip",
+    "description": "MediaTek has announced the Dimensity 9600 Pro, a flagship smartphone chip built on a 2nm process with a focus on AI, efficiency, gaming and imaging."
   },
   {
     "title": "NASA Awards SpaceX Three More Crew Missions to the International Space Station",
@@ -1305,7 +1372,8 @@
     "date": "2026-09-19",
     "url": "space-spacex-nasa-crew-15-16-17-contract-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "NASA SpaceX ISS crew missions"
+    "alt": "NASA SpaceX ISS crew missions",
+    "description": "NASA has awarded SpaceX three additional ISS crew missions, extending the company's Commercial Crew agreement through 2030."
   },
   {
     "title": "Control Resonant Launches September 24: Story, Combat and What to Expect",
@@ -1313,7 +1381,8 @@
     "date": "2026-09-19",
     "url": "gaming-control-resonant-launch-september-2026.html",
     "image": "image/latest-gaming.svg",
-    "alt": "Control Resonant September 2026 launch"
+    "alt": "Control Resonant September 2026 launch",
+    "description": "Control Resonant launches worldwide on September 24, 2026 for PS5, Xbox Series X|S and PC, expanding Remedy's supernatural universe with Dylan Faden."
   },
   {
     "title": "Jujutsu Kaisen RUMBLE: SURVIVATON Delayed to 2027: What Fans Need to Know",
@@ -1321,7 +1390,8 @@
     "date": "2026-09-18",
     "url": "jujutsu-kaisen-rumble-survivaton-delayed-2027.html",
     "image": "image/latest-anime.svg",
-    "alt": "Jujutsu Kaisen RUMBLE SURVIVATON article"
+    "alt": "Jujutsu Kaisen RUMBLE SURVIVATON article",
+    "description": "Jujutsu Kaisen RUMBLE: SURVIVATON has moved from 2026 to 2027. Here is what changed, what the new trailer shows, platforms, playtest details and what to expect."
   },
   {
     "title": "Resident Evil 2026 Release Day: What the New Movie Changes",
@@ -1329,7 +1399,8 @@
     "date": "2026-09-18",
     "url": "resident-evil-2026-september-release-explained.html",
     "image": "image/latest-movies.svg",
-    "alt": "Resident Evil 2026 movie article"
+    "alt": "Resident Evil 2026 movie article",
+    "description": "Resident Evil is in theaters from September 18, 2026. Explore the new story, cast, approach to the games, horror tone and what makes Zach Cregger's version different."
   },
   {
     "title": "UBTech Opens a Humanoid Robot Factory in China: Why It Matters",
@@ -1337,7 +1408,8 @@
     "date": "2026-09-18",
     "url": "ubtech-humanoid-robot-factory-2026.html",
     "image": "image/latest-tech.svg",
-    "alt": "UBTech humanoid robot factory article"
+    "alt": "UBTech humanoid robot factory article",
+    "description": "UBTech has revealed a humanoid robot factory in China designed to produce 10,000 robots a year. Here is how the factory works and why autonomous manufacturing matters."
   },
   {
     "title": "NASA Roman Space Telescope Wakes Up: Why the First Instrument Activations Matter",
@@ -1345,7 +1417,8 @@
     "date": "2026-09-18",
     "url": "nasa-roman-space-telescope-first-instruments-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "NASA Roman Space Telescope article"
+    "alt": "NASA Roman Space Telescope article",
+    "description": "NASA has activated the Roman Space Telescope's Wide Field Instrument and tested its coronagraph during commissioning. Here's what the milestone means for future astronomy."
   },
   {
     "title": "Tokyo Game Show 2026 Turns 30: What to Watch and Why It Matters",
@@ -1353,7 +1426,8 @@
     "date": "2026-09-18",
     "url": "tokyo-game-show-2026-30th-anniversary.html",
     "image": "image/latest-gaming.svg",
-    "alt": "Tokyo Game Show 2026 article"
+    "alt": "Tokyo Game Show 2026 article",
+    "description": "Tokyo Game Show 2026 is underway from September 17 to 21 as the event celebrates its 30th anniversary. Here's what makes this year's show notable for gamers."
   },
   {
     "title": "ISRO's EOS-05 Completes Final Orbit-Raising Maneuver After September 2026 Launch",
@@ -1361,7 +1435,8 @@
     "date": "2026-09-18",
     "url": "isro-eos-05-orbit-maneuver-september-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "ISRO EOS-05 orbit raising mission"
+    "alt": "ISRO EOS-05 orbit raising mission",
+    "description": "India's EOS-05 Earth-observation mission has completed its planned orbit-raising sequence after launching aboard GSLV-F17 on September 4, 2026."
   },
   {
     "title": "Progress 96 Launches Toward the International Space Station With Nearly Three Tons of Cargo",
@@ -1369,7 +1444,8 @@
     "date": "2026-09-18",
     "url": "progress-96-iss-resupply-mission-september-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "Progress 96 ISS resupply mission"
+    "alt": "Progress 96 ISS resupply mission",
+    "description": "Roscosmos Progress 96 has launched toward the International Space Station carrying about three tons of food, fuel and supplies for the Expedition 75 crew."
   },
   {
     "title": "NASA Activates Roman Space Telescope Instruments During Mission Commissioning",
@@ -1377,7 +1453,8 @@
     "date": "2026-09-18",
     "url": "nasa-roman-space-telescope-instruments-activated-september-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "Nancy Grace Roman Space Telescope commissioning"
+    "alt": "Nancy Grace Roman Space Telescope commissioning",
+    "description": "NASA has activated the Nancy Grace Roman Space Telescope's 300-megapixel Wide Field Instrument and tested its coronagraph as the observatory begins commissioning."
   },
   {
     "title": "NASA Selects SpaceX to Launch StarBurst Gamma-Ray Mission",
@@ -1385,7 +1462,8 @@
     "date": "2026-09-18",
     "url": "nasa-starburst-mission-launch-services-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "NASA StarBurst gamma-ray mission"
+    "alt": "NASA StarBurst gamma-ray mission",
+    "description": "NASA has selected SpaceX to launch the StarBurst small satellite mission, designed to study short gamma-ray bursts and neutron-star mergers."
   },
   {
     "title": "The Beginning After the End Season 2 Review: Expectations vs Reality",
@@ -1393,7 +1471,8 @@
     "date": "2026-09-18",
     "url": "tbate-season-2-review-expectations-reality-2026.html",
     "image": "image/latest-anime.svg",
-    "alt": "The Beginning After the End Season 2 review"
+    "alt": "The Beginning After the End Season 2 review",
+    "description": "The Beginning After the End Season 2 arrived with hopes of growth after a divisive first season. Here is what viewers expected and how the 2026 sequel was received."
   },
   {
     "title": "BLACK TORCH Review: Expectations vs Reality in 2026",
@@ -1401,7 +1480,8 @@
     "date": "2026-09-18",
     "url": "black-torch-review-expectations-reality-2026.html",
     "image": "image/latest-anime.svg",
-    "alt": "BLACK TORCH anime review"
+    "alt": "BLACK TORCH anime review",
+    "description": "BLACK TORCH arrived as a new supernatural ninja anime in Summer 2026. We compare the early hype with how viewers and reviewers responded as the season progressed."
   },
   {
     "title": "Daemons of the Shadow Realm Review: Expectations vs Reality",
@@ -1409,7 +1489,8 @@
     "date": "2026-09-18",
     "url": "daemons-shadow-realm-review-expectations-reality-2026.html",
     "image": "image/latest-anime.svg",
-    "alt": "Daemons of the Shadow Realm anime review"
+    "alt": "Daemons of the Shadow Realm anime review",
+    "description": "Daemons of the Shadow Realm arrived with huge expectations because of Fullmetal Alchemist creator Hiromu Arakawa. See what fans expected and how the 2026 anime has actually performed."
   },
   {
     "title": "Witch Hat Atelier Review: Expectations vs Reality in 2026",
@@ -1417,7 +1498,8 @@
     "date": "2026-09-18",
     "url": "witch-hat-atelier-review-expectations-reality-2026.html",
     "image": "image/latest-anime.svg",
-    "alt": "Witch Hat Atelier anime review"
+    "alt": "Witch Hat Atelier anime review",
+    "description": "Witch Hat Atelier was one of 2026's most anticipated manga adaptations. Here is what fans expected, how the anime performed, and where reactions split."
   },
   {
     "title": "Fire Emblem: Fortune's Weave Launches on Nintendo Switch 2",
@@ -1425,7 +1507,8 @@
     "date": "2026-09-18",
     "url": "fire-emblem-fortunes-weave-launch-2026.html",
     "image": "image/latest-gaming.svg",
-    "alt": "Fire Emblem Fortune's Weave on Nintendo Switch 2"
+    "alt": "Fire Emblem Fortune's Weave on Nintendo Switch 2",
+    "description": "Fire Emblem: Fortune's Weave is now available on Nintendo Switch 2. Explore its four heroes, time-travel story, tactical combat and Heroic Games."
   },
   {
     "title": "Abhishek Sharma's 30-Ball T20I Century: The Record-Breaking Innings Explained",
@@ -1433,7 +1516,8 @@
     "date": "2026-09-18",
     "url": "abhishek-sharma-30-ball-century-2026.html",
     "image": "image/latest-sports.svg",
-    "alt": "Abhishek Sharma 30-ball T20I century"
+    "alt": "Abhishek Sharma 30-ball T20I century",
+    "description": "Abhishek Sharma hit a 30-ball T20I century against Afghanistan in Delhi. Here is how the innings unfolded, which records fell and what the result means."
   },
   {
     "title": "Samsung One UI 9 Rollout Begins: Galaxy AI Features in 2026",
@@ -1441,7 +1525,8 @@
     "date": "2026-09-17",
     "url": "one-ui-9-galaxy-ai-2026.html",
     "image": "image/latest-tech.svg",
-    "alt": "Samsung One UI 9 and Galaxy AI"
+    "alt": "Samsung One UI 9 and Galaxy AI",
+    "description": "Samsung One UI 9 rollout begins in 2026 with Galaxy AI improvements, My FanCam, personalization and new features for Galaxy devices."
   },
   {
     "title": "September Android Drop 2026: Gemini, Guided Vision and Motion Assist Explained",
@@ -1449,7 +1534,8 @@
     "date": "2026-09-17",
     "url": "android-september-drop-gemini-2026.html",
     "image": "image/latest-tech.svg",
-    "alt": "Android September 2026 update"
+    "alt": "Android September 2026 update",
+    "description": "Google's September 2026 Android Drop adds Gemini memory, Guided Vision, Motion Assist and new Google Messages features."
   },
   {
     "title": "SSS-Class Revival Hunter Anime Coming in January 2027: What We Know So Far",
@@ -1457,7 +1543,8 @@
     "date": "2026-09-17",
     "url": "sss-class-revival-hunter-anime-2027.html",
     "image": "image/latest-anime.svg",
-    "alt": "SSS-Class Revival Hunter anime"
+    "alt": "SSS-Class Revival Hunter anime",
+    "description": "SSS-Class Revival Hunter gets an anime adaptation in January 2027 with Crunchyroll streaming and a new production team."
   },
   {
     "title": "Black Clover Season 2 Returns in Fall 2026: Release Date and Streaming",
@@ -1465,7 +1552,8 @@
     "date": "2026-09-17",
     "url": "black-clover-season-2-fall-2026.html",
     "image": "image/latest-anime.svg",
-    "alt": "Black Clover Season 2"
+    "alt": "Black Clover Season 2",
+    "description": "Black Clover Season 2 returns in Fall 2026. Here are the announced release date, streaming details and what to know before watching."
   },
   {
     "title": "September 2026 Movie Watchlist: New Netflix Films and More",
@@ -1473,7 +1561,8 @@
     "date": "2026-09-17",
     "url": "september-2026-movies-netflix.html",
     "image": "image/latest-movies.svg",
-    "alt": "September 2026 movies"
+    "alt": "September 2026 movies",
+    "description": "September 2026 brings new Netflix movies, documentaries and returning favorites. Here is a guide to the month’s film watchlist."
   },
   {
     "title": "Resident Evil 2026 Movie: The New Reinvention Explained",
@@ -1481,7 +1570,8 @@
     "date": "2026-09-17",
     "url": "resident-evil-2026-reinvention.html",
     "image": "image/latest-movies.svg",
-    "alt": "Resident Evil 2026 movie"
+    "alt": "Resident Evil 2026 movie",
+    "description": "Resident Evil returns in 2026 with an original survival-horror story directed by Zach Cregger. Here is what the new movie changes and what we know."
   },
   {
     "title": "NASA Selects Blue Origin for Mars Telecommunications Network",
@@ -1489,7 +1579,8 @@
     "date": "2026-09-17",
     "url": "nasa-mars-telecommunications-network-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "Mars telecommunications network"
+    "alt": "Mars telecommunications network",
+    "description": "NASA has selected Blue Origin to develop a Mars Telecommunications Network worth up to $700 million, improving communications for future Mars missions."
   },
   {
     "title": "NASA Seeks New Moon Surface Technologies for Lunar Infrastructure",
@@ -1497,7 +1588,8 @@
     "date": "2026-09-17",
     "url": "nasa-moon-surface-technologies-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "Lunar surface infrastructure"
+    "alt": "Lunar surface infrastructure",
+    "description": "NASA is seeking technologies for lunar power, oxygen extraction, materials production and other infrastructure needed near the Moon's South Pole."
   },
   {
     "title": "Shape of Dreams Launches on PS5: Co-op Roguelite Explained",
@@ -1505,7 +1597,8 @@
     "date": "2026-09-17",
     "url": "shape-of-dreams-ps5-launch-2026.html",
     "image": "image/latest-gaming.svg",
-    "alt": "Shape of Dreams PS5"
+    "alt": "Shape of Dreams PS5",
+    "description": "Shape of Dreams launches on PS5 on September 17, 2026 with the Starless Path anniversary update and nine playable Travelers."
   },
   {
     "title": "Final Fantasy VII Revelation Hands-On: Vincent, Cid and April 2027",
@@ -1513,7 +1606,8 @@
     "date": "2026-09-17",
     "url": "final-fantasy-vii-revelation-2027.html",
     "image": "image/latest-gaming.svg",
-    "alt": "Final Fantasy VII Revelation"
+    "alt": "Final Fantasy VII Revelation",
+    "description": "Final Fantasy VII Revelation launches April 8, 2027 on PS5. Learn about Vincent, Cid, the FITS System and the latest hands-on details."
   },
   {
     "title": "India EV Charging Infrastructure 2026: New Stations, Fast Chargers and the National Network",
@@ -1521,7 +1615,8 @@
     "date": "2026-09-17",
     "url": "ev-charging-infrastructure-india-2026.html",
     "image": "image/ev-infrastructure-india.svg",
-    "alt": "India EV charging infrastructure 2026"
+    "alt": "India EV charging infrastructure 2026",
+    "description": "India's EV charging infrastructure is expanding in 2026 with new public stations, fast chargers, highway corridors and PM E-DRIVE support."
   },
   {
     "title": "South India EV Charging Network 2026: Karnataka, Telangana and New Intercity Links",
@@ -1529,7 +1624,8 @@
     "date": "2026-09-17",
     "url": "south-india-ev-charging-network-2026.html",
     "image": "image/ev-infrastructure-india.svg",
-    "alt": "South India EV charging network 2026"
+    "alt": "South India EV charging network 2026",
+    "description": "New EV charging infrastructure is connecting Bengaluru, Hyderabad, Vijayawada, Tirupati and other South Indian cities and highways in 2026."
   },
   {
     "title": "India EV Highway Charging 2026: Delhi-Mumbai, Yamuna Expressway, NH-65 and More",
@@ -1537,7 +1633,8 @@
     "date": "2026-09-17",
     "url": "india-ev-highway-charging-corridors-2026.html",
     "image": "image/ev-infrastructure-india.svg",
-    "alt": "India EV highway charging corridors 2026"
+    "alt": "India EV highway charging corridors 2026",
+    "description": "India is adding high-speed EV charging hubs along major highways including Delhi-Mumbai, Yamuna Expressway, NH-65 and Bengaluru-Tirupati routes."
   },
   {
     "title": "iPhone Duo: Apple's First Foldable iPhone Explained",
@@ -1545,7 +1642,8 @@
     "date": "2026-09-17",
     "url": "iphone-duo-foldable-first-look-2026.html",
     "image": "image/iphone-18-duo.svg",
-    "alt": "iPhone Duo foldable article"
+    "alt": "iPhone Duo foldable article",
+    "description": "Apple's iPhone Duo is its first foldable iPhone, with a 7.6-inch inner display, 5.4-inch outer display, A20 Pro and a reimagined iOS 27 experience."
   },
   {
     "title": "iPhone 18 Pro: Camera, A20 Pro and Battery Upgrades Explained",
@@ -1553,7 +1651,8 @@
     "date": "2026-09-17",
     "url": "iphone-18-pro-camera-a20-pro-2026.html",
     "image": "image/iphone-18-duo.svg",
-    "alt": "iPhone 18 Pro article"
+    "alt": "iPhone 18 Pro article",
+    "description": "Apple's iPhone 18 Pro brings variable aperture, the A20 Pro chip, a smaller Dynamic Island and major battery improvements. Here are the key upgrades."
   },
   {
     "title": "Resident Evil (2026): Release Date, Cast & Story Details",
@@ -1561,7 +1660,8 @@
     "date": "2026-09-17",
     "url": "resident-evil-2026-release-cast.html",
     "image": "image/latest-movies.svg",
-    "alt": "Insight Forge Movies"
+    "alt": "Insight Forge Movies",
+    "description": "Resident Evil arrives in cinemas September 18, 2026. Explore the new story, cast, director and what makes this reboot different."
   },
   {
     "title": "Fall 2026 Anime Lineup: Black Clover Season 2, Apothecary Diaries Season 3 & More",
@@ -1569,7 +1669,8 @@
     "date": "2026-09-17",
     "url": "fall-anime-2026-lineup.html",
     "image": "image/latest-anime.svg",
-    "alt": "Insight Forge Anime"
+    "alt": "Insight Forge Anime",
+    "description": "A guide to the Fall 2026 anime lineup, including Black Clover Season 2, The Apothecary Diaries Season 3 and new series arriving this season."
   },
   {
     "title": "Marvel's Wolverine Launches on PS5: Story, Combat & Release Details",
@@ -1577,7 +1678,8 @@
     "date": "2026-09-17",
     "url": "marvels-wolverine-launch-2026.html",
     "image": "image/latest-gaming.svg",
-    "alt": "Insight Forge Gaming"
+    "alt": "Insight Forge Gaming",
+    "description": "Marvel's Wolverine from Insomniac Games is now available on PlayStation 5. Here's what the official launch details say about the story, combat and game structure."
   },
   {
     "title": "NASA Finds a Once-in-a-Century Moon Crater: What Happened?",
@@ -1585,7 +1687,8 @@
     "date": "2026-09-17",
     "url": "nasa-moon-crater-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "Insight Forge Space"
+    "alt": "Insight Forge Space",
+    "description": "NASA's Lunar Reconnaissance Orbiter spotted a fresh Moon crater formed by an impact in 2024. Here's what scientists learned and why it matters for future lunar missions."
   },
   {
     "title": "iPhone 18 Pro Launch in India: Price, Availability & What Changed",
@@ -1593,7 +1696,8 @@
     "date": "2026-09-17",
     "url": "iphone-18-pro-india-2026.html",
     "image": "image/latest-tech.svg",
-    "alt": "Insight Forge Technology"
+    "alt": "Insight Forge Technology",
+    "description": "Apple has unveiled the iPhone 18 Pro and iPhone 18 Pro Max. Here are the key launch details and what Indian buyers need to know."
   },
   {
     "title": "Witch on the Holy Night Anime Movie: January 2027 Release & What We Know",
@@ -1601,7 +1705,8 @@
     "date": "2026-09-17",
     "url": "witch-on-holy-night-anime-movie-2027.html",
     "image": "image/latest-anime.svg",
-    "alt": "Insight Forge Anime"
+    "alt": "Insight Forge Anime",
+    "description": "Witch on the Holy Night is set for a worldwide January 2027 anime movie release. Here is the latest release information and what the adaptation means for fans."
   },
   {
     "title": "Avengers: Endgame Returns to Theaters in September 2026",
@@ -1609,7 +1714,8 @@
     "date": "2026-09-17",
     "url": "avengers-endgame-encore-2026.html",
     "image": "image/latest-movies.svg",
-    "alt": "Insight Forge Movies"
+    "alt": "Insight Forge Movies",
+    "description": "Avengers: Endgame is returning to theaters in September 2026. Here's what the encore release means for MCU fans and what to know before watching."
   },
   {
     "title": "Samsung 2026 Bespoke AI Appliances in India: New Features Explained",
@@ -1617,7 +1723,8 @@
     "date": "2026-09-17",
     "url": "samsung-bespoke-ai-appliances-2026.html",
     "image": "image/latest-tech.svg",
-    "alt": "Insight Forge Technology"
+    "alt": "Insight Forge Technology",
+    "description": "Samsung has launched its 2026 Bespoke AI appliance lineup in India, adding AI Vision, Gemini integration, SmartThings features and more."
   },
   {
     "title": "How NASA Prepares Astronaut Health for Moon and Mars Missions",
@@ -1625,7 +1732,8 @@
     "date": "2026-09-17",
     "url": "nasa-integrated-medical-model-moon-mars-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "Insight Forge Space"
+    "alt": "Insight Forge Space",
+    "description": "NASA's Integrated Medical Model helps planners forecast health risks for long-duration missions to the Moon and Mars. Here's how it works."
   },
   {
     "title": "Zelda 40th Anniversary: Ocarina of Time Returns to Switch 2",
@@ -1633,7 +1741,8 @@
     "date": "2026-09-17",
     "url": "zelda-40th-anniversary-ocarina-of-time-2026.html",
     "image": "image/latest-gaming.svg",
-    "alt": "Insight Forge Gaming"
+    "alt": "Insight Forge Gaming",
+    "description": "Nintendo's Zelda 40th Anniversary Direct revealed Ocarina of Time for Nintendo Switch 2, a new anniversary edition, concerts and more."
   },
   {
     "title": "James Webb Finds a Hidden Giant Planet: Beta Pictoris d Explained",
@@ -1641,7 +1750,8 @@
     "date": "2026-07-15",
     "url": "webb-discovers-beta-pictoris-d-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "Insight Forge Space"
+    "alt": "Insight Forge Space",
+    "description": "NASA's James Webb Space Telescope has revealed Beta Pictoris d, a hidden giant exoplanet detected through the chemical fingerprint of its atmosphere."
   },
   {
     "title": "Webb Reveals Centaurus A Shaped by a Cosmic Collision",
@@ -1649,7 +1759,8 @@
     "date": "2026-07-06",
     "url": "webb-centaurus-a-cosmic-collision-2026.html",
     "image": "image/latest-space.svg",
-    "alt": "Insight Forge Space"
+    "alt": "Insight Forge Space",
+    "description": "NASA's James Webb Space Telescope reveals new infrared details of Centaurus A, a nearby galaxy shaped by a cosmic collision and intense star formation."
   },
   {
     "title": "Avengers: Doomsday Release Date, Trailer and Runtime Update",
@@ -1657,7 +1768,9 @@
     "date": "2026-01-09",
     "url": "avengers-doomsday-runtime-confirmed.html",
     "image": "image/latest-movies.svg",
-    "alt": "Insight Forge Movies"
+    "alt": "Insight Forge Movies",
+    "description": "Avengers: Doomsday opens in India on December 17, 2026. Watch the official final trailer and see what the directors have said about the runtime.",
+    "keywords": "Avengers Doomsday runtime, Avengers Doomsday trailers, Marvel Avengers 2026, Avengers Doomsday movie"
   },
   {
     "title": "NASA Perseverance Rover on Mars: Mission, Discoveries & Why It Matters",
@@ -1665,6 +1778,7 @@
     "date": "2026-01-07",
     "url": "nasa-perseverance-rover-mars.html",
     "image": "image/latest-space.svg",
-    "alt": "Insight Forge Space"
+    "alt": "Insight Forge Space",
+    "description": "A deep 3-page explanation of NASA’s Perseverance rover on Mars — mission goals, technology, discoveries, Ingenuity helicopter, sample return, and the search for life."
   }
 ]

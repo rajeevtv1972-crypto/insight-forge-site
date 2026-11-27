@@ -75,7 +75,7 @@ footer a{color:#d7e4ff;margin:0 8px}
     <a href="automobile.html">Automobile</a>
     <a href="sports.html">Sports</a>
     <a href="latest-news.html">Latest</a>
-    <a href="search.html" aria-current="page">🔍 Search</a>
+    <a href="search.html" aria-current="page" data-search-link="true">🔍 Search</a>
     <a href="about.html">About</a>
   </div>
 </nav>
@@ -98,7 +98,7 @@ footer a{color:#d7e4ff;margin:0 8px}
 
   <section aria-live="polite">
     <div class="search-meta">
-      <div><h2 id="search-heading">Search results</h2><p id="search-summary">Loading the archive…</p></div>
+      <div><h2 id="search-heading">Search results</h2><p id="search-summary" role="status">Loading the archive…</p></div>
     </div>
     <div id="results" class="results"><div class="state">Loading the Insight Forge archive…</div></div>
   </section>
@@ -110,7 +110,7 @@ footer a{color:#d7e4ff;margin:0 8px}
 
 <script>
 (function(){
-  const FEED_URL='latest-news.json?v=3';
+  const FEED_URL='latest-news.json?v=4';
   const CACHE_KEY='insightForgeSearchIndexV1';
   const CACHE_TTL=24*60*60*1000;
   const input=document.getElementById('search-input');
@@ -118,7 +118,8 @@ footer a{color:#d7e4ff;margin:0 8px}
   const results=document.getElementById('results');
   const summary=document.getElementById('search-summary');
   let items=[];
-  let enrichPromise=null;
+  let feedStatus='loading';
+  let latestQuery=new URLSearchParams(location.search).get('q')||'';
 
   function esc(value){
     return String(value==null?'':value)
@@ -149,40 +150,23 @@ footer a{color:#d7e4ff;margin:0 8px}
     }catch(e){return null}
   }
   async function loadFeed(){
-    const cached=cacheRead();
-    if(cached){items=cached;return}
-    const r=await fetch(FEED_URL,{cache:'no-store'});
-    if(!r.ok)throw new Error('Feed unavailable');
-    items=await r.json();
-    items.sort((a,b)=>new Date(b.date)-new Date(a.date));
-    cacheWrite(items);
-  }
-  async function enrichDescriptionsAndKeywords(){
-    if(enrichPromise)return enrichPromise;
-    enrichPromise=(async function(){
-      const queue=items.slice();
-      let cursor=0;
-      async function worker(){
-        while(cursor<queue.length){
-          const item=queue[cursor++];
-          if(item.description!==undefined && item.keywords!==undefined)continue;
-          try{
-            const r=await fetch(item.url,{cache:'force-cache'});
-            if(!r.ok)continue;
-            const html=await r.text();
-            const doc=new DOMParser().parseFromString(html,'text/html');
-            const desc=doc.querySelector('meta[name="description"]');
-            const keys=doc.querySelector('meta[name="keywords"]');
-            item.description=(desc&&desc.content)||item.alt||'';
-            item.keywords=(keys&&keys.content)||'';
-          }catch(e){}
-        }
-      }
-      const workers=Array.from({length:6},()=>worker());
-      await Promise.all(workers);
+    // Use a fresh feed online; retain recently loaded results if temporarily offline.
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),8000);
+    try{
+      const r=await fetch(FEED_URL,{cache:'no-store',signal:controller.signal});
+      if(!r.ok)throw new Error('Feed unavailable');
+      const loaded=await r.json();
+      if(!Array.isArray(loaded))throw new Error('Invalid feed');
+      items=loaded.sort((a,b)=>new Date(b.date)-new Date(a.date));
       cacheWrite(items);
-    })();
-    return enrichPromise;
+      return 'ready';
+    }catch(e){
+      const cached=cacheRead();
+      if(!cached)throw e;
+      items=cached;
+      return 'cached';
+    }finally{clearTimeout(timeout)}
   }
 
   function score(item,q){
@@ -212,13 +196,19 @@ footer a{color:#d7e4ff;margin:0 8px}
 
   function render(q){
     const query=q.trim();
+    if(feedStatus==='loading')return;
+    if(feedStatus==='failed'){
+      summary.textContent='The archive could not be loaded.';
+      results.innerHTML='<div class="state">Search is temporarily unavailable. Please open <a href="latest-news.html">Latest News</a> instead.</div>';
+      return;
+    }
     if(!query){
       summary.textContent='Search the archive by title, category, keyword or description.';
       results.innerHTML='<div class="state">Start with a topic such as <strong>Marvel</strong>, <strong>NASA</strong>, <strong>iPhone</strong> or <strong>Dragon Ball</strong>.</div>';
       return;
     }
     const ranked=items.map(item=>({item,score:score(item,query)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||new Date(b.item.date)-new Date(a.item.date));
-    summary.textContent=ranked.length+' result'+(ranked.length===1?'':'s')+' for “'+query+'”'+(enrichPromise?' · Searching descriptions & keywords':'');
+    summary.textContent=ranked.length+' result'+(ranked.length===1?'':'s')+' for “'+query+'”'+(feedStatus==='cached'?' · Saved archive':'');
 
     if(!ranked.length){
       results.innerHTML='<div class="state">No stories matched “'+esc(query)+'”. Try a broader term or another topic.</div>';
@@ -239,18 +229,15 @@ footer a{color:#d7e4ff;margin:0 8px}
     }).join('');
   }
 
-  async function run(q){
-    input.value=q||'';
+  function run(q){
+    latestQuery=q||'';
+    input.value=latestQuery;
     if(history.replaceState){
       const url=new URL(location.href);
       if(q)url.searchParams.set('q',q);else url.searchParams.delete('q');
       history.replaceState({},'',url);
     }
-    render(q||'');
-    if((q||'').trim()){
-      await enrichDescriptionsAndKeywords();
-      render(q||'');
-    }
+    render(latestQuery);
   }
 
   form.addEventListener('submit',function(e){e.preventDefault();var q=input.value.trim();if(q){try{navigator.sendBeacon('/api/track',new Blob([JSON.stringify({event:'search',url:'/search.html',query:q})],{type:'application/json'}));}catch(err){}}run(q);});
@@ -258,15 +245,16 @@ footer a{color:#d7e4ff;margin:0 8px}
     btn.addEventListener('click',function(){run(btn.dataset.query);});
   });
 
+  // Prefill the link's query immediately. A quick submission before the feed
+  // arrives updates latestQuery, without being overwritten by an earlier URL.
+  run(latestQuery);
   (async function(){
     try{
-      await loadFeed();
-      const q=new URLSearchParams(location.search).get('q')||'';
-      await run(q);
+      feedStatus=await loadFeed();
     }catch(e){
-      summary.textContent='The archive could not be loaded.';
-      results.innerHTML='<div class="state">Search is temporarily unavailable. Please open <a href="latest-news.html">Latest News</a> instead.</div>';
+      feedStatus='failed';
     }
+    render(latestQuery);
   })();
 })();
 </script>
