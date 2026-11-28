@@ -103,7 +103,13 @@ function normalize(value) {
     .trim();
 }
 
+function articlePath(pathname) {
+  return pathname.replace(/^\/+|\/+$/g, '').replace(/\.html$/i, '');
+}
+
 function relatedStories(current, feed, keywords) {
+  const currentUrl = new URL(current.url);
+  const currentPath = articlePath(currentUrl.pathname);
   const currentTerms = new Set(
     normalize((keywords || '') + ' ' + (current?.title || '') + ' ' + (current?.category || ''))
       .split(/\s+/)
@@ -111,7 +117,15 @@ function relatedStories(current, feed, keywords) {
   );
 
   return feed
-    .filter(item => item && item.url && item.url !== current.url)
+    .filter(item => {
+      if (!item?.url) return false;
+      try {
+        const candidate = new URL(item.url, currentUrl.origin + '/');
+        return candidate.origin !== currentUrl.origin || articlePath(candidate.pathname) !== currentPath;
+      } catch {
+        return false;
+      }
+    })
     .map(item => {
       const itemTerms = new Set(
         normalize((item.title || '') + ' ' + (item.category || '') + ' ' + (item.keywords || '') + ' ' + (item.description || '') + ' ' + (item.alt || ''))
@@ -233,9 +247,9 @@ export default {
         const feedResponse = await env.ASSETS.fetch(new Request(new URL('/latest-news.json', request.url)));
         if (feedResponse.ok) {
           const feed = await feedResponse.json();
-          const normalizedPath = pathname.replace(/^\/+|\/+$/g, '').replace(/\.html$/i, '');
+          const normalizedPath = articlePath(pathname);
           const item = Array.isArray(feed) ? feed.find(entry =>
-            entry && String(entry.url || '').replace(/^\/+|\/+$/g, '').replace(/\.html$/i, '') === normalizedPath
+            entry && articlePath(String(entry.url || '')) === normalizedPath
           ) : null;
 
           if (item) {
