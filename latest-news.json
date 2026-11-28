@@ -1,6 +1,76 @@
 [
   {
     "category": "Movies",
+    "title": "IFFI Goa 2026 winners: Aquí takes the top prize, Rishab Shetty wins acting award",
+    "date": "2026-11-29",
+    "url": "iffi-goa-2026-winners-aqui-kantara.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "The Golden Peacock went to Tiago Guedes’ Aquí. Here are selected film, acting and streaming awards from the 57th IFFI in Goa.",
+    "keywords": "IFFI Goa 2026, Aquí, Tiago Guedes, Golden Peacock, Rishab Shetty, Kantara Chapter 1",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Qatar Grand Prix 2026: F1 race start time and where to watch in India",
+    "date": "2026-11-29",
+    "url": "qatar-grand-prix-2026-race-time-india.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Sunday’s Formula 1 race starts at 9:30 p.m. IST. See how to find the FanCode race stream, what qualifying showed and why tyres matter at Lusail.",
+    "keywords": "F1, Formula 1, Qatar Grand Prix 2026, India, race time IST, FanCode, Lusail, George Russell, provisional starting grid",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
+    "title": "Spice and Wolf Season 2: Japan’s January window and what India still needs to confirm",
+    "date": "2026-11-29",
+    "url": "spice-and-wolf-season-2-january-2027-india.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The newer Spice and Wolf adaptation returns in January 2027 on Japanese TV. Here is which first season to watch and what to check before counting on an India stream.",
+    "keywords": "Spice and Wolf, Merchant Meets the Wise Wolf, Season 2, January 2027 anime, Holo, Kraft Lawrence, Crunchyroll, India",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Epic’s free games this week: Bread & Fred on PC and A Tiny Sticker Tale on Android",
+    "date": "2026-11-29",
+    "url": "epic-free-games-bread-fred-tiny-sticker-tale-december-2026.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Epic lists a Windows co-op platformer and an Android solo puzzle game at no charge until December 3 at 9:30 p.m. IST.",
+    "keywords": "Epic Games Store, free games, Bread and Fred, Bread & Fred, A Tiny Sticker Tale, December 2026, Android India, Windows local co-op",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "How to send photos from Android to iPhone using Quick Share",
+    "date": "2026-11-29",
+    "url": "quick-share-android-to-iphone-airdrop-qr-guide.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Try a direct AirDrop transfer if your Android device supports it, or use Quick Share’s internet-backed QR download.",
+    "keywords": "Android, iPhone, Quick Share, AirDrop, QR code, Pixel 10, Galaxy S26, photos, file transfer",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "BepiColombo is in Mercury orbit. What happens when its two orbiters split?",
+    "date": "2026-11-29",
+    "url": "bepicolombo-mercury-orbit-separation-2026.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "ESA and JAXA confirmed a stable Mercury orbit after an interrupted burn. The next big milestone is separating the two science orbiters.",
+    "keywords": "BepiColombo, Mercury orbit, ESA, JAXA, Mio, Mercury Planetary Orbiter, orbit insertion, December 2026",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "How to check whether a Bharat NCAP rating covers your exact car variant",
+    "date": "2026-11-29",
+    "url": "bharat-ncap-check-car-variant-rating.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Use the latest crash-test fact sheet to verify the trim, engine, gearbox and any VIN cutoff. The Verna and XUV 3XO show what to look for.",
+    "keywords": "Bharat NCAP, car safety rating India, Hyundai Verna, Mahindra XUV 3XO, CNG, VIN, crash test, vehicle variant",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Movies",
     "title": "Why We Are All Strangers closed IFFI Goa 2026",
     "date": "2026-11-28",
     "url": "iffi-goa-2026-we-are-all-strangers-closing-film.html",
