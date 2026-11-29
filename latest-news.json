@@ -1,5 +1,75 @@
 [
   {
+    "category": "Sports",
+    "title": "Jurel hits 88 as New Zealand lead by 243: Christchurch Day 3 recap",
+    "date": "2026-11-29",
+    "url": "india-new-zealand-christchurch-test-day-3-recap-day-4-2026.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "New Zealand closed on 133/3 after Dhruv Jurel lifted India to 246. Day 4 is scheduled for 3:30 a.m. IST on November 30.",
+    "keywords": "India vs New Zealand, Christchurch Test, Dhruv Jurel, Day 3 stumps, Day 4 IST, Hagley Oval",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Honda ALPHA premieres in India December 2: What we know about charging",
+    "date": "2026-11-29",
+    "url": "honda-alpha-india-premiere-december-2-charging-network-2026.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Honda plans to let ALPHA owners find, start and pay for public charging across supported stations from four operators.",
+    "keywords": "Honda ALPHA, Honda electric SUV, Honda Connect, India EV charging, Honda ALPHA December 2, Tata Power, Jio-bp",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Anime",
+    "title": "Doraemon’s Steam-Powered Time Machine adds five voices ahead of March release",
+    "date": "2026-11-29",
+    "url": "doraemon-steam-powered-time-machine-cast-japan-release-2027.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Meet three of the new Japanese voices and find out what the March 5, 2027 date means for viewers outside Japan.",
+    "keywords": "Doraemon movie 2027, Nobita, Steam-Powered Time Machine, Doraemon Japan release, Japanese voice cast, Toho",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Devi Mahathme in Bengaluru: December 4 listing and how to check shows",
+    "date": "2026-11-29",
+    "url": "devi-mahathme-bengaluru-release-showtimes-december-2026.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "BookMyShow lists a December 4 date for the Kannada 2D film. Here is how to tell when individual Bengaluru screenings are bookable.",
+    "keywords": "Devi Mahathme, Kannada movie, Bengaluru showtimes, December 4 2026, Nagaraj Somayaji, Rangayana Raghu",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "TWIN FLAMES brings the Savitri–Satyavan story to Steam co-op",
+    "date": "2026-11-29",
+    "url": "twin-flames-savitri-satyavan-steam-coop-demo.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Try the free demo, compare local and remote co-op, and see how one Steam copy can be shared through Remote Play Together.",
+    "keywords": "TWIN FLAMES, Rudrac Games, Savitri and Satyavan, Steam co-op, free demo, Remote Play Together",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "How to mirror and record your Android phone over USB on Windows",
+    "date": "2026-11-29",
+    "url": "scrcpy-android-usb-mirror-record-windows.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use scrcpy to make a private 20-second test recording over USB before you add OBS or go live.",
+    "keywords": "scrcpy, Android USB mirroring, Windows phone recording, Android audio forwarding, OBS",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How to claim a pixel from NASA’s Roman telescope and see its first images in India",
+    "date": "2026-11-29",
+    "url": "nasa-roman-adopt-a-pixel-first-images-india.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "NASA plans to unveil Roman’s first images on December 8 at 2 a.m. IST. The Adopt a Pixel project gives participants a numbered certificate.",
+    "keywords": "Nancy Grace Roman Space Telescope, NASA Adopt a Pixel, Roman first images India, Hubble, L2",
+    "image": "image/latest-space.svg"
+  },
+  {
     "category": "Movies",
     "title": "IFFI Goa 2026 winners: Aquí takes the top prize, Rishab Shetty wins acting award",
     "date": "2026-11-29",
