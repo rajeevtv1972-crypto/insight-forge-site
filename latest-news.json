@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Anime Frontier’s December premieres are not streaming dates",
+    "date": "2026-11-30",
+    "url": "anime-frontier-2026-screenings-not-streaming-dates.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Crunchyroll’s Fort Worth screenings include Magic Knight Rayearth and Shangri-La Frontier. Here is how to tell a convention preview from an online release.",
+    "keywords": "Anime Frontier 2026, Crunchyroll, Magic Knight Rayearth, Shangri-La Frontier season 3, Fate Rewinder, December premieres",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Mast Mahila Mandali brings a smartphone-shot documentary to Bengaluru",
+    "date": "2026-11-30",
+    "url": "mast-mahila-mandali-bengaluru-bic-screening-december-2026.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "The free December 5 programme in Domlur pairs the Marathi and Hindi documentary with a conversation. An RSVP is not a guaranteed seat.",
+    "keywords": "Mast Mahila Mandali, Cool Ladies Club, Bangalore International Centre, Domlur, documentary, Bengaluru Jatre",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Free up Windows 11 space without losing downloads or offline files",
+    "date": "2026-11-30",
+    "url": "windows-11-storage-sense-keep-downloads-offline-files.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Start with Cleanup recommendations, then check what Storage Sense is allowed to remove from Downloads, the Recycle Bin and OneDrive.",
+    "keywords": "Windows 11, Storage Sense, Cleanup recommendations, C drive, Downloads, OneDrive offline files",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "A free Bengaluru talk uses falling blocks to explain quantum measurement",
+    "date": "2026-11-30",
+    "url": "science-gallery-bengaluru-quantum-tetris-december-2026.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "A December 5 Science Gallery talk starts from a Tetris-inspired prototype. The main QUANTUM exhibition is a separate walk-in option.",
+    "keywords": "Science Gallery Bengaluru, Tetris at the Gate of Fate, quantum superposition, measurement, Bengaluru Jatre, December 5",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Minecraft Dungeons II’s December 1 update: what is free and what is paid",
+    "date": "2026-11-30",
+    "url": "minecraft-dungeons-ii-humblers-awaken-free-trials-december-2026.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "You do not need the new expansion for Brave Haven’s rotating trial dungeons. Here is what Mojang has announced for base-game owners.",
+    "keywords": "Minecraft Dungeons II, The Humblers Awaken, Brave Haven, December 1, free update, Snow Golem cape",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "BESCOM’s three EV routes: charging sites, operators and drivers",
+    "date": "2026-11-30",
+    "url": "bescom-karnataka-ev-charging-landowner-portal-pm-e-drive.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A Karnataka landowner can propose a site, a qualified operator can read the programme rules, and drivers have a separate app for BESCOM stations.",
+    "keywords": "BESCOM, Karnataka EV charging, land aggregator, charge point operator, PM E-DRIVE, EV Mithra",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "F1 Abu Dhabi Grand Prix 2026: qualifying and race times in India",
+    "date": "2026-11-30",
+    "url": "f1-abu-dhabi-grand-prix-december-2026-india-time.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The December 6 finale starts at 6:30 p.m. IST. The drivers’ title is settled, but McLaren and Red Bull enter level in the fight for third.",
+    "keywords": "F1 Abu Dhabi Grand Prix 2026, India times, Yas Marina, F1 qualifying, constructors standings, Qatar Grand Prix",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Pokémon Horizons: Liko and Roy’s next adventure is planned for October 2027 in Japan",
     "date": "2026-11-30",
     "url": "pokemon-horizons-liko-roy-october-2027-japan-anniversary-show.html",
