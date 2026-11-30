@@ -112,6 +112,8 @@ footer a{color:#d7e4ff;margin:0 8px}
 (function(){
   const FEED_URL='latest-news.json?v=4';
   const CACHE_KEY='insightForgeSearchIndexV1';
+  const ARCHIVE_URL='search-archive.json?v=1';
+  const ARCHIVE_KEY='insightForgeHistoricalSearchV1';
   const CACHE_TTL=24*60*60*1000;
   const input=document.getElementById('search-input');
   const form=document.getElementById('search-form');
@@ -119,6 +121,7 @@ footer a{color:#d7e4ff;margin:0 8px}
   const summary=document.getElementById('search-summary');
   let items=[];
   let feedStatus='loading';
+  let dataNotice='';
   let latestQuery=new URLSearchParams(location.search).get('q')||'';
 
   function esc(value){
@@ -137,37 +140,47 @@ footer a{color:#d7e4ff;margin:0 8px}
     const d=new Date(String(value)+'T00:00:00');
     return isNaN(d)?String(value||''):d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
   }
-  function cacheWrite(data){
-    try{localStorage.setItem(CACHE_KEY,JSON.stringify({savedAt:Date.now(),items:data}));}catch(e){}
+  function cacheWrite(key,data){
+    try{localStorage.setItem(key,JSON.stringify({savedAt:Date.now(),items:data}));}catch(e){}
   }
-  function cacheRead(){
+  function cacheRead(key){
     try{
-      const raw=localStorage.getItem(CACHE_KEY);
+      const raw=localStorage.getItem(key);
       if(!raw)return null;
       const obj=JSON.parse(raw);
       if(!obj || !Array.isArray(obj.items) || Date.now()-obj.savedAt>CACHE_TTL)return null;
       return obj.items;
     }catch(e){return null}
   }
-  async function loadFeed(){
-    // Use a fresh feed online; retain recently loaded results if temporarily offline.
+  async function loadIndex(url,key){
     const controller=new AbortController();
     const timeout=setTimeout(()=>controller.abort(),8000);
     try{
-      const r=await fetch(FEED_URL,{cache:'no-store',signal:controller.signal});
-      if(!r.ok)throw new Error('Feed unavailable');
+      const r=await fetch(url,{cache:'no-store',signal:controller.signal});
+      if(!r.ok)throw new Error('Index unavailable');
       const loaded=await r.json();
-      if(!Array.isArray(loaded))throw new Error('Invalid feed');
-      items=loaded.sort((a,b)=>new Date(b.date)-new Date(a.date));
-      cacheWrite(items);
-      return 'ready';
+      if(!Array.isArray(loaded))throw new Error('Invalid index');
+      cacheWrite(key,loaded);
+      return {items:loaded,status:'ready'};
     }catch(e){
-      const cached=cacheRead();
-      if(!cached)throw e;
-      items=cached;
-      return 'cached';
+      const cached=cacheRead(key);
+      return cached ? {items:cached,status:'cached'} : {items:[],status:'failed'};
     }finally{clearTimeout(timeout)}
   }
+  function combineIndexes(latest,archive){
+    const byPath=new Map();
+    for(const row of [...latest,...archive]){
+      if(!row||!row.title||!row.url)continue;
+      try{
+        const u=new URL(row.url,location.origin);
+        if(u.origin!==location.origin)continue;
+        const path=u.pathname.replace(/\/$/,'').replace(/\.html$/i,'');
+        if(path&&!byPath.has(path))byPath.set(path,row);
+      }catch(e){}
+    }
+    return [...byPath.values()].sort((a,b)=>dateValue(b.date)-dateValue(a.date));
+  }
+  function dateValue(date){return Date.parse(date)||0;}
 
   function score(item,q){
     const query=norm(q);
@@ -203,15 +216,15 @@ footer a{color:#d7e4ff;margin:0 8px}
       return;
     }
     if(!query){
-      summary.textContent='Search the archive by title, category, keyword or description.';
+      summary.textContent='Search the archive by title, category, keyword or description.'+dataNotice;
       results.innerHTML='<div class="state">Start with a topic such as <strong>Marvel</strong>, <strong>NASA</strong>, <strong>iPhone</strong> or <strong>Dragon Ball</strong>.</div>';
       return;
     }
-    const ranked=items.map(item=>({item,score:score(item,query)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||new Date(b.item.date)-new Date(a.item.date));
-    summary.textContent=ranked.length+' result'+(ranked.length===1?'':'s')+' for “'+query+'”'+(feedStatus==='cached'?' · Saved archive':'');
+    const ranked=items.map(item=>({item,score:score(item,query)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||dateValue(b.item.date)-dateValue(a.item.date));
+    summary.textContent=ranked.length+' result'+(ranked.length===1?'':'s')+' for “'+query+'”'+dataNotice;
 
     if(!ranked.length){
-      results.innerHTML='<div class="state">No stories matched “'+esc(query)+'”. Try a broader term or another topic.</div>';
+      results.innerHTML='<div class="state">'+(feedStatus==='partial'?'No matches in the available part of the archive. Try again later.':'No stories matched “'+esc(query)+'”. Try a broader term or another topic.')+'</div>';
       return;
     }
     results.innerHTML=ranked.map(x=>{
@@ -220,7 +233,7 @@ footer a{color:#d7e4ff;margin:0 8px}
       return '<article class="result-card">'+
         '<a href="'+esc(item.url)+'" data-search-result="true" data-search-query="'+esc(query)+'" aria-label="'+esc(item.title)+'"><img class="result-image" src="'+esc(item.image)+'" alt="'+esc(item.alt||item.title)+'" loading="lazy" decoding="async"></a>'+
         '<div class="result-body">'+
-          '<div class="result-top"><span class="result-cat">'+esc(item.category)+'</span><time class="result-date" datetime="'+esc(item.date)+'">'+esc(dateLabel(item.date))+'</time></div>'+
+          '<div class="result-top"><span class="result-cat">'+esc(item.category)+'</span>'+(item.date?'<time class="result-date" datetime="'+esc(item.date)+'">'+esc(dateLabel(item.date))+'</time>':'')+'</div>'+
           '<h3 class="result-title"><a data-search-result="true" data-search-query="'+esc(query)+'" href="'+esc(item.url)+'">'+esc(item.title)+'</a></h3>'+
           '<p class="result-desc">'+esc(desc)+'</p>'+
           '<a class="result-link" data-search-result="true" data-search-query="'+esc(query)+'" href="'+esc(item.url)+'">Read story →</a>'+
@@ -249,10 +262,15 @@ footer a{color:#d7e4ff;margin:0 8px}
   // arrives updates latestQuery, without being overwritten by an earlier URL.
   run(latestQuery);
   (async function(){
-    try{
-      feedStatus=await loadFeed();
-    }catch(e){
-      feedStatus='failed';
+    const [latest,archive]=await Promise.all([loadIndex(FEED_URL,CACHE_KEY),loadIndex(ARCHIVE_URL,ARCHIVE_KEY)]);
+    items=combineIndexes(latest.items,archive.items);
+    if(latest.status==='failed'&&archive.status==='failed')feedStatus='failed';
+    else if(latest.status==='failed'||archive.status==='failed'){
+      feedStatus='partial';
+      dataNotice=latest.status==='failed'?' · Recent stories unavailable':' · Older stories unavailable';
+    }else{
+      feedStatus='ready';
+      if(latest.status==='cached'||archive.status==='cached')dataNotice=' · Saved archive';
     }
     render(latestQuery);
   })();
