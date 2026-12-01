@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "How to check if a specific anime episode has a Hindi dub",
+    "date": "2026-12-01",
+    "url": "check-hindi-dub-season-episode-crunchyroll.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Use the show listing to find possible languages, then check the exact episode before making plans around a Hindi dub.",
+    "keywords": "Crunchyroll Hindi dub, anime language audio, Hindi dubbed anime India",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Netflix films offline: a download checklist before you travel",
+    "date": "2026-12-01",
+    "url": "netflix-offline-film-download-travel-checklist.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Check the actual movie, device, storage and expiry before setting off somewhere with patchy internet.",
+    "keywords": "Netflix offline movies, download expiry, travel offline Android",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Check your BitLocker recovery key before sending a Windows laptop for repair",
+    "date": "2026-12-01",
+    "url": "bitlocker-recovery-key-check-before-repair-windows.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Find the right 48-digit recovery key before you need it, and learn what the recovery screen’s Key ID is for.",
+    "keywords": "Windows 11 BitLocker recovery key, Lenovo laptop repair, encryption key ID",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Mars looks green in NASA’s ultraviolet nightglow images",
+    "date": "2026-12-01",
+    "url": "mars-ultraviolet-nightglow-maven-what-colors-mean.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The colours map otherwise invisible light and help scientists trace how air moves on Mars after sunset.",
+    "keywords": "MAVEN Mars nightglow, NASA ultraviolet false color, Martian atmosphere",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to play a local co-op Steam game online with one copy",
+    "date": "2026-12-01",
+    "url": "steam-remote-play-together-one-copy-coop-guide.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use Steam Remote Play Together to invite a friend, set up their controller and troubleshoot a laggy first session.",
+    "keywords": "Steam Remote Play Together, local coop online one copy, Steam controller co-op",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "DigiLocker or mParivahan: which driving documents should you show?",
+    "date": "2026-12-01",
+    "url": "digilocker-mparivahan-driving-licence-rc-india.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "In India, fetch the issued driving licence and RC before leaving. A photo you upload yourself is not the same thing.",
+    "keywords": "DigiLocker driving licence, mParivahan RC, digital vehicle documents India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "India vs New Zealand at Christchurch: what the final scorecard shows",
+    "date": "2026-12-01",
+    "url": "christchurch-test-december-2026-india-new-zealand-final-scorecard.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Read the completed second-Test scorecard, the two unbeaten Indian fifties and the World Test Championship points awarded.",
+    "keywords": "Christchurch Test result December 2026, India New Zealand final scorecard, World Test Championship",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Witch Watch Season 2 is planned for 2027: what to watch first",
     "date": "2026-12-01",
     "url": "witch-watch-season-2-2027-season-one-catch-up.html",
