@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "How to check an anime’s next episode on Crunchyroll’s release calendar",
+    "date": "2026-12-02",
+    "url": "crunchyroll-release-calendar-india-local-episode-time.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Use Crunchyroll’s web calendar to find the exact episode, then confirm its time and availability from your own account in India.",
+    "keywords": "Crunchyroll release calendar, anime simulcast, episode schedule, India, IST",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Quiet dialogue on Netflix? Try the stereo track first",
+    "date": "2026-12-02",
+    "url": "netflix-quiet-dialogue-tv-try-stereo-audio.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A quick same-scene test helps you tell whether quiet dialogue is tied to the 5.1 track or to your TV’s audio setup.",
+    "keywords": "Netflix quiet dialogue, stereo, 5.1, TV speakers, soundbar",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "New monitor stuck at 60 Hz? Check these Windows 11 settings",
+    "date": "2026-12-02",
+    "url": "windows-11-refresh-rate-resolution-drr-checklist.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Confirm the active display, resolution and refresh rate before blaming the GPU or replacing the cable.",
+    "keywords": "Windows 11, 60 Hz, 144 Hz, monitor, Dynamic Refresh Rate, VRR",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "See more lunar craters with binoculars: look along the shadow line",
+    "date": "2026-12-02",
+    "url": "moon-binoculars-terminator-craters-first-quarter.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Skip the full-Moon wait. Use the boundary between lunar day and night to make ridges and crater rims easier to spot.",
+    "keywords": "Moon binoculars, lunar terminator, first quarter, craters, observing",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Install a Steam game on a second PC without downloading it all again",
+    "date": "2026-12-02",
+    "url": "steam-local-game-transfer-two-pcs-home-network.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Valve’s local transfer copies eligible installed files over your home network. Here’s how to check if Steam is really using it.",
+    "keywords": "Steam local game transfer, two PCs, LAN, Steam Deck, game download",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What tyre pressure should you use? Read the car’s label first",
+    "date": "2026-12-02",
+    "url": "car-cold-tyre-pressure-door-label-india.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Before a road trip, match your car’s cold tyre-pressure label to its load and wheels instead of copying a generic PSI number.",
+    "keywords": "cold tyre pressure, door pillar label, car tyre maintenance, India, PSI",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Net run rate explained: why getting bowled out early can hurt",
+    "date": "2026-12-02",
+    "url": "cricket-net-run-rate-all-out-overs-explained.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A worked scorecard shows how net run rate treats an early dismissal differently from a successful early chase.",
+    "keywords": "net run rate, NRR, cricket, overs, ICC, all out",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "How to check if a specific anime episode has a Hindi dub",
     "date": "2026-12-01",
     "url": "check-hindi-dub-season-episode-crunchyroll.html",
