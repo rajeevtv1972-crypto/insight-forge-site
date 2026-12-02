@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Where to find Studio Ghibli’s official film stills and what to look for",
+    "date": "2026-12-02",
+    "url": "studio-ghibli-official-film-stills-anime-composition.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Compare a few frames to see how scale, colour and framing guide your eye. Ghibli’s own catalogue is a good place to start.",
+    "keywords": "Studio Ghibli, anime stills, Howl’s Moving Castle, animation composition, film frames",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What U, UA 7+, UA 13+, UA 16+ and A mean at Indian cinemas",
+    "date": "2026-12-02",
+    "url": "cbfc-ua-7-13-16-india-cinema-ratings-explained.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A quick guide to CBFC cinema certificates and what to check before taking a child to a screening.",
+    "keywords": "CBFC, India cinema, film certification, UA 7+, UA 13+, UA 16+, A certificate",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Restore an older file in Windows 11 without overwriting today’s copy",
+    "date": "2026-12-02",
+    "url": "windows-11-file-history-restore-without-overwriting.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Set up File History on a separate drive, then recover an older version to a different folder.",
+    "keywords": "Windows 11 File History, previous versions, restore to, local backup",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How Chandrayaan-2 uses three views to measure lunar terrain",
+    "date": "2026-12-02",
+    "url": "chandrayaan-2-tmc-2-moon-crater-height-mapping.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "ISRO’s terrain camera looks ahead, straight down and back. Comparing the views turns a flat image into a map of crater heights.",
+    "keywords": "ISRO, Chandrayaan-2, TMC-2, lunar topography, crater, DEM, Peary crater",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Steam Families: when one game copy is enough and when you need two",
+    "date": "2026-12-02",
+    "url": "steam-families-one-copy-same-game-two-pcs.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Two household members can play different shared games at once. Playing the same title at the same time is a different test.",
+    "keywords": "Steam Families, Valve, family sharing, concurrent play, game copies, household",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Before a highway trip, check your FASTag status as well as the balance",
+    "date": "2026-12-02",
+    "url": "fastag-balance-vs-tag-status-before-highway-trip.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A funded FASTag can still be unusable. Check the tag attached to your car and keep the issuer’s support details handy.",
+    "keywords": "FASTag, IHMCL, NPCI, NETC, tag status, issuer balance, toll",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a wide on a free hit gives the batter another free hit",
+    "date": "2026-12-02",
+    "url": "cricket-t20i-free-hit-no-ball-wide-explained.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A simple three-delivery example explains the extra run, the repeated free hit and when a batter can still be out.",
+    "keywords": "cricket, ICC, T20I, free hit, no ball, wide, legal delivery, run out",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "MANGA Plus First Read Free: what you can read once without paying",
     "date": "2026-12-02",
     "url": "manga-plus-first-read-free-app-english-guide.html",
