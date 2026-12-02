@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "MANGA Plus First Read Free: what you can read once without paying",
+    "date": "2026-12-02",
+    "url": "manga-plus-first-read-free-app-english-guide.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Check whether a chapter is eligible before opening it. Shueisha’s app offer does not cover every series or every reread.",
+    "keywords": "MANGA Plus, Shueisha, First Read Free, manga, English simulpub",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "IMAX 1.90 vs 1.43: how to check what your screening will show",
+    "date": "2026-12-02",
+    "url": "imax-190-143-aspect-ratio-screen-format-guide.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A taller picture depends on both the film’s release and the auditorium. Here is what to look for before choosing a show.",
+    "keywords": "IMAX, 1.90:1, 1.43:1, aspect ratio, cinema, screening",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Record a short Windows app clip with Xbox Game Bar",
+    "date": "2026-12-02",
+    "url": "windows-game-bar-record-app-shortcut-captures.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use the built-in keyboard shortcut to capture a bug or game moment, then find and check the MP4 before sharing.",
+    "keywords": "Windows 11, Xbox Game Bar, screen recording, Win Alt R, Captures",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How to spot the ISS over Bengaluru and Hyderabad on December 3",
+    "date": "2026-12-02",
+    "url": "iss-sighting-bengaluru-hyderabad-december-3-2026-ist.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Look northwest shortly after 6:35 p.m. IST for Thursday’s evening ISS pass. The station is forecast to climb especially high over Hyderabad.",
+    "keywords": "ISS, International Space Station, Bengaluru, Hyderabad, December 3 2026, IST, observing",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Steam game crashing or missing textures? Verify the files before reinstalling",
+    "date": "2026-12-02",
+    "url": "steam-verify-game-files-before-reinstall-guide.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use Steam’s built-in integrity check when installed game files may be damaged, then retest the same scene.",
+    "keywords": "Steam, verify integrity, installed files, game crash, textures, troubleshooting",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Buying a Bajaj spare part? Confirm the part number before you travel",
+    "date": "2026-12-02",
+    "url": "bajaj-genuine-spares-locator-confirm-part-number-india.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Use Bajaj’s official locator to find a parts seller, then verify fit and stock for your exact motorcycle.",
+    "keywords": "Bajaj genuine parts, dealer locator, Discover, spare parts, India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "What is an F1 undercut? Watch the gap after both pit stops",
+    "date": "2026-12-02",
+    "url": "formula-1-undercut-pit-stop-timing-explained.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "See how an earlier stop can move a car ahead without an on-track pass, and why fresh tyres do not guarantee it.",
+    "keywords": "F1, undercut, pit stop, tyres, race strategy, Formula 1",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "How to check an anime’s next episode on Crunchyroll’s release calendar",
     "date": "2026-12-02",
     "url": "crunchyroll-release-calendar-india-local-episode-time.html",
