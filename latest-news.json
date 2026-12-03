@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Can you start with Fullmetal Alchemist: Brotherhood?",
+    "date": "2026-12-04",
+    "url": "fullmetal-alchemist-brotherhood-start-manga-volume-one.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Yes. Check the full title and start with episode one, or start Hiromu Arakawa’s manga at volume one.",
+    "keywords": "Fullmetal Alchemist, Brotherhood, anime watch order, Hiromu Arakawa, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Where to find a movie you already bought in the Apple TV app",
+    "date": "2026-12-04",
+    "url": "apple-tv-app-purchased-movie-library-vs-subscription.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Check Library and the Apple Account used for the purchase before paying for the same movie again.",
+    "keywords": "Apple TV app, movie purchases, Library, redownload films, India",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Set up Windows Storage Sense without clearing Downloads",
+    "date": "2026-12-04",
+    "url": "windows-storage-sense-keep-downloads-never-delete.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Keep Downloads set to Never, then decide separately how Windows should handle the Recycle Bin and temporary files.",
+    "keywords": "Windows 11, Storage Sense, Downloads, Recycle Bin, disk space",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Find a Hubble image taken on your birthday’s month and day",
+    "date": "2026-12-04",
+    "url": "nasa-hubble-birthday-image-month-day-year-guide.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "NASA’s tool asks for day and month. Read the year and caption to see when Hubble actually made the observation.",
+    "keywords": "NASA, Hubble birthday, telescope image, astronomy, birthday photo",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Strange Antiquities is free on Epic in India until December 10",
+    "date": "2026-12-04",
+    "url": "strange-antiquities-free-epic-games-india-december-2026.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "The Windows puzzle game showed ₹0 in Epic’s India catalogue. Check the checkout total before the 9:30 p.m. IST cutoff.",
+    "keywords": "Strange Antiquities, Epic Games Store, free PC game, December 10, India, Windows",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "How to check whether a used Maruti Suzuki is in a recall",
+    "date": "2026-12-04",
+    "url": "maruti-suzuki-recall-used-car-chassis-number-check.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Use the exact chassis number and ask an authorised workshop whether any campaign work is still outstanding.",
+    "keywords": "Maruti Suzuki recall, used car, chassis number, VIN, service campaign, India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "DLS par score vs revised target: how to read a rain-hit ODI",
+    "date": "2026-12-04",
+    "url": "odi-cricket-dls-par-score-vs-revised-target.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A revised target tells you what wins if play resumes. The par score matters if the chase can’t resume.",
+    "keywords": "cricket, ODI, DLS, Duckworth Lewis Stern, par score, revised target",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Which Satoshi Kon film should you watch first?",
     "date": "2026-12-03",
     "url": "satoshi-kon-anime-which-film-to-watch-first.html",
