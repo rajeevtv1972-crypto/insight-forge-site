@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Where to start The Witch from Mercury if you’ve never watched Gundam",
+    "date": "2026-12-03",
+    "url": "gundam-witch-from-mercury-prologue-watch-order.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Start with the separately listed Prologue, then Episode 1. Here’s what the two openings set up without spoiling the plot.",
+    "keywords": "Gundam, The Witch from Mercury, Prologue, Episode 1, Ad Stella, anime watch order",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Dolby Cinema vs Dolby Atmos: what the ticket label tells you",
+    "date": "2026-12-03",
+    "url": "dolby-cinema-vs-dolby-atmos-india-showtime.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "An Atmos label tells you about sound. Here’s what to check if you also want the Dolby Cinema picture format.",
+    "keywords": "Dolby Cinema, Dolby Atmos, Dolby Vision, India cinemas, showtime, ticket",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "How to add a visible signature to a PDF in Firefox",
+    "date": "2026-12-03",
+    "url": "firefox-pdf-signature-annotation-save-copy.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use Firefox’s PDF viewer to place a signature, save a separate copy and check what the recipient will see.",
+    "keywords": "Firefox PDF viewer, PDF signature annotation, save copy, Mozilla",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "What Perseverance’s microphones let us hear on Mars",
+    "date": "2026-12-03",
+    "url": "perseverance-mars-sounds-wind-wheels-supercam.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Start with NASA’s wind, driving and SuperCam recordings, then compare them with its simulation of how Earth sounds change on Mars.",
+    "keywords": "Perseverance, NASA, sounds of Mars, SuperCam, Mars atmosphere, sound speed",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Xbox Play Anywhere: how to check if one purchase works on console and PC",
+    "date": "2026-12-03",
+    "url": "xbox-play-anywhere-digital-license-cloud-saves-pc-console.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Look for the Play Anywhere badge on the exact digital edition before assuming your game and save will carry over.",
+    "keywords": "Xbox Play Anywhere, PC, console, digital games, cloud saves, Xbox India",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Ather 450 Apex regen can feel weaker after charging",
+    "date": "2026-12-03",
+    "url": "ather-450-apex-regen-magic-twist-battery-charge.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A high battery charge can limit energy recovery. The Apex manual treats ordinary regen and Magic Twist as separate features.",
+    "keywords": "Ather 450 Apex, regenerative braking, Magic Twist, full battery, electric scooter",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Can you be offside from a throw-in? Three exceptions in football",
+    "date": "2026-12-03",
+    "url": "football-offside-direct-throw-in-goal-kick-corner.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A player can receive the ball directly from a throw-in, goal kick or corner without an offside offence. The next teammate’s touch is a new decision.",
+    "keywords": "football, offside, IFAB Law 11, throw-in, goal kick, corner kick",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Where to find Studio Ghibli’s official film stills and what to look for",
     "date": "2026-12-02",
     "url": "studio-ghibli-official-film-stills-anime-composition.html",
