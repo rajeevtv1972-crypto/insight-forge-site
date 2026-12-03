@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Which Satoshi Kon film should you watch first?",
+    "date": "2026-12-03",
+    "url": "satoshi-kon-anime-which-film-to-watch-first.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Start with Tokyo Godfathers for a December watch, Perfect Blue for psychological suspense, or Paprika for a plunge into dreams.",
+    "keywords": "Satoshi Kon, Tokyo Godfathers, Perfect Blue, Paprika, anime films",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "The 99th Oscars: eligible, shortlisted and nominated mean different things",
+    "date": "2026-12-03",
+    "url": "99th-oscars-eligibility-shortlist-nominations-explained.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "The Academy releases its shortlists on December 15 and nominations on January 21. Here’s how to read the announcements.",
+    "keywords": "99th Oscars, Academy Awards, Oscar shortlist, Oscar nominations, International Feature, December 15",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Copy text from a Windows screenshot without retyping it",
+    "date": "2026-12-03",
+    "url": "windows-snipping-tool-copy-text-screenshot-ocr.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use Text actions to grab a sentence or error code, and check the result before pasting it into a form.",
+    "keywords": "Windows 11, Snipping Tool, Text actions, screenshot OCR, copy text",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "December 5 dawn: find the Moon, Venus and Spica from India",
+    "date": "2026-12-03",
+    "url": "december-5-moon-venus-spica-dawn-india-2026.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Look east before sunrise on Saturday for a crescent Moon and a bright planet. You can also look on Friday, December 4.",
+    "keywords": "December 5 2026, Venus, crescent Moon, Spica, India, early morning sky",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to test an Epic Games title before taking your laptop offline",
+    "date": "2026-12-03",
+    "url": "epic-games-launcher-offline-mode-test-installed-games.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Check whether your exact installed game starts without a connection before you leave for a trip.",
+    "keywords": "Epic Games Launcher, offline mode, single-player, installed games, PC gaming",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "How to read the manufacture date on a car tyre",
+    "date": "2026-12-03",
+    "url": "read-car-tyre-manufacture-date-four-digit-code.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Find the four-digit week-and-year code and check all four tyres. Use it as one clue when inspecting a car or buying a replacement.",
+    "keywords": "tyre manufacture date, tyre sidewall, TIN, DOT, used car, tyre week and year",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Test cricket’s follow-on: what a 200-run lead lets a captain do",
+    "date": "2026-12-03",
+    "url": "test-cricket-follow-on-200-run-lead-explained.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "See how the follow-on changes the batting order, why it’s optional, and how an innings win appears on the scorecard.",
+    "keywords": "Test cricket, follow-on, 200-run lead, innings win, ICC playing conditions",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Where to start The Witch from Mercury if you’ve never watched Gundam",
     "date": "2026-12-03",
     "url": "gundam-witch-from-mercury-prologue-watch-order.html",
