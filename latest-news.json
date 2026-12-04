@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "How to read your first manga volume without losing your place",
+    "date": "2026-12-05",
+    "url": "manga-right-to-left-first-volume-reading-guide.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Start at the right-hand page and follow the panel order. A simple practice spread makes the switch easier.",
+    "keywords": "manga reading order, right to left, manga panels, VIZ",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Is a movie included with Prime Video or an extra charge?",
+    "date": "2026-12-05",
+    "url": "prime-video-movies-included-rent-buy-add-on.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Read the film’s own page to tell what Prime covers, what a rental buys, and when the viewing window ends.",
+    "keywords": "Prime Video, India streaming, film rentals, included with Prime, add-on subscriptions",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Find something you copied earlier with Windows + V",
+    "date": "2026-12-05",
+    "url": "windows-clipboard-history-win-v-local-no-sync.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Turn on clipboard history, reuse copied snippets and keep device sync off if you only need the local list.",
+    "keywords": "Windows 11, Windows 10, clipboard history, Win V, local clipboard",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why the Moon appears to rock in NASA’s time-lapse",
+    "date": "2026-12-05",
+    "url": "moon-libration-nasa-animation-near-side.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Track the edge of the lunar disk to see libration, a change in viewing angle distinct from the Moon’s phases.",
+    "keywords": "lunar libration, NASA Moon animation, Moon phases, lunar near side",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "What to check before resolving a Steam Cloud save conflict",
+    "date": "2026-12-05",
+    "url": "steam-cloud-conflict-save-check-before-choosing.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "If Steam offers different local and cloud saves, use your last play session to decide which copy to keep.",
+    "keywords": "Steam Cloud, save conflict, Valve support, local game saves, Steam Deck",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Check your car’s temporary spare before a road trip",
+    "date": "2026-12-05",
+    "url": "temporary-spare-wheel-space-saver-owner-manual.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Know what’s in the boot and find its limits in the owner’s manual before you need roadside help.",
+    "keywords": "space-saver spare, temporary spare tyre, owner manual, Indian cars, roadside assistance",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a tennis tie-break can continue past seven points",
+    "date": "2026-12-05",
+    "url": "tennis-tiebreak-seven-points-two-clear-serve-order.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Count the two-point margin and follow the one-serve-then-two rhythm to read the score as it happens.",
+    "keywords": "tennis tie-break, ITF rules, seven points, serve order, 10-point tiebreak",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Can you watch SPY × FAMILY CODE: White before the series?",
     "date": "2026-12-04",
     "url": "spy-family-code-white-movie-before-tv-anime.html",
