@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Can you watch SPY × FAMILY CODE: White before the series?",
+    "date": "2026-12-04",
+    "url": "spy-family-code-white-movie-before-tv-anime.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The film tells an original story. Here’s the setup to know before you join the Forgers, without plot spoilers.",
+    "keywords": "SPY x FAMILY, CODE White, anime movie, Forger family, standalone",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What is a Digital Cinema Package, and what does a theatre do with it?",
+    "date": "2026-12-04",
+    "url": "digital-cinema-package-dcp-picture-sound-subtitles.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A DCP carries the pieces a cinema needs to play a film. The ticket still tells you which language and presentation you booked.",
+    "keywords": "DCP, Digital Cinema Package, cinema projection, movie subtitles, film exhibition",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Keep one window on top in Windows with PowerToys",
+    "date": "2026-12-04",
+    "url": "windows-powertoys-always-on-top-pin-window.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Pin a reference, calculator or checklist while working in another app, then toggle it off with the same shortcut.",
+    "keywords": "Windows, PowerToys, Always On Top, Win Ctrl T, pin window",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "What one light-day means for a radio signal from Voyager 1",
+    "date": "2026-12-04",
+    "url": "voyager-one-light-day-radio-delay-nasa-eyes.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "NASA’s interactive lets you compare the real signal speed with a sped-up view. Here’s why a reply takes about twice as long.",
+    "keywords": "Voyager 1, light-day, radio signal delay, NASA Eyes, Deep Space Network",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Steam Deck’s Verified and Playable badges: what to check before buying",
+    "date": "2026-12-04",
+    "url": "steam-deck-verified-playable-badges-what-to-check.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Open the compatibility notes for the exact game. Playable can mean a manual adjustment, and Unknown means Valve hasn’t checked it yet.",
+    "keywords": "Steam Deck, Deck Verified, Playable, Steam compatibility, PC games",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Ather 450 Apex Park Assist: check direction before twisting the throttle",
+    "date": "2026-12-04",
+    "url": "ather-450-apex-park-assist-reverse-forward-button.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "The Apex guide separates low-speed Park Assist from cruise control. Start stationary and practise in a clear, level space.",
+    "keywords": "Ather 450 Apex, Park Assist, reverse mode, electric scooter, owner guide",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Badminton doubles: which side serves at 6–5?",
+    "date": "2026-12-04",
+    "url": "badminton-doubles-serve-right-left-court-score.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Use the serving team’s score, then track whether the same player keeps serving or the other team takes over.",
+    "keywords": "badminton doubles, serving court, right left, score, BWF rules",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Can you start with Fullmetal Alchemist: Brotherhood?",
     "date": "2026-12-04",
     "url": "fullmetal-alchemist-brotherhood-start-manga-volume-one.html",
