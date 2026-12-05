@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "PUI PUI Molcar: the stop-motion craft behind the guinea-pig cars",
+    "date": "2026-12-05",
+    "url": "pui-pui-molcar-stop-motion-felt-guinea-pigs.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Look closely at the felt puppets, real squeaks and handmade scenery in the first season.",
+    "keywords": "PUI PUI Molcar, Tomoki Misato, stop motion, anime puppets",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Digitised or restored? What those labels mean for an old Indian film",
+    "date": "2026-12-05",
+    "url": "indian-film-archive-digitisation-restoration-nfhm.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A scan and a restoration aren’t the same thing. India’s National Film Heritage Mission treats both as separate jobs.",
+    "keywords": "NFAI, NFDC, National Film Heritage Mission, film restoration, digitisation",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "How to show the real file extension in Windows 11",
+    "date": "2026-12-05",
+    "url": "windows-11-show-file-extensions-file-explorer.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Turn on one File Explorer setting to spot the difference between a PDF, a Word file and a misleading double extension.",
+    "keywords": "Windows 11, File Explorer, file name extensions, file types",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Geminids 2026: when to look from India on December 14",
+    "date": "2026-12-05",
+    "url": "geminids-2026-india-december-14-night-ist.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The forecast peak is at 7:30 p.m. IST. Later that night is the better starting point if Gemini is still low.",
+    "keywords": "Geminids 2026, India meteor shower, December 14 IST, Phaethon, stargazing",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Install a Steam game from another PC on your home network",
+    "date": "2026-12-05",
+    "url": "steam-local-network-game-transfer-second-pc.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Steam can copy installed game files over your local network, but it won’t bring over local saves.",
+    "keywords": "Steam local network game transfers, LAN game install, Steam Deck, Valve",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "E20 and flex-fuel labels: what to check for your own car",
+    "date": "2026-12-05",
+    "url": "e20-fuel-label-flex-fuel-vehicle-owner-manual.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "An E20 label and a flex-fuel specification aren’t interchangeable. Use the guidance for your vehicle’s model and year.",
+    "keywords": "E20 petrol, ethanol blending, flex fuel, owner manual, India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a football penalty shoot-out can end before five kicks",
+    "date": "2026-12-05",
+    "url": "football-penalty-shootout-five-kicks-sudden-death-score.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Track the kicks each side has left. After five each, a team can only win once both sides have taken the same number.",
+    "keywords": "football penalty shoot-out, IFAB Law 10, five kicks, sudden death",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "How to read your first manga volume without losing your place",
     "date": "2026-12-05",
     "url": "manga-right-to-left-first-volume-reading-guide.html",
