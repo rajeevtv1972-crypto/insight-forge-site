@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "What to watch for in a Chihayafuru karuta match",
+    "date": "2026-12-05",
+    "url": "chihayafuru-competitive-karuta-watch-first-match.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The players aren’t grabbing random cards. Listen for the poem and follow which side is losing cards.",
+    "keywords": "Chihayafuru, competitive karuta, Hyakunin Isshu, anime guide",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Stop Netflix trailers from playing while you browse films",
+    "date": "2026-12-05",
+    "url": "netflix-stop-preview-autoplay-keep-next-episode.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Turn off previews on your own profile without changing whether Netflix plays the next episode.",
+    "keywords": "Netflix previews, autoplay trailers, profile playback settings",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Schedule Windows 11 Night light without changing daytime colours",
+    "date": "2026-12-05",
+    "url": "windows-11-night-light-schedule-color-work.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Set a warmer evening display and switch it off when you need to judge a photo or video’s colours.",
+    "keywords": "Windows 11, Night light, display color, schedule",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why physicists went underground to look for neutrinos in Kolar",
+    "date": "2026-12-05",
+    "url": "kolar-gold-fields-1965-neutrino-detection-rri-talk.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Karnataka’s 1965 experiment identified signs of neutrino interactions by counting particles that reached a deep mine.",
+    "keywords": "Kolar Gold Fields, neutrino, muon, Karnataka, Raman Research Institute",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Share one player’s controls with Xbox Controller Assist",
+    "date": "2026-12-05",
+    "url": "xbox-controller-assist-two-controllers-one-player.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Two compatible controllers can act as one for a puzzle, tutorial or tricky section that doesn’t offer co-op.",
+    "keywords": "Xbox Controller Assist, controller accessibility, couch gaming, Xbox console",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Where regenerative braking energy goes in a hybrid car",
+    "date": "2026-12-05",
+    "url": "mild-strong-hybrid-brake-energy-motor-assist.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A mild hybrid can use the recovered energy to help the engine. A strong hybrid can also use its motor to drive the car under suitable conditions.",
+    "keywords": "regenerative braking, mild hybrid, strong hybrid, Maruti Suzuki, energy flow",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "The cricket run-out rule depends on what breaks the wicket",
+    "date": "2026-12-05",
+    "url": "cricket-run-out-mcc-control-hand-arm-ball-2026.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "MCC clarifies when a fielder needs control of the ball and why a direct hit is different.",
+    "keywords": "cricket run out, MCC cricket laws, breaking the wicket, ball control, 2026",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "PUI PUI Molcar: the stop-motion craft behind the guinea-pig cars",
     "date": "2026-12-05",
     "url": "pui-pui-molcar-stop-motion-felt-guinea-pigs.html",
