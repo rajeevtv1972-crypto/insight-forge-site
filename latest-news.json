@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "What to watch for in the first episode of Keep Your Hands Off Eizouken!",
+    "date": "2026-12-07",
+    "url": "eizouken-first-episode-three-animation-jobs.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Three students want to make anime, but they notice different problems. Watch how the show turns each job into part of the story.",
+    "keywords": "Eizouken, Science SARU, Masaaki Yuasa, anime production, first episode",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why some movies have black bars on a widescreen TV",
+    "date": "2026-12-07",
+    "url": "movie-black-bars-tv-aspect-ratio-zoom.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A wide movie and a widescreen TV aren’t always the same shape. Check a second title before changing the picture size.",
+    "keywords": "movie black bars, widescreen TV, aspect ratio, Netflix, letterbox, picture size",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Swiped away a Pixel notification? Check Notification history",
+    "date": "2026-12-07",
+    "url": "pixel-android-recover-dismissed-notification-history.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Google Pixel can show alerts dismissed in the last 24 hours, but only after you turn the feature on.",
+    "keywords": "Pixel notification history, Android dismissed alerts, Notifications, Android settings",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How to read a Webb chart of an exoplanet’s atmosphere",
+    "date": "2026-12-07",
+    "url": "webb-exoplanet-transmission-spectrum-how-to-read.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The chart shows how much starlight the planet blocks at different wavelengths. The changes can reveal what its atmosphere absorbs.",
+    "keywords": "Webb, exoplanet, transmission spectrum, WASP-96 b, atmosphere, spectroscopy",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to check Xbox controller firmware on a Windows PC",
+    "date": "2026-12-07",
+    "url": "xbox-controller-firmware-check-windows-usb.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use Xbox Accessories with a USB data cable. Check the version before deciding whether a connection problem is firmware-related.",
+    "keywords": "Xbox Wireless Controller, Xbox Accessories, firmware, USB, Windows 11",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Rear car door opens from outside but not inside? Check the child lock",
+    "date": "2026-12-07",
+    "url": "rear-car-door-opens-outside-not-inside-child-lock.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "The rear child lock can block the inside handle even when the main door locks are off. Check the manual for your model.",
+    "keywords": "rear door child lock, car door inside handle, Hyundai Venue, electronic child safety lock, India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why both football teams can get an extra substitution after a concussion change",
+    "date": "2026-12-07",
+    "url": "football-concussion-substitution-opponent-extra-change.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Under IFAB’s optional protocol, one team can replace an affected player permanently. The opponent gets an extra change of its own.",
+    "keywords": "IFAB, football, concussion substitution, extra substitute, Law 3",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Nausicaä of the Valley of the Wind: film or manga first?",
     "date": "2026-12-06",
     "url": "nausicaa-film-or-manga-where-to-start.html",
@@ -1041,11 +1111,11 @@
   },
   {
     "category": "Sports",
-    "title": "F1 Abu Dhabi Grand Prix 2026: qualifying and race times in India",
+    "title": "F1 Abu Dhabi Grand Prix 2026: race results and final teams’ standings",
     "date": "2026-11-30",
     "url": "f1-abu-dhabi-grand-prix-december-2026-india-time.html",
     "alt": "Insight Forge Sports section illustration",
-    "description": "The December 6 finale starts at 6:30 p.m. IST. The drivers’ title is settled, but McLaren and Red Bull enter level in the fight for third.",
+    "description": "The Yas Marina finale is complete. See the official race classification, how penalties affected the order and where the teams finished.",
     "keywords": "F1 Abu Dhabi Grand Prix 2026, India times, Yas Marina, F1 qualifying, constructors standings, Qatar Grand Prix",
     "image": "image/latest-sports.svg"
   },
