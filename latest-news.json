@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Nausicaä of the Valley of the Wind: film or manga first?",
+    "date": "2026-12-06",
+    "url": "nausicaa-film-or-manga-where-to-start.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The 1984 film works on its own. The complete Miyazaki manga is a separate read, not a sequel to the final scene.",
+    "keywords": "Nausicaä, Hayao Miyazaki, Studio Ghibli, manga, film, VIZ",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How to check for captions or audio description at an Indian cinema",
+    "date": "2026-12-06",
+    "url": "cinema-accessibility-captions-audio-description-india.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Ask about the exact show, not just the title. On-screen captions, personal captions and audio description are different services.",
+    "keywords": "cinema accessibility India, closed captions, open captions, audio description, theatre showtime",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Stop Chrome from reloading one important tab",
+    "date": "2026-12-06",
+    "url": "chrome-memory-saver-keep-one-site-active.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use a Memory Saver exception for one site before turning the feature off for every tab.",
+    "keywords": "Chrome Memory Saver, tab reload, always keep sites active, Google Chrome desktop",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Bengaluru Cosmic Dawn talk on December 19: a Webb primer",
+    "date": "2026-12-06",
+    "url": "bengaluru-cosmic-dawn-talk-december-19-webb-first-galaxies.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Raman Research Institute lists a 4 p.m. IST public talk at the planetarium. Here’s one idea to know before you go.",
+    "keywords": "Cosmic Dawn Bengaluru, Priyamvada Natarajan, planetarium December 19, Webb, redshift",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Before trading in your Switch, move your Pokémon Scarlet save",
+    "date": "2026-12-06",
+    "url": "pokemon-scarlet-switch-save-transfer-no-cloud.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Pokémon Scarlet doesn’t support Nintendo’s cloud save backup. Here’s what a local save transfer moves and what to check before resetting the old console.",
+    "keywords": "Pokémon Scarlet, Pokémon Violet, Nintendo Switch 2, transfer save data, Save Data Cloud",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Buying a child car seat? Check more than the ISOFIX badge",
+    "date": "2026-12-06",
+    "url": "isofix-lower-anchors-top-tether-check-car-manual.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Confirm the exact seating position, the second point of support and what both manuals say before buying a child seat.",
+    "keywords": "ISOFIX India, child car seat, top tether, support leg, rear seat installation",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a ball hitting a helmet on the ground can add five runs",
+    "date": "2026-12-06",
+    "url": "cricket-ball-hits-fielding-helmet-five-penalty-runs.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Cricket’s fielding helmet rule makes the ball dead. The penalty and any runs the batters were taking are counted separately.",
+    "keywords": "cricket helmet on ground, five penalty runs, MCC Law 28.3, dead ball",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Cosplay Canvas in Bengaluru on December 12: what to check before going",
     "date": "2026-12-06",
     "url": "bengaluru-cosplay-canvas-december-12-manga-guide.html",
