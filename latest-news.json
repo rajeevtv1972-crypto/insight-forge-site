@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Cosplay Canvas in Bengaluru on December 12: what to check before going",
+    "date": "2026-12-06",
+    "url": "bengaluru-cosplay-canvas-december-12-manga-guide.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The Palace Grounds event has a manga marketplace and a stage contest, with separate entry paths for visitors and competitors.",
+    "keywords": "Cosplay Canvas, Great Bengaluru Fest, Bengaluru anime, manga, Palace Grounds",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Try Filmmaker Mode if a movie looks too smooth on your TV",
+    "date": "2026-12-06",
+    "url": "tv-filmmaker-mode-motion-smoothing-movies.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Compare the same scene in two picture modes to see what motion smoothing changes.",
+    "keywords": "Filmmaker Mode, UHD Alliance, motion smoothing, television, movies",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Print only the quotation in Excel, not the working columns",
+    "date": "2026-12-06",
+    "url": "excel-print-area-a4-quotation-one-page-wide.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use a print area for the cells you want to share and fit the quotation to one A4 page wide without forcing it onto one sheet.",
+    "keywords": "Excel, print area, A4 quotation, page setup, print preview",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why the December solstice falls on December 22 in India this year",
+    "date": "2026-12-06",
+    "url": "december-solstice-2026-dec22-india-daylight.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The same astronomical instant falls on a different date in IST. Earth’s tilt explains the shorter daylight hours.",
+    "keywords": "December solstice 2026, December 22 IST, Earth tilt, winter solstice India",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Find a PS5 Game Help hint before opening a full walkthrough",
+    "date": "2026-12-06",
+    "url": "ps5-game-help-card-hints-without-walkthrough.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "On supported games, look for a hint tied to your current objective and reveal only what you need.",
+    "keywords": "PS5, Game Help, Community Game Help, PlayStation, game hints",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Use dipped headlights when fog cuts visibility on the road",
+    "date": "2026-12-06",
+    "url": "fog-driving-india-low-beam-fog-lamps-distance.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Low beam, more following distance and a slower pace matter more than trying to light up the fog.",
+    "keywords": "fog driving, India highways, low beam, fog lamps, winter road safety",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "How the BWF World Tour Finals go from groups to semi-finals",
+    "date": "2026-12-06",
+    "url": "bwf-world-tour-finals-ranking-groups-semifinal-draw.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The season ranking helps decide who enters. The group results and a new draw decide the knockout path.",
+    "keywords": "BWF World Tour Finals, badminton, group stage, semi-finals, World Tour ranking",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "What to watch for in a Chihayafuru karuta match",
     "date": "2026-12-05",
     "url": "chihayafuru-competitive-karuta-watch-first-match.html",
