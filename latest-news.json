@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Watching ODDTAXI for the first time? Start with the series",
+    "date": "2026-12-07",
+    "url": "oddtaxi-start-with-series-spoiler-free.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The TV anime, the film and the live-action spin-off share a world. The original anime is the best place to meet Odokawa.",
+    "keywords": "ODDTAXI, Odd Taxi, Odokawa, watch order, In the Woods, RoOT",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "No movie sound from your soundbar? Check the HDMI ARC port",
+    "date": "2026-12-07",
+    "url": "tv-soundbar-movie-audio-arc-earc-ports.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "The TV and soundbar need to use their labeled ARC or eARC sockets. Test a film before replacing a cable or speaker.",
+    "keywords": "HDMI ARC, eARC, soundbar, TV movie audio, external speakers",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Update a PDF in Google Drive without sending a new link",
+    "date": "2026-12-07",
+    "url": "google-drive-update-pdf-existing-share-link-versions.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use Manage versions on the existing PDF instead of adding a second file. Check who already has access before replacing it.",
+    "keywords": "Google Drive, PDF version, Manage versions, shared PDF, Keep forever",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How the space station stays powered in Earth’s shadow",
+    "date": "2026-12-07",
+    "url": "iss-solar-panels-power-batteries-earth-shadow.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Solar arrays can’t generate power in eclipse. The station stores electricity in sunlight and draws from batteries in the dark.",
+    "keywords": "ISS power, International Space Station, solar arrays, batteries, Earth shadow, iROSA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Can you play PS5 games from a USB drive?",
+    "date": "2026-12-07",
+    "url": "ps5-games-usb-extended-storage-play-ps4-m2.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "USB extended storage can hold PS5 games but can’t launch them. Compatible PS4 games work differently.",
+    "keywords": "PlayStation 5, USB extended storage, PS5 games, PS4 games, M.2 SSD",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Car windscreen fogging up inside? Check the air intake setting",
+    "date": "2026-12-07",
+    "url": "car-windshield-fog-inside-fresh-air-defog.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Recirculation can trap moisture in the cabin. Check your front demist mode and fresh-air setting before driving.",
+    "keywords": "car windscreen fog inside, air recirculation, defogger, fresh air, Hyundai",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why one volleyball player wears a different jersey",
+    "date": "2026-12-07",
+    "url": "volleyball-libero-different-jersey-back-row-rules.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "That player is the libero, a back-row specialist whose replacements follow different rules from ordinary substitutions.",
+    "keywords": "volleyball, libero, different jersey, back row, FIVB volleyball rules",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "What to watch for in the first episode of Keep Your Hands Off Eizouken!",
     "date": "2026-12-07",
     "url": "eizouken-first-episode-three-animation-jobs.html",
