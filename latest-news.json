@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Jump Festa 2027 is this December: how to check the streams from India",
+    "date": "2026-12-09",
+    "url": "jump-festa-2027-december-stream-india-japan-time.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Shueisha’s event runs December 19–20, 2026. Use its stage timetable and check each stream’s regional availability.",
+    "keywords": "Jump Festa 2027, Shueisha, Jump Super Stage, Jump Station Online, India, IST",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Make Netflix subtitles easier to read on your TV",
+    "date": "2026-12-09",
+    "url": "netflix-tv-subtitle-size-style-readable-film.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Start with size and contrast during playback. If the TV doesn’t show those controls, try the profile settings in a browser.",
+    "keywords": "Netflix subtitle appearance, captions, TV, subtitle size, high contrast",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Dictate a first draft in Windows 11 with Windows + H",
+    "date": "2026-12-09",
+    "url": "windows-11-win-h-voice-typing-test-microphone.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use voice typing in a text field, then check names and numbers before you send or save the draft.",
+    "keywords": "Windows 11, Windows H, voice typing, dictation, microphone",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Webb’s sunshield has five layers instead of one",
+    "date": "2026-12-09",
+    "url": "webb-telescope-five-layer-sunshield-infrared.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Gaps between the layers let heat escape towards space. The cold side is where Webb collects faint infrared light.",
+    "keywords": "James Webb Space Telescope, sunshield, infrared, five layers, thermal radiation",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Use detached Joy-Con in Airplane Mode on the original Switch",
+    "date": "2026-12-09",
+    "url": "original-switch-airplane-mode-detached-joy-con-bluetooth.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Airplane Mode can switch Bluetooth off. Turn controller Bluetooth back on separately before playing in tabletop mode.",
+    "keywords": "Nintendo Switch, Joy-Con, Airplane Mode, Bluetooth, tabletop, offline play",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Use Trip A and Trip B without losing track of your mileage",
+    "date": "2026-12-09",
+    "url": "car-trip-a-trip-b-odometer-when-to-reset.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "An odometer tracks total distance. Reset one trip meter for a journey and keep the other for a longer interval.",
+    "keywords": "odometer, Trip A, Trip B, car trip meter, Maruti Suzuki, fuel stops",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why Formula 1 cars leave the grid before the race starts",
+    "date": "2026-12-09",
+    "url": "f1-formation-lap-grid-warm-tyres-start-lights.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The formation lap gives drivers time to prepare the tyres and brakes. In a normal standing start, racing begins after they line up again.",
+    "keywords": "F1, formation lap, start grid, tyre temperature, Grand Prix, race start",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Bengaluru Comic Con 2027: what the two one-day passes include",
     "date": "2026-12-08",
     "url": "bengaluru-comic-con-2027-standard-crunchyroll-pass.html",
