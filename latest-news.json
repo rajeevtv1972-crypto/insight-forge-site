@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "What the number 100 means in Mob Psycho 100",
+    "date": "2026-12-08",
+    "url": "mob-psycho-100-emotion-meter-meaning-spoiler-free.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The percentage tracks what Mob is holding in. It’s not a ranking of how strong he is.",
+    "keywords": "Mob Psycho 100, Shigeo Kageyama, Reigen, emotion meter, spoiler-free",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why movie footsteps are often recorded after filming",
+    "date": "2026-12-08",
+    "url": "movie-sound-foley-footsteps-props-scene.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Foley artists perform footsteps, fabric and prop sounds to match the action already on screen.",
+    "keywords": "Foley, film sound, footsteps, props, post-production, sound design",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "Download a driving route in Google Maps before you lose signal",
+    "date": "2026-12-08",
+    "url": "google-maps-offline-download-entire-driving-route-android.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Save the area covering your whole route, not just the destination. Offline maps don’t include live traffic or walking directions.",
+    "keywords": "Google Maps offline, Android, driving directions, offline map, road trip",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How to explore NASA Roman’s billion-pixel Carina image",
+    "date": "2026-12-08",
+    "url": "nasa-roman-first-images-carina-mosaic-zoom-guide.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Start with the wide view to see how the clouds fit together, then zoom into one dusty edge in NASA’s viewer.",
+    "keywords": "NASA Roman first images, Carina Nebula Complex, Wide Field Instrument, infrared, mosaic",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Test PS5 Remote Play on your phone before leaving home",
+    "date": "2026-12-08",
+    "url": "ps5-remote-play-phone-test-home-wifi-rest-mode.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Pair the phone on your home network first. Then test that it can wake your PS5 from Rest Mode.",
+    "keywords": "PS5, PS Remote Play, Android, iPhone, Rest Mode, home Wi-Fi",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Check your car’s head restraint after someone else drives",
+    "date": "2026-12-08",
+    "url": "car-head-restraint-adjustment-owner-manual-before-driving.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Adjust the seat and head restraint while parked. Use the instructions for your car rather than treating it as a pillow.",
+    "keywords": "car head restraint, headrest, seat adjustment, Maruti Suzuki Swift, owner’s manual, rear impact",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why 11–10 doesn’t win a singles squash game",
+    "date": "2026-12-08",
+    "url": "singles-squash-scoring-10-all-two-point-lead.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A point is available on every rally. At 10-all, the winner needs a two-point lead.",
+    "keywords": "singles squash, point-a-rally, 10-all, game ball, match ball, World Squash",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "What to watch for in the first episode of Natsume’s Book of Friends",
     "date": "2026-12-07",
     "url": "natsume-book-of-friends-first-episode-spoiler-free.html",
@@ -1465,7 +1535,7 @@
     "date": "2026-11-29",
     "url": "nasa-roman-adopt-a-pixel-first-images-india.html",
     "alt": "Insight Forge Space section illustration",
-    "description": "NASA plans to unveil Roman’s first images on December 8 at 2 a.m. IST. The Adopt a Pixel project gives participants a numbered certificate.",
+    "description": "NASA’s first Roman images are out, including Carina and Orion. Here’s the official gallery and where to find the Adopt a Pixel project.",
     "keywords": "Nancy Grace Roman Space Telescope, NASA Adopt a Pixel, Roman first images India, Hubble, L2",
     "image": "image/latest-space.svg"
   },
