@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Where to start with the Laid-Back Camp manga",
+    "date": "2026-12-10",
+    "url": "laid-back-camp-manga-volume-one-where-to-start.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Afro’s first volume opens with a lakeside camp near Mount Fuji and a chance meeting between Rin and Nadeshiko.",
+    "keywords": "Laid-Back Camp, Yuru Camp, Afro, volume 1, Yen Press",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a white shirt can look orange on camera",
+    "date": "2026-12-10",
+    "url": "white-balance-filmmaking-neutral-colour.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "White balance tells a camera what to treat as neutral. Keeping it consistent matters when two shots are meant to cut together.",
+    "keywords": "filmmaking white balance, mixed lighting, colour temperature, camera continuity",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Switch apps with a three-finger swipe in Windows 11",
+    "date": "2026-12-10",
+    "url": "windows-11-three-finger-touchpad-app-switch.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "A touchpad swipe can switch between open windows. Here’s where to check and change the gesture.",
+    "keywords": "Windows 11 touchpad gestures, three finger swipe, precision touchpad, switch apps",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why the sky near a Martian sunset can look blue",
+    "date": "2026-12-10",
+    "url": "mars-blue-sunset-nasa-fine-dust.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Fine dust changes the colours near the setting Sun on Mars. NASA rover images show that the blue isn’t equally strong every time.",
+    "keywords": "Mars blue sunset, NASA rover, Martian dust, Curiosity, Perseverance",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How Nintendo Switch digital-game loans work for family members",
+    "date": "2026-12-10",
+    "url": "nintendo-switch-virtual-game-card-family-loan.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Eligible Virtual Game Cards can be lent for up to 14 days. Both consoles need internet and must be nearby to start.",
+    "keywords": "Nintendo Switch, Switch 2, Virtual Game Cards, family group, game lending",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why the rear window demister works differently from the front",
+    "date": "2026-12-10",
+    "url": "rear-window-demister-heated-grid-car.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "The rear-window button heats the glass through a built-in grid. Protect that grid when cleaning the inside of the window.",
+    "keywords": "rear window demister, rear defroster, heated grid, condensation, vehicle manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a let on second serve doesn’t give you another first serve",
+    "date": "2026-12-10",
+    "url": "tennis-service-let-second-serve-repeat.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Under the standard tennis rules, a service let replays only the serve you were taking. An earlier fault still counts.",
+    "keywords": "tennis service let, second serve, first serve fault, ITF rule 22",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Where to start with Yotsuba&!: a manga about ordinary days",
     "date": "2026-12-09",
     "url": "yotsuba-manga-volume-one-where-to-start.html",
