@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Where to start with Yotsuba&!: a manga about ordinary days",
+    "date": "2026-12-09",
+    "url": "yotsuba-manga-volume-one-where-to-start.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Start with volume one of Kiyohiko Azuma’s slice-of-life manga. Yen Press offers a preview of the opening chapter.",
+    "keywords": "Yotsuba manga, Kiyohiko Azuma, Yen Press, slice of life, volume one",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How to spot a dolly zoom in a movie",
+    "date": "2026-12-09",
+    "url": "recognise-dolly-zoom-background-film.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Watch the background: in a dolly zoom it seems to stretch or close in even as the subject stays roughly the same size.",
+    "keywords": "dolly zoom, Vertigo effect, cinematography, camera movement, perspective",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Set a Windows 11 focus timer without turning off sound",
+    "date": "2026-12-09",
+    "url": "windows-11-focus-session-timer-notifications.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Start a focus session from the taskbar to quiet notifications while keeping your audio and apps running.",
+    "keywords": "Windows 11 Focus, Focus session timer, Do not disturb, Clock app, notifications",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why a first-quarter Moon looks half full",
+    "date": "2026-12-09",
+    "url": "moon-first-quarter-half-lit-earth-shadow.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "First quarter describes where the Moon is in its cycle, not how much of its face looks lit.",
+    "keywords": "Moon phases, first quarter Moon, lunar cycle, lunar eclipse, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "The Game Awards 2026 in India: December 11 start time and GTA VI music",
+    "date": "2026-12-09",
+    "url": "the-game-awards-2026-india-time-gta-vi-music.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "The free show opens at 6:00 a.m. IST on December 11. A GTA VI music performance is confirmed, but its slot has not been announced.",
+    "keywords": "The Game Awards 2026, India start time, IST, YouTube livestream, GTA VI music, Players’ Voice",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "No washer spray? Check the washer reservoir first",
+    "date": "2026-12-09",
+    "url": "windscreen-washer-fluid-check-reservoir.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Find the windscreen washer reservoir in your car’s manual and use the recommended washer fluid, not engine coolant.",
+    "keywords": "windscreen washer fluid, washer reservoir, no washer spray, Hyundai owner manual, vehicle maintenance",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a goalkeeper can’t pick up every pass from a teammate",
+    "date": "2026-12-09",
+    "url": "football-goalkeeper-back-pass-rule-indirect-free-kick.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The football back-pass rule can apply even when the ball travels forward. The key is how it reached the goalkeeper.",
+    "keywords": "football back-pass rule, goalkeeper handling, IFAB Law 12, indirect free kick",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Jump Festa 2027 is this December: how to check the streams from India",
     "date": "2026-12-09",
     "url": "jump-festa-2027-december-stream-india-japan-time.html",
