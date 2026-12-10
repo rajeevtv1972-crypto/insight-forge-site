@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Kiki’s Delivery Service is about more than learning to fly",
+    "date": "2026-12-10",
+    "url": "kikis-delivery-service-film-small-business.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Miyazaki’s 1989 film turns a witch’s first job into a story about what happens when a talent becomes work.",
+    "keywords": "Kiki’s Delivery Service, Studio Ghibli, Hayao Miyazaki, anime film",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How a film jumps between scenes using the same shape",
+    "date": "2026-12-10",
+    "url": "film-graphic-match-cut-shape-two-shots.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A graphic match cut uses a visual echo, such as a circle in the same part of two otherwise different shots.",
+    "keywords": "graphic match cut, film editing, visual transition, shot composition, Adobe",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Only one app sounds quiet? Check the Windows volume mixer",
+    "date": "2026-12-10",
+    "url": "windows-11-volume-mixer-one-app-quiet.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Windows 11 can set an app’s volume separately from the main output level.",
+    "keywords": "Windows 11 Volume mixer, app volume, quiet browser, sound settings, Microsoft",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Is a day on Venus really longer than a year?",
+    "date": "2026-12-10",
+    "url": "venus-rotation-day-year-noon-to-noon.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Venus takes about 243 Earth days to rotate once, but about 117 Earth days to go from one local noon to the next.",
+    "keywords": "Venus day longer than year, 243 Earth days, solar day, retrograde rotation, ESA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Save a PS5 clip after the moment already happened",
+    "date": "2026-12-10",
+    "url": "ps5-save-recent-gameplay-after-moment.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use Save Recent Gameplay from the Create menu. You don’t have to start a new recording to keep something that already happened.",
+    "keywords": "PS5 save recent gameplay, DualSense create button, capture clip, PlayStation India",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why a reversing camera can make the gap look different",
+    "date": "2026-12-10",
+    "url": "reversing-camera-distance-mirrors-wide-angle.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A wide-angle rear camera helps you see behind the car, but the image is not a tape measure and does not cover every area.",
+    "keywords": "reversing camera, rear view monitor, lens, parking, Hyundai manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a defender can receive a goal kick inside the penalty area",
+    "date": "2026-12-10",
+    "url": "football-goal-kick-short-pass-inside-penalty-area.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The ball is in play when it is kicked and clearly moves. It does not have to cross the edge of the penalty area first.",
+    "keywords": "football short goal kick, IFAB Law 16, penalty area, build from back",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Reading Witch Hat Atelier? Start with Coco’s first lesson",
     "date": "2026-12-10",
     "url": "witch-hat-atelier-manga-coco-volume-one.html",
