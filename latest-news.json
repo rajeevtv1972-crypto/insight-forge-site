@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Reading Witch Hat Atelier? Start with Coco’s first lesson",
+    "date": "2026-12-10",
+    "url": "witch-hat-atelier-manga-coco-volume-one.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Kamome Shirahama’s opening volume makes drawing part of the magic. Look at the panels before reaching for lore or a reading-order list.",
+    "keywords": "Witch Hat Atelier manga, Coco, Kamome Shirahama, Kodansha, volume one",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Hear the next scene before you see it? That’s a J cut",
+    "date": "2026-12-10",
+    "url": "j-cut-l-cut-hear-film-scene-transition.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "In a J cut the incoming sound starts early. In an L cut the previous sound stays after the picture changes.",
+    "keywords": "J cut, L cut, audio editing, film scene transition, Premiere Pro",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Put two windows side by side with Windows + Z",
+    "date": "2026-12-10",
+    "url": "windows-11-snap-layouts-two-windows-win-z.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use Snap Layouts to compare a PDF and a spreadsheet, then return to the same pair after opening another app.",
+    "keywords": "Windows 11 Snap Layouts, Windows Z, Snap Assist, Snap Groups, compare documents",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why it rains methane instead of water on Titan",
+    "date": "2026-12-10",
+    "url": "saturn-titan-methane-rain-cassini-lakes.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Saturn’s moon has rivers, lakes and rain, but the liquid at its surface is made of hydrocarbons such as methane and ethane.",
+    "keywords": "Titan methane rain, Saturn moon, Cassini, methane and ethane lakes, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Set a PS5 default for smoother motion or sharper graphics",
+    "date": "2026-12-10",
+    "url": "ps5-game-presets-performance-resolution-mode.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Game Presets can prefer Performance or Resolution mode in supported games. Check the individual game for the actual options.",
+    "keywords": "PS5 game presets, performance mode, resolution mode, frame rate, PlayStation",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why you wipe the oil dipstick before taking the reading",
+    "date": "2026-12-10",
+    "url": "engine-oil-dipstick-read-second-pull.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Use the second pull to read the oil level. Park on level ground and follow the waiting time in the owner’s manual.",
+    "keywords": "engine oil dipstick, check oil level, second pull, flat ground, Hyundai owner manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "A knock-forward isn’t the same as a forward pass in rugby",
+    "date": "2026-12-10",
+    "url": "rugby-union-knock-forward-vs-forward-pass.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Watch how the ball left the player. Rugby union treats an accidental knock-forward and a thrown-forward pass separately.",
+    "keywords": "rugby union, knock forward, knock-on, forward pass, World Rugby Law 11",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Where to start with the Laid-Back Camp manga",
     "date": "2026-12-10",
     "url": "laid-back-camp-manga-volume-one-where-to-start.html",
