@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Frieren starts where most fantasy stories end",
+    "date": "2026-12-12",
+    "url": "frieren-why-the-story-starts-after-the-quest.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The Demon King is already defeated when the manga begins. The opening asks what a shared adventure means to people with very different lifespans.",
+    "keywords": "Frieren, Beyond Journey’s End, manga, fantasy, VIZ, volume one",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why the Oscars give one Sound award instead of two",
+    "date": "2026-12-12",
+    "url": "oscars-sound-editing-mixing-combined-award.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Older Oscar lists split Sound Editing and Sound Mixing. The Academy combined them starting with the 93rd Oscars.",
+    "keywords": "Oscars, sound editing, sound mixing, Academy Award for Sound, film sound",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Keep one Pixel app online without turning Data Saver off",
+    "date": "2026-12-12",
+    "url": "pixel-data-saver-exception-keep-one-app-working.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Unrestricted data lets a chosen app keep using mobile data in the background while Data Saver stays on.",
+    "keywords": "Pixel, Android, Data Saver, unrestricted data, mobile data, background apps",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How Juno measured the depth of Jupiter’s Great Red Spot",
+    "date": "2026-12-12",
+    "url": "jupiter-great-red-spot-juno-depth-gravity.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "A photo tells you how wide the storm looks. Juno’s microwave and gravity measurements helped scientists probe beneath the clouds.",
+    "keywords": "Jupiter, Great Red Spot, Juno, NASA, gravity, storm depth",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Turn a Steam recording into an MP4 clip",
+    "date": "2026-12-12",
+    "url": "steam-game-recording-export-mp4-clip.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Steam keeps the original recording and timeline in its own format. Make and export a clip to get a video file you can edit.",
+    "keywords": "Steam Game Recording, Valve, MP4, export clip, gaming video",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Smart key battery weak? Check the manual for the backup start",
+    "date": "2026-12-12",
+    "url": "weak-smart-key-battery-check-owner-manual.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Some push-button cars can read a weak smart key up close. The backup procedure depends on the model.",
+    "keywords": "smart key, push button start, weak key battery, car manual, Hyundai Exter, Maruti Swift",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "What a 0.099-second sprint reaction actually tells the starter",
+    "date": "2026-12-12",
+    "url": "sprint-false-start-100-milliseconds-sensor-review.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "In World Athletics rules, a reaction under 0.100 seconds flags a possible false start. The signal is reviewed before the final decision.",
+    "keywords": "World Athletics, athletics, sprint, false start, 100 milliseconds, starting blocks",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Start A Sign of Affection with the manga’s first chapter",
     "date": "2026-12-11",
     "url": "a-sign-of-affection-manga-first-chapter.html",
