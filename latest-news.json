@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "How Arrietty makes a house feel like a whole world",
+    "date": "2026-12-11",
+    "url": "arrietty-ghibli-everyday-objects-scale.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Studio Ghibli’s adaptation of The Borrowers turns small household objects into landmarks. Watch what changes when the camera gets down to Arrietty’s height.",
+    "keywords": "The Secret World of Arrietty, Studio Ghibli, The Borrowers, Hiromasa Yonebayashi, anime",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How a film frame tells you where to look",
+    "date": "2026-12-11",
+    "url": "leading-lines-film-frame-guide-eye.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A hallway, fence or row of lights can guide your eye toward the important part of a shot before anything moves.",
+    "keywords": "leading lines, film composition, cinematography, framing, Adobe",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Record just one part of your screen in Windows 11",
+    "date": "2026-12-11",
+    "url": "windows-11-snipping-tool-screen-region-video.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use Win + Shift + R to select a region for a video snip, rather than recording everything on the desktop.",
+    "keywords": "Windows 11 Snipping Tool, Win Shift R, video snip, record part of screen, Microsoft",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why the Moon can look enormous near the horizon",
+    "date": "2026-12-11",
+    "url": "moon-illusion-horizon-same-width-photo.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The horizon Moon looks bigger to many observers, but a pair of photos taken at the same zoom tells a different story.",
+    "keywords": "Moon illusion, horizon Moon, apparent size, NASA, photography",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Remap a button on the original Nintendo Switch without changing each game",
+    "date": "2026-12-11",
+    "url": "original-nintendo-switch-remap-controller-buttons.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "System button mapping works with supported Nintendo controllers. The change stays on the console, not on the controller.",
+    "keywords": "Nintendo Switch button mapping, remap Joy-Con, Pro Controller, Switch Lite, controls",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Which side is the fuel door on? Check the arrow by the gauge",
+    "date": "2026-12-11",
+    "url": "fuel-gauge-arrow-filler-door-side.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Some cars show a small arrow beside the fuel-pump icon. When present, it points to the filler-door side, not to the amount of fuel left.",
+    "keywords": "fuel gauge arrow, fuel filler door side, dashboard symbols, Ford Figo manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why only two fielders can stay outside the circle in a men’s T20I powerplay",
+    "date": "2026-12-11",
+    "url": "t20i-powerplay-six-overs-two-boundary-fielders.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "In a full men’s T20 international innings, the first six overs allow a maximum of two fielders outside the marked area.",
+    "keywords": "men’s T20I, cricket powerplay, fielding circle, six overs, ICC playing conditions",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Kiki’s Delivery Service is about more than learning to fly",
     "date": "2026-12-10",
     "url": "kikis-delivery-service-film-small-business.html",
