@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "The Apothecary Diaries: which Volume 1 should you start with?",
+    "date": "2026-12-12",
+    "url": "apothecary-diaries-light-novel-vs-manga-volume-1.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The English light novel and the Square Enix manga both start with Maomao. The right first book depends on how you want to follow her deductions.",
+    "keywords": "Apothecary Diaries, Maomao, Natsu Hyuuga, Nekokurage, light novel, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a film conversation can get confusing after just one cut",
+    "date": "2026-12-12",
+    "url": "180-degree-rule-conversation-screen-direction.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "The 180-degree rule keeps people facing the directions viewers expect. Try spotting the invisible line in a two-person scene.",
+    "keywords": "film editing, 180 degree rule, screen direction, continuity, line of action",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Change the language of one Android app, not the whole phone",
+    "date": "2026-12-12",
+    "url": "android-change-one-app-language-keep-phone-language.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "On supported phones and apps, use App languages to set just one app to a different language.",
+    "keywords": "Android, Pixel, App languages, per-app language, language settings, Kannada",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Uranus can go decades without a sunrise at a pole",
+    "date": "2026-12-12",
+    "url": "uranus-tilt-42-years-polar-seasons.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Uranus takes about 84 Earth years to orbit the Sun. Its sideways tilt divides the year into long stretches of polar light and darkness.",
+    "keywords": "Uranus, NASA, axial tilt, seasons, polar daylight, planet",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Race across two Switch consoles in Mario Kart 8 Deluxe",
+    "date": "2026-12-12",
+    "url": "mario-kart-8-deluxe-local-wireless-room-two-switches.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Choose Wireless Play for nearby consoles. Multiplayer on the main menu is for people sharing one console and screen.",
+    "keywords": "Mario Kart 8 Deluxe, Nintendo Switch, Wireless Play, local multiplayer, split screen",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Cabin filter or engine air filter? They’re different parts",
+    "date": "2026-12-12",
+    "url": "cabin-air-filter-vs-engine-air-filter-service.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A service estimate can list both. One filters the air you breathe inside the car; the other filters air entering the engine.",
+    "keywords": "cabin air filter, engine air filter, air cleaner, Hyundai Venue, service estimate, India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Watch the baton, not the runners’ feet, in a 4×100 relay handoff",
+    "date": "2026-12-12",
+    "url": "4x100-relay-baton-handoff-30-metre-zone.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "World Athletics uses a 30-metre exchange zone. Where the baton is when the transfer starts and ends matters.",
+    "keywords": "4x100 relay, athletics, baton, takeover zone, World Athletics, disqualification",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Frieren starts where most fantasy stories end",
     "date": "2026-12-12",
     "url": "frieren-why-the-story-starts-after-the-quest.html",
