@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Haikyu!! puts its first rivals on the same team",
+    "date": "2026-12-12",
+    "url": "haikyu-volume-1-rivals-to-teammates.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The opening rivalry gives Hinata and Kageyama a reason to compete. Their new school gives them a reason to cooperate.",
+    "keywords": "Haikyu, Hinata, Kageyama, manga, volleyball, VIZ",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Tell hard light from soft light by looking at the shadow",
+    "date": "2026-12-12",
+    "url": "film-hard-soft-light-shadow-edge.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "The giveaway is how sharply light turns into shadow, not how bright the scene is.",
+    "keywords": "filmmaking, hard light, soft light, shadow edge, cinematography, ARRI",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Two ways to change YouTube playback speed on Android",
+    "date": "2026-12-12",
+    "url": "youtube-android-hold-double-speed-vs-playback-setting.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Hold the video for a temporary 2× burst, or use Playback speed when you want the whole explanation slower.",
+    "keywords": "YouTube, Android, playback speed, two-times speed, tutorial",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why stars twinkle even when their light is steady",
+    "date": "2026-12-12",
+    "url": "why-stars-twinkle-earth-atmosphere.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Moving pockets of air bend starlight on its way to the ground. That little flicker doesn’t mean the star is blinking.",
+    "keywords": "stars, twinkling, atmospheric turbulence, starlight, Hubble, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Test what your monitor can accept from a PS5 at 1440p",
+    "date": "2026-12-12",
+    "url": "ps5-test-1440p-output-monitor-120hz-vrr.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "The PS5’s Test 1440p Output checks 60 Hz, 120 Hz and other modes rather than assuming every monitor supports them.",
+    "keywords": "PS5, 1440p, monitor, 120 Hz, VRR, PlayStation video output",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Check the sidewall arrow before rotating directional tyres",
+    "date": "2026-12-12",
+    "url": "directional-tyre-rotation-sidewall-arrow.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Some tyres must keep turning in the same direction, so a simple left-right wheel swap can be the wrong rotation pattern.",
+    "keywords": "directional tyre, tyre rotation, sidewall arrow, rotation direction, staggered wheels",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Can a batter be run out on a no-ball?",
+    "date": "2026-12-12",
+    "url": "cricket-run-out-on-no-ball-keeper-exception.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A no-ball can still lead to a run-out. There’s a narrower exception for a striker who isn’t attempting a run.",
+    "keywords": "cricket laws, MCC, no-ball, run out, wicketkeeper, striker",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "The Apothecary Diaries: which Volume 1 should you start with?",
     "date": "2026-12-12",
     "url": "apothecary-diaries-light-novel-vs-manga-volume-1.html",
