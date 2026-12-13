@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Whisper of the Heart makes unfinished work worth watching",
+    "date": "2026-12-13",
+    "url": "whisper-of-the-heart-yoshifumi-kondo-first-watch.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Studio Ghibli’s coming-of-age film follows a girl who loves stories and has to find out what it feels like to make one.",
+    "keywords": "Whisper of the Heart, Studio Ghibli, Yoshifumi Kondo, Shizuku, Hayao Miyazaki, Aoi Hiiragi",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How restorers clean old movie sound without making it sound new",
+    "date": "2026-12-13",
+    "url": "film-sound-restoration-scratches-noise-original-track.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A click from a damaged reel and the echo in a room are both in the recording. A restorer has to decide which one belongs.",
+    "keywords": "film sound restoration, optical soundtrack, BFI National Archive, remastering, archival film",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Make Windows 11 text bigger without enlarging everything",
+    "date": "2026-12-13",
+    "url": "windows-11-text-size-versus-display-scale.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use the Text size slider if labels are hard to read. Use display Scale if you also want larger buttons and windows.",
+    "keywords": "Windows 11, text size, display scale, accessibility, Windows settings",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why reaching Mercury meant slowing down",
+    "date": "2026-12-13",
+    "url": "mercury-messenger-gravity-assist-slow-down.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Mercury is close to the Sun, but falling inward isn’t the same as arriving slowly enough to enter orbit.",
+    "keywords": "Mercury, MESSENGER, gravity assist, planetary flyby, NASA, heliocentric orbit",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Save Xbox clips before the network copy expires",
+    "date": "2026-12-13",
+    "url": "xbox-network-captures-backup-90-day-check.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "A clip on the Xbox network isn’t a permanent archive. Check what is marked for deletion and verify your backup before clearing anything.",
+    "keywords": "Xbox captures, screenshots, Xbox network, OneDrive, external storage, 90 days",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why an ABS brake pedal can pulse during a hard stop",
+    "date": "2026-12-13",
+    "url": "car-abs-brake-pedal-pulsates-hard-stop.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Rapid pulses during hard braking can be normal. That’s different from a warning light that stays on or a symptom during ordinary driving.",
+    "keywords": "ABS, anti-lock braking system, brake pedal pulse, Hyundai India, road safety",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "What the referee’s raised arm means at a free kick",
+    "date": "2026-12-13",
+    "url": "football-indirect-free-kick-referee-raised-arm-goal.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "An indirect free kick needs another player’s touch before it can produce a goal. Here’s what happens if it goes straight in.",
+    "keywords": "football, indirect free kick, direct free kick, IFAB Law 13, goal kick",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Blue Period starts with a student learning to see like an artist",
     "date": "2026-12-13",
     "url": "blue-period-volume-one-learning-to-see.html",
