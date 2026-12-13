@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Ping Pong begins with two friends who play for different reasons",
+    "date": "2026-12-14",
+    "url": "ping-pong-manga-smile-peco-friendship.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "In Taiyo Matsumoto’s manga, Smile and Peco already know how to play. High school tests what each wants from the game.",
+    "keywords": "Ping Pong, Taiyo Matsumoto, Smile, Peco, table tennis, manga, VIZ",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Spot a rack focus by watching what goes soft",
+    "date": "2026-12-14",
+    "url": "film-rack-focus-sharpness-same-shot.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A filmmaker can redirect your attention without cutting away. Watch one part of the shot blur as another becomes sharp.",
+    "keywords": "rack focus, pull focus, cinema, filmmaking, cinematography",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Share Wi-Fi from a Pixel without reading the password aloud",
+    "date": "2026-12-14",
+    "url": "pixel-share-home-wifi-qr-code.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Show a QR code for the right network and let a guest scan it. Treat the code like the password.",
+    "keywords": "Pixel, Android, Wi-Fi QR code, Google, guest Wi-Fi, share network",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Ceres has bright spots inside a dark crater",
+    "date": "2026-12-14",
+    "url": "ceres-occator-bright-spots-salt-dawn.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "NASA’s Dawn spacecraft found salt-rich deposits in Occator crater. Their brightness is a clue, not a picture of a lake.",
+    "keywords": "Ceres, Dawn spacecraft, Occator crater, Cerealia Facula, salt deposits, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "On PS5, tapping Mute isn’t the same as holding it",
+    "date": "2026-12-14",
+    "url": "ps5-dualsense-mute-button-press-hold-default.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "A short press toggles the mic. A long press can also silence the game. Set a muted default if you don’t want to start with an open mic.",
+    "keywords": "PS5, DualSense, mute button, controller microphone, voice chat, PlayStation",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Read your car’s coolant level with the engine cold",
+    "date": "2026-12-14",
+    "url": "car-coolant-reservoir-level-cold-engine-check.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Check the marked level through the reservoir wall. A hot cooling-system cap is not part of this inspection.",
+    "keywords": "coolant reservoir, cold engine, coolant marks, Hyundai India, i20, cooling system",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Does a block use up one of your three touches in volleyball?",
+    "date": "2026-12-14",
+    "url": "volleyball-block-touch-three-hits-indoor-beach.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Indoor teams still have three hits after a legal block. On the beach, the block counts as the first of three.",
+    "keywords": "volleyball, block touch, three hits, indoor volleyball, beach volleyball, FIVB",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Whisper of the Heart makes unfinished work worth watching",
     "date": "2026-12-13",
     "url": "whisper-of-the-heart-yoshifumi-kondo-first-watch.html",
