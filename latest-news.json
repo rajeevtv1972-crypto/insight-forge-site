@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Blue Period starts with a student learning to see like an artist",
+    "date": "2026-12-13",
+    "url": "blue-period-volume-one-learning-to-see.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Yatora is used to doing well in school. Making a painting gives him a problem he can’t solve by chasing the right answer.",
+    "keywords": "Blue Period, Tsubasa Yamaguchi, Yatora, manga, art, Kodansha",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Can the characters hear that music? One way to listen to a movie",
+    "date": "2026-12-13",
+    "url": "film-diegetic-music-characters-can-hear.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A tune can start inside the scene and then become part of the score. Listen for when its source changes.",
+    "keywords": "film sound, diegetic music, non-diegetic, score, soundtrack",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Read the three update labels on your Android phone",
+    "date": "2026-12-13",
+    "url": "android-version-security-patch-google-play-system-date.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Android version, the security update date and the Google Play system update date tell you different things.",
+    "keywords": "Android, security update, Google Play system update, settings, version",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How a mismatch in Uranus’s orbit helped astronomers find Neptune",
+    "date": "2026-12-13",
+    "url": "neptune-discovery-uranus-orbit-prediction.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "First came a prediction about where to look. Then a telescope confirmed a planet near that position.",
+    "keywords": "Neptune, Uranus, orbit, Le Verrier, Johann Galle, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Move an installed Steam game to another drive on the same PC",
+    "date": "2026-12-13",
+    "url": "steam-move-installed-game-second-drive-same-pc.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Add a second Steam library and use Move. You don’t need to reinstall the Steam client.",
+    "keywords": "Steam, game drive, Storage settings, move installation, Windows, PC gaming",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Find the rear washer without turning on the front one",
+    "date": "2026-12-13",
+    "url": "rear-wiper-washer-which-control-does-what.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "On cars with a rear wiper, the end of the stalk can have separate rear controls. Check the symbols against your manual.",
+    "keywords": "rear wiper, rear washer, Hyundai i20, wiper stalk, washer controls",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "When does the referee stop play after the ball hits them?",
+    "date": "2026-12-13",
+    "url": "football-ball-hits-referee-when-drop-ball.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A touch alone doesn’t stop a football match. What happens next determines whether play continues or restarts with a dropped ball.",
+    "keywords": "football rules, IFAB, referee touch, dropped ball, Law 9, Law 8",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Haikyu!! puts its first rivals on the same team",
     "date": "2026-12-12",
     "url": "haikyu-volume-1-rivals-to-teammates.html",
