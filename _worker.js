@@ -190,9 +190,80 @@ function relatedMarkup(items, url) {
     </section>`;
 }
 
+const RSS_SITE = 'https://insight-forge-site.pages.dev';
+const RSS_LIMIT = 40;
+
+function rssXml(value) {
+  const validXml = Array.from(String(value ?? '')).filter(ch => {
+    const code = ch.codePointAt(0);
+    return code === 9 || code === 10 || code === 13 ||
+      (code >= 32 && code <= 0xd7ff) || (code >= 0xe000 && code <= 0xfffd) ||
+      (code >= 0x10000 && code <= 0x10ffff);
+  }).join('');
+  return escapeAttr(validXml);
+}
+
+function buildRss(feed) {
+  if (!Array.isArray(feed)) throw new Error('Invalid news feed');
+  const seen = new Set();
+  const newest = feed.filter(item => typeof item?.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(item.date))
+    .sort((a, b) => b.date.localeCompare(a.date));
+  const entries = [];
+  for (const item of newest) {
+    if (typeof item.url !== 'string' || typeof item.title !== 'string' ||
+        typeof item.description !== 'string' || !item.title.trim() || !item.description.trim()) continue;
+    const match = /^\/?([a-z0-9][a-z0-9-]*)(?:\.html)?$/.exec(item.url);
+    if (!match || seen.has(match[1])) continue;
+    seen.add(match[1]);
+    const link = RSS_SITE + '/' + match[1];
+    // RSS readers may render descriptions as HTML. Publish only the text.
+    const description = rssXml(escapeText(item.description));
+    const category = typeof item.category === 'string' && item.category.trim() ? '<category>' + rssXml(item.category) + '</category>' : '';
+    entries.push('    <item><title>' + rssXml(item.title) + '</title><link>' + link + '</link><guid isPermaLink="true">' + link + '</guid><description>' + description + '</description>' + category + '</item>');
+    if (entries.length >= RSS_LIMIT) break;
+  }
+  if (!entries.length) throw new Error('No RSS entries');
+  // Source dates have no clock time; keep stable order without inventing pubDates.
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+    '  <channel>',
+    '    <title>Insight Forge</title>',
+    '    <link>' + RSS_SITE + '/</link>',
+    '    <description>New articles and explainers from Insight Forge.</description>',
+    '    <language>en</language>',
+    '    <atom:link href="' + RSS_SITE + '/rss.xml" rel="self" type="application/rss+xml"/>',
+    ...entries,
+    '  </channel>',
+    '</rss>',
+    ''
+  ].join('\n');
+}
+
+async function handleRss(request, env) {
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
+    return new Response(null, { status: 405, headers: { allow: 'GET, HEAD' } });
+  }
+  try {
+    const source = await env.ASSETS.fetch(new Request(new URL('/latest-news.json', request.url)));
+    if (!source.ok) throw new Error('News feed unavailable');
+    const xml = buildRss(await source.json());
+    return new Response(request.method === 'HEAD' ? null : xml, {
+      headers: { 'content-type': 'application/rss+xml; charset=utf-8', 'cache-control': 'public, max-age=300' }
+    });
+  } catch {
+    return new Response(request.method === 'HEAD' ? null : 'Insight Forge RSS is temporarily unavailable.\n', {
+      status: 503,
+      headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '300' }
+    });
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    if (url.pathname === '/rss.xml') return handleRss(request, env);
 
     if (url.pathname === '/api/track' && request.method === 'POST') {
       try {
