@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "MUSHI-SHI The Next Passage makes a mystery out of everyday life",
+    "date": "2026-12-14",
+    "url": "mushi-shi-next-passage-ginko-mystery.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free look at why Ginko tries to understand the strange things people encounter instead of treating them all as enemies.",
+    "keywords": "Mushi-Shi, The Next Passage, Ginko, Yuki Urushibara, anime",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a film cuts to the listener before a line is finished",
+    "date": "2026-12-14",
+    "url": "film-reaction-shot-watch-listener.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A reaction shot can tell you how a line lands before the listener says a word.",
+    "keywords": "reaction shot, film editing, dialogue, close-up",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Make the mouse pointer easier to see in Windows 11",
+    "date": "2026-12-14",
+    "url": "windows-11-mouse-pointer-bigger-inverted.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Enlarge or recolour the pointer without changing your display scaling, and adjust the typing cursor separately if that is what you lose.",
+    "keywords": "Windows 11, Accessibility, pointer size, mouse pointer, text cursor",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Europa Clipper orbits Jupiter instead of Europa",
+    "date": "2026-12-14",
+    "url": "europa-clipper-jupiter-orbit-radiation-flybys.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Repeated close passes let NASA study different parts of the icy moon without keeping the spacecraft in Jupiter’s intense radiation belts.",
+    "keywords": "Europa Clipper, Jupiter, Europa, radiation, flyby, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Save your Minecraft base coordinates before exploring",
+    "date": "2026-12-14",
+    "url": "minecraft-show-coordinates-save-base-java-bedrock.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Show coordinates in Java or Bedrock, record the right numbers, and practise finding your way home before a long trip.",
+    "keywords": "Minecraft, coordinates, Java Edition, Bedrock Edition, base, navigation",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What the headlamp levelling dial does when the car is loaded",
+    "date": "2026-12-14",
+    "url": "car-headlamp-levelling-dial-luggage-low-beam.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Rear passengers and luggage can change where the low beams point. Use the load table for your own car, not a setting from another model.",
+    "keywords": "headlamp levelling, low beam, load, luggage, car owner manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why basketball’s shot clock sometimes resets to 14, not 24",
+    "date": "2026-12-14",
+    "url": "fiba-shot-clock-offensive-rebound-14-seconds.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Under FIBA rules, who controls the ball after it hits the rim determines the reset in a typical rebound.",
+    "keywords": "basketball, FIBA, shot clock, offensive rebound, 14 seconds, rim",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Ping Pong begins with two friends who play for different reasons",
     "date": "2026-12-14",
     "url": "ping-pong-manga-smile-peco-friendship.html",
