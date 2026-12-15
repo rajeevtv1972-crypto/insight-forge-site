@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Barakamon finds comedy in a calligrapher who can’t get any quiet",
+    "date": "2026-12-15",
+    "url": "barakamon-volume-one-calligraphy-island-neighbours.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free look at what happens when Seishuu Handa brings his work habits to a small island.",
+    "keywords": "Barakamon, Satsuki Yoshino, Seishuu Handa, calligraphy, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Deep focus lets two things happen in the same shot",
+    "date": "2026-12-15",
+    "url": "film-deep-focus-watch-foreground-and-background.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "When foreground and background stay sharp, where you look can change what you take from a scene.",
+    "keywords": "deep focus, cinematography, Citizen Kane, Gregg Toland, depth of field",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Screenshot a menu that disappears when you click away",
+    "date": "2026-12-15",
+    "url": "windows-snipping-tool-delay-capture-disappearing-menu.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use Snipping Tool’s delay to open a right-click menu after the countdown starts.",
+    "keywords": "Windows 11, Snipping Tool, delayed screenshot, right-click menu",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How Cassini sampled a hidden ocean without landing on Enceladus",
+    "date": "2026-12-15",
+    "url": "enceladus-cassini-plume-samples-hidden-ocean.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Saturn’s icy moon sends material into space, where Cassini could fly through it and measure particles and gas.",
+    "keywords": "Enceladus, Cassini, Saturn, plume, water ice, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Use a lodestone compass to find your Nether portal again",
+    "date": "2026-12-15",
+    "url": "minecraft-lodestone-compass-nether-home-portal.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "A normal compass can’t guide you home in the Nether. Link it to a lodestone first, and keep a coordinate backup.",
+    "keywords": "Minecraft, Nether, lodestone, compass, portal, navigation",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why a car’s idle stop-start doesn’t switch off at every red light",
+    "date": "2026-12-15",
+    "url": "car-idle-start-stop-red-light-why-skips.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A stop at the lights is only one of the conditions for automatic engine stop. Check what your own car requires.",
+    "keywords": "idle start-stop, Maruti Suzuki, engine auto stop, red light, owner manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "What happens when a football throw-in goes straight into goal?",
+    "date": "2026-12-15",
+    "url": "football-throw-in-directly-into-goal-restart.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A direct throw into either net doesn’t count. Which end it enters determines the restart.",
+    "keywords": "football, IFAB Law 15, throw-in, goal kick, corner kick",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "MUSHI-SHI The Next Passage makes a mystery out of everyday life",
     "date": "2026-12-14",
     "url": "mushi-shi-next-passage-ginko-mystery.html",
