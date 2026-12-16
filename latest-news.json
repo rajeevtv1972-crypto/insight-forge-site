@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Yokohama Kaidashi Kikou takes its time with the end of the world",
+    "date": "2026-12-16",
+    "url": "yokohama-kaidashi-kikou-alpha-coffee-quiet-future.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free starting point for Hitoshi Ashinano’s manga about an android who runs a quiet café.",
+    "keywords": "Yokohama Kaidashi Kikou, Hitoshi Ashinano, Alpha, manga, Seven Seas",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What a cross dissolve does that a straight cut can’t",
+    "date": "2026-12-16",
+    "url": "film-cross-dissolve-two-images-overlap.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Watch both shots share the frame for a moment, and notice what that overlap asks you to connect.",
+    "keywords": "cross dissolve, film editing, transition, fade, straight cut",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Zoom in for a moment with Windows Magnifier",
+    "date": "2026-12-16",
+    "url": "windows-magnifier-shortcut-zoom-without-scaling.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Read a tiny label or diagram without changing display scaling for every app.",
+    "keywords": "Windows 11, Magnifier, keyboard shortcuts, temporary zoom",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Saturn’s rings can look like they’ve disappeared",
+    "date": "2026-12-16",
+    "url": "saturn-rings-edge-on-hubble-earth-view.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "When Earth views the rings edge-on, a wide ring system can shrink to a thin line in the telescope.",
+    "keywords": "Saturn rings, Hubble, ring plane crossing, edge-on",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Steam Winter Sale starts December 17 at 11:30 p.m. IST",
+    "date": "2026-12-16",
+    "url": "steam-winter-sale-2026-india-time-wishlist.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Valve’s sale window in India, plus a quick way to check editions and prices before paying.",
+    "keywords": "Steam Winter Sale 2026, India, IST, Valve, wishlist",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Which KTM 390 models in India have an underbelly exhaust?",
+    "date": "2026-12-16",
+    "url": "ktm-390-india-underbelly-exhaust-check-model.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "KTM lists an underbelly layout for the 390 Duke, 390 Duke R, 390 Enduro R and 2026 390 Adventure. Verify the year on used bikes.",
+    "keywords": "KTM India, KTM 390 Duke, 390 Duke R, 390 Enduro R, 390 Adventure, underbelly exhaust",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Can a penalty taker score from their own rebound off the post?",
+    "date": "2026-12-16",
+    "url": "football-penalty-post-rebound-second-touch.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "During normal play, a rebound off the post alone is different from a save that the goalkeeper gets a hand to.",
+    "keywords": "football, IFAB Law 14, penalty rebound, second touch, goalpost",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Barakamon finds comedy in a calligrapher who can’t get any quiet",
     "date": "2026-12-15",
     "url": "barakamon-volume-one-calligraphy-island-neighbours.html",
