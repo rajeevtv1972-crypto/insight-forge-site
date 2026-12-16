@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "A Silent Voice asks what an apology can actually fix",
+    "date": "2026-12-16",
+    "url": "a-silent-voice-manga-seven-volumes-spoiler-free.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Yoshitoki Oima’s seven-volume manga about bullying, communication and accountability.",
+    "keywords": "A Silent Voice, Yoshitoki Oima, Kodansha, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What a cutaway tells you before the dialogue does",
+    "date": "2026-12-16",
+    "url": "film-cutaway-shot-what-the-audience-notices.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "How a brief detour from the main action can steer your attention without a character explaining what matters.",
+    "keywords": "film editing, cutaway shot, cinematic storytelling",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "How to type with your mouse when a Windows keyboard stops working",
+    "date": "2026-12-16",
+    "url": "windows-11-on-screen-keyboard-without-touchscreen.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use Windows 11’s accessibility keyboard without a working physical keyboard or touchscreen.",
+    "keywords": "Windows 11, on-screen keyboard, OSK, accessibility",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Triton goes around Neptune backwards",
+    "date": "2026-12-16",
+    "url": "neptune-triton-retrograde-orbit-capture-clue.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Triton’s direction of travel is a clue to where Neptune’s biggest moon may have formed.",
+    "keywords": "Triton, Neptune, retrograde orbit, Voyager 2",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "A Steam game backup isn’t necessarily a save backup",
+    "date": "2026-12-16",
+    "url": "steam-game-backup-installed-files-versus-saves.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Before reinstalling Windows, make separate plans for your Steam downloads and the progress you want to keep.",
+    "keywords": "Steam, backup, game saves, Steam Cloud, restore",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why tyre makers often put the newer pair on the rear",
+    "date": "2026-12-16",
+    "url": "replace-two-car-tyres-why-newer-pair-goes-rear.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Replacing only two tyres? Here’s why rear grip matters even on a front-wheel-drive car.",
+    "keywords": "car tyres, tyre replacement, rear axle, wet roads, India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "A short corner can start without the ball leaving the arc",
+    "date": "2026-12-16",
+    "url": "football-short-corner-ball-move-stay-inside-arc.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "What counts as putting the ball in play, and why a teammate needs to take the next touch.",
+    "keywords": "football, IFAB Law 17, short corner, corner arc",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Yokohama Kaidashi Kikou takes its time with the end of the world",
     "date": "2026-12-16",
     "url": "yokohama-kaidashi-kikou-alpha-coffee-quiet-future.html",
