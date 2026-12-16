@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Hikaru no Go makes a board game feel like a rivalry",
+    "date": "2026-12-17",
+    "url": "hikaru-no-go-manga-first-volume-sai.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free way into the manga, even if you’ve never played Go.",
+    "keywords": "Hikaru no Go, Yumi Hotta, Takeshi Obata, manga, VIZ",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How a doorway can hide a cut in a film",
+    "date": "2026-12-17",
+    "url": "film-invisible-cut-doorway-hide-edit.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "The shot looks continuous, but the editor may have switched takes while something blocked the lens.",
+    "keywords": "invisible cut, hidden edit, film editing, doorway, whip pan",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Change what opens PDFs without changing your Windows browser",
+    "date": "2026-12-17",
+    "url": "windows-11-default-app-by-file-extension-pdf.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Windows 11 lets you pick a default app for one file extension at a time.",
+    "keywords": "Windows 11, default apps, PDF, file association",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why one face of Saturn’s moon Iapetus is so dark",
+    "date": "2026-12-17",
+    "url": "saturn-iapetus-dark-side-ice-migration-cassini.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Cassini’s measurements help explain how a thin layer of dark material could sharpen the contrast.",
+    "keywords": "Iapetus, Saturn, Cassini, water ice, thermal segregation",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "When Shift+Tab won’t open the Steam overlay",
+    "date": "2026-12-17",
+    "url": "steam-overlay-shift-tab-per-game-troubleshooting.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Check Steam’s global setting and the individual game before reinstalling anything.",
+    "keywords": "Steam, overlay, Shift+Tab, PC gaming, troubleshooting",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Wheel alignment and balancing fix different problems",
+    "date": "2026-12-17",
+    "url": "wheel-alignment-vs-balancing-pull-shake.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A car that pulls and a steering wheel that shakes can point to different checks at the tyre shop.",
+    "keywords": "wheel alignment, wheel balancing, steering vibration, tyres, India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a defender’s touch doesn’t always reset offside",
+    "date": "2026-12-17",
+    "url": "football-offside-defender-deliberate-play-deflection.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "What referees look for when deciding whether a touch was a deliberate play, a deflection or a save.",
+    "keywords": "football, offside, deliberate play, deflection, IFAB Law 11",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "A Silent Voice asks what an apology can actually fix",
     "date": "2026-12-16",
     "url": "a-silent-voice-manga-seven-volumes-spoiler-free.html",
