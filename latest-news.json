@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Silver Spoon makes a farm school feel like unfamiliar territory",
+    "date": "2026-12-17",
+    "url": "silver-spoon-hiromu-arakawa-farm-school-first-volume.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free look at Hiromu Arakawa’s manga about starting over at an agricultural school.",
+    "keywords": "Silver Spoon, Hiromu Arakawa, Hachiken, manga, Yen Press",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a film sometimes leaves half the frame empty",
+    "date": "2026-12-17",
+    "url": "film-negative-space-empty-frame-composition.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Negative space can make a character feel isolated or make you wait for something to enter the frame.",
+    "keywords": "negative space, composition, cinematography, framing",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Pin the folder you use every day in File Explorer",
+    "date": "2026-12-17",
+    "url": "windows-file-explorer-pin-quick-access-folders.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Keep a project or downloads folder in reach without moving or duplicating it.",
+    "keywords": "Windows 11, File Explorer, Quick access, pin folders",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How Mercury can keep water ice so close to the Sun",
+    "date": "2026-12-17",
+    "url": "mercury-polar-craters-water-ice-messenger.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The floors of some polar craters never see sunlight, even when nearby rims are lit.",
+    "keywords": "Mercury, water ice, polar craters, MESSENGER, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Peaceful Survival isn’t the same as Creative in Minecraft",
+    "date": "2026-12-17",
+    "url": "minecraft-peaceful-survival-vs-creative-mode.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Pick Peaceful if you want the building and gathering loop without the usual hostile-mob pressure.",
+    "keywords": "Minecraft, Peaceful difficulty, Survival mode, Creative mode",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Wipers leaving streaks? Check the glass before buying blades",
+    "date": "2026-12-17",
+    "url": "car-front-wipers-streak-clean-glass-check-blades.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A short check helps tell dirty glass from worn rubber before you need the wipers in rain.",
+    "keywords": "front wipers, windshield streaks, wiper blades, car maintenance, India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a referee counts down before giving a corner against a goalkeeper",
+    "date": "2026-12-17",
+    "url": "football-goalkeeper-eight-seconds-corner-kick-countdown.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The visible hand signal marks the last five seconds of the keeper’s eight-second limit.",
+    "keywords": "football, goalkeeper, eight seconds, IFAB, corner kick",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Hikaru no Go makes a board game feel like a rivalry",
     "date": "2026-12-17",
     "url": "hikaru-no-go-manga-first-volume-sai.html",
