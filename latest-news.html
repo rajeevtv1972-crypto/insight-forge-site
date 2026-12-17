@@ -496,9 +496,13 @@ footer{margin:52px 18px 18px;padding:40px 20px;border-radius:26px;background:#02
  let items=[],active='All';
  const esc=v=>String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#039;');
  const fmt=v=>{const d=new Date(String(v)+'T00:00:00');return isNaN(d)?String(v||''):d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})};
- function bucket(v){const now=new Date();now.setHours(0,0,0,0);const d=new Date(String(v)+'T00:00:00');d.setHours(0,0,0,0);const n=Math.round((now-d)/86400000);if(n===0)return'Today';if(n===1)return'Yesterday';if(n>1&&n<7)return n+' days ago';return'Older'}
+ const indiaCalendar=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'});
+ function todayKey(){const p=Object.fromEntries(indiaCalendar.formatToParts(new Date()).map(x=>[x.type,x.value]));return p.year+'-'+p.month+'-'+p.day}
+ function bucket(v,today){const n=(Date.parse(today+'T00:00:00Z')-Date.parse(v+'T00:00:00Z'))/86400000;if(n===0)return'Today';if(n===1)return'Yesterday';if(n>1&&n<7)return n+' days ago';return'Older'}
  function order(k){return({Today:0,Yesterday:1,'2 days ago':2,'3 days ago':3,'4 days ago':4,'5 days ago':5,'6 days ago':6,Older:99})[k]??98}
  function render(){
+  if(!items.length)return;
+  const today=todayKey();
   const q=input.value.trim().toLocaleLowerCase();
   const filtered=items.filter(item=>{
    if(active!=='All'&&item.category!==active)return false;
@@ -507,12 +511,16 @@ footer{margin:52px 18px 18px;padding:40px 20px;border-radius:26px;background:#02
   });
   summary.textContent=(active==='All'?'All sections':active)+' · newest first';count.textContent=filtered.length+' stor'+(filtered.length===1?'y':'ies');
   if(!filtered.length){groups.innerHTML='<div class="empty">No stories match those filters. Try another topic.</div>';return}
-  const buckets={};filtered.forEach(item=>(buckets[bucket(item.date)]??=[]).push(item));
+  const buckets={};filtered.forEach(item=>(buckets[bucket(item.date,today)]??=[]).push(item));
   groups.innerHTML=Object.keys(buckets).sort((a,b)=>order(a)-order(b)).map(key=>'<section class="group"><div class="group-head"><h3>'+esc(key)+'</h3><span>'+buckets[key].length+' stor'+(buckets[key].length===1?'y':'ies')+'</span></div><div class="list">'+buckets[key].map(item=>'<article class="row"><img class="thumb" src="'+esc(item.image||'social-share.jpg')+'" alt="'+esc(item.alt||item.title)+'" loading="lazy" decoding="async"><div class="row-main"><div class="topline"><span class="cat">'+esc(item.category)+'</span><time class="date" datetime="'+esc(item.date)+'">'+esc(fmt(item.date))+'</time>'+(key==='Today'?'<span class="date fresh">● Fresh</span>':'')+'</div><h3 class="title"><a href="'+esc(item.url)+'">'+esc(item.title)+'</a></h3><p class="desc">'+esc(item.description||item.alt||'Explore the latest Insight Forge story.')+'</p></div><a class="read" href="'+esc(item.url)+'">Read →</a></article>').join('')+'</div></section>').join('');
  }
  filters.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.filter;filters.forEach(x=>x.classList.toggle('active',x===btn));render()}));
  input.addEventListener('input',render);
- (async()=>{try{const r=await fetch(FEED,{cache:'no-store'});if(!r.ok)throw new Error();items=await r.json();items.sort((a,b)=>new Date(b.date)-new Date(a.date));render()}catch(e){summary.textContent='The archive could not be loaded.';groups.innerHTML='<div class="empty">Latest News is temporarily unavailable. Please return to <a href="index.html">Home</a>.</div>'}})();
+ const setControls=enabled=>{input.disabled=!enabled;filters.forEach(btn=>btn.disabled=!enabled)};
+ const validRow=x=>x&&typeof x.title==='string'&&x.title.trim()&&typeof x.category==='string'&&x.category.trim()&&typeof x.url==='string'&&/^[a-z0-9][a-z0-9-]*\.html$/i.test(x.url)&&typeof x.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)&&Number.isFinite(Date.parse(x.date+'T00:00:00Z'));
+ setControls(false);
+ (async()=>{try{const r=await fetch(FEED,{cache:'no-store'});if(!r.ok)throw new Error();const next=await r.json();if(!Array.isArray(next)||!next.length||!next.every(validRow))throw new Error();items=next.slice().sort((a,b)=>b.date.localeCompare(a.date));render();setControls(true)}catch{summary.textContent='Showing saved stories. Search and filters are temporarily unavailable.'}})();
+
 })();
 </script>
 </body></html>
