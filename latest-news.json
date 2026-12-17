@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Blue Giant makes practising jazz as gripping as playing it",
+    "date": "2026-12-17",
+    "url": "blue-giant-jazz-manga-first-omnibus-dai.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free introduction to Shinichi Ishizuka’s manga about an aspiring saxophonist.",
+    "keywords": "Blue Giant, Shinichi Ishizuka, Dai Miyamoto, jazz manga, Seven Seas",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What an establishing shot tells you before anyone speaks",
+    "date": "2026-12-17",
+    "url": "film-establishing-shot-where-scene-takes-place.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A first look at a location can explain where the action is and how the people in it relate.",
+    "keywords": "establishing shot, film composition, editing, geography",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Turn on live captions for a video that doesn’t have subtitles",
+    "date": "2026-12-17",
+    "url": "windows-11-live-captions-win-ctrl-l-local-audio.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Windows 11 can caption audio from your PC, even when the player has no subtitle track.",
+    "keywords": "Windows 11, live captions, accessibility, Win Ctrl L",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How Juno used radio signals to measure Jupiter’s shape",
+    "date": "2026-12-17",
+    "url": "jupiter-juno-radio-occultation-size-shape.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "NASA’s refinement uses the way Jupiter’s atmosphere bends a signal headed to Earth.",
+    "keywords": "Juno, Jupiter, radio occultation, NASA, planet radius",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "My Time at Sandrock is free on Epic until Dec 18 in India",
+    "date": "2026-12-17",
+    "url": "my-time-at-sandrock-free-epic-india-december-2026.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Epic’s India listing shows the PC base game at ₹0 until 9:30 pm IST on December 18.",
+    "keywords": "My Time at Sandrock, Epic Games Store, free game, India, IST, Pathea",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "How to spot a tyre that’s worn more on the inside",
+    "date": "2026-12-17",
+    "url": "tyre-tread-wear-bars-check-inner-edge.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Check across the width as well as around the tyre. The easy-to-see outer edge isn’t enough.",
+    "keywords": "tyre tread, wear bars, uneven wear, Michelin India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "When has a dribbler crossed half court under FIBA’s eight-second rule?",
+    "date": "2026-12-17",
+    "url": "fiba-eight-seconds-ball-frontcourt-dribbler.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The ball crossing the line by itself doesn’t always end the backcourt count.",
+    "keywords": "FIBA, eight seconds, frontcourt, backcourt, basketball",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Silver Spoon makes a farm school feel like unfamiliar territory",
     "date": "2026-12-17",
     "url": "silver-spoon-hiromu-arakawa-farm-school-first-volume.html",
