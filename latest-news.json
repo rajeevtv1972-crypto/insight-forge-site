@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Girls’ Last Tour finds a story in the small things",
+    "date": "2026-12-18",
+    "url": "girls-last-tour-manga-first-volume-small-routines.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The first volume follows Chito and Yuuri through empty streets, with fuel, food and conversation setting the pace.",
+    "keywords": "Girls’ Last Tour, Tsukumizu, Chito, Yuuri, Yen Press",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What production design tells you before an actor speaks",
+    "date": "2026-12-18",
+    "url": "production-design-movie-room-details-explainer.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A film set can tell you who lives there before the camera shows their face.",
+    "keywords": "production design, film sets, props, cinematography, visual storytelling",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Using one earbud? Turn on mono audio in Windows 11",
+    "date": "2026-12-18",
+    "url": "windows-11-mono-audio-one-earbud-accessibility.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Windows can send both stereo channels to each side so you don’t miss audio mixed to the other ear.",
+    "keywords": "Windows 11, mono audio, one earbud, accessibility, stereo channels",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why the dark part of a crescent Moon sometimes glows",
+    "date": "2026-12-18",
+    "url": "earthshine-crescent-moon-faint-outline-explained.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "That faint outline is lit by sunlight reflected off Earth before it reaches the Moon.",
+    "keywords": "earthshine, crescent Moon, reflected sunlight, NASA, Moon viewing",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to find a nearby Joy-Con with your Switch",
+    "date": "2026-12-18",
+    "url": "nintendo-switch-find-controllers-vibration-lost-joy-con.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "The original Switch can make a paired controller vibrate, if it’s awake or able to connect and has charge.",
+    "keywords": "Nintendo Switch, Find Controllers, lost Joy-Con, vibration, paired controller",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "A bump versus a dip in your tyre’s sidewall",
+    "date": "2026-12-18",
+    "url": "tyre-sidewall-bulge-versus-indent-pothole.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "An outward bubble can signal internal damage even if the tyre still holds air.",
+    "keywords": "tyre sidewall bulge, radial tyre, pothole damage, tyre safety, Michelin India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a block can count as goaltending under FIBA rules",
+    "date": "2026-12-18",
+    "url": "fiba-goaltending-ball-downward-flight-backboard.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Watch the ball’s height, its direction and whether it has already touched the backboard.",
+    "keywords": "FIBA, basketball, goaltending, blocked shot, backboard, Article 31",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Delicious in Dungeon makes dinner part of the quest",
     "date": "2026-12-18",
     "url": "delicious-in-dungeon-manga-first-volume-cooking.html",
