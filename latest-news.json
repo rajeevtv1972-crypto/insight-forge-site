@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Delicious in Dungeon makes dinner part of the quest",
+    "date": "2026-12-18",
+    "url": "delicious-in-dungeon-manga-first-volume-cooking.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Ryoko Kui’s first volume turns a party’s dwindling supplies into the reason to keep reading.",
+    "keywords": "Delicious in Dungeon, Dungeon Meshi, Ryoko Kui, Yen Press, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How a match cut makes two different places feel connected",
+    "date": "2026-12-18",
+    "url": "graphic-match-cut-film-shapes-example.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A repeated shape or movement can carry the viewer across a cut, even when the story jumps somewhere new.",
+    "keywords": "graphic match cut, film editing, composition, movement",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Windows 11 sending sound to the wrong screen? Change the output",
+    "date": "2026-12-18",
+    "url": "windows-11-switch-sound-output-hdmi-headphones.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Pick your headphones or speakers without disconnecting the monitor.",
+    "keywords": "Windows 11, HDMI audio, Bluetooth headphones, sound output",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Ganymede’s auroras helped scientists look beneath its ice",
+    "date": "2026-12-18",
+    "url": "ganymede-magnetic-field-aurora-hubble-ocean.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The glow around Jupiter’s largest moon offered a clue to what lies under the surface.",
+    "keywords": "Ganymede, magnetic field, auroras, Galileo, Hubble, Jupiter",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Why Steam doesn’t alert you to every wishlist discount",
+    "date": "2026-12-18",
+    "url": "steam-wishlist-sale-notification-base-game-discount.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "A cheaper deluxe edition doesn’t necessarily trigger an alert for the game you saved.",
+    "keywords": "Steam wishlist, sale notification, base game, discount, Steamworks",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What 91V on a tyre means when you’re buying a replacement",
+    "date": "2026-12-18",
+    "url": "tyre-sidewall-load-index-speed-rating-91v.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Two tyres can share a size but have different load and speed ratings.",
+    "keywords": "tyre load index, tyre speed rating, 91V, Michelin India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why the kicking team can get the lineout after a 50:22",
+    "date": "2026-12-18",
+    "url": "rugby-50-22-kick-who-throws-lineout.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "In rugby union, where the kick starts and whether it bounces before touch both matter.",
+    "keywords": "rugby union, 50:22, lineout, World Rugby, Law 18",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Blue Giant makes practising jazz as gripping as playing it",
     "date": "2026-12-17",
     "url": "blue-giant-jazz-manga-first-omnibus-dai.html",
