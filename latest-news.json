@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "In Hakumei & Mikochi, being tiny changes the whole story",
+    "date": "2026-12-19",
+    "url": "hakumei-mikochi-manga-first-volume-tiny-world.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free introduction to Takuto Kashiki’s manga, where ordinary errands look different from nine centimetres up.",
+    "keywords": "Hakumei and Mikochi, Takuto Kashiki, Yen Press, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How a film’s sound mix tells you what to listen to",
+    "date": "2026-12-19",
+    "url": "movie-sound-mix-dialogue-music-effects-listening.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A scene can contain dialogue, music and traffic at once. The mix decides which of them you notice first.",
+    "keywords": "film sound, sound mixing, dialogue, sound effects, post-production",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Show seconds on the Windows 11 taskbar clock",
+    "date": "2026-12-19",
+    "url": "windows-11-show-seconds-taskbar-clock.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "A built-in setting adds seconds to the clock without a separate app. It can use more power.",
+    "keywords": "Windows 11, taskbar clock, system tray, show seconds",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why the Moon rotates even though we see the same face",
+    "date": "2026-12-19",
+    "url": "moon-far-side-rotates-synchronous-rotation.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The Moon turns once during each orbit. You can model that motion at home with a mug and a chair.",
+    "keywords": "Moon, tidal locking, synchronous rotation, far side, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Make a PS5 gamelist for games you actually play together",
+    "date": "2026-12-19",
+    "url": "ps5-gamelist-library-organise-local-multiplayer.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Create a short local multiplayer list inside Game Library so guests can find options quickly.",
+    "keywords": "PS5, gamelist, Game Library, local multiplayer, Sony",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "How to find and read the wear bars on a car tyre",
+    "date": "2026-12-19",
+    "url": "tyre-tread-wear-bars-how-to-read.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Look inside several main grooves. A worn patch can be easy to miss if you only check the outer edge.",
+    "keywords": "tyre tread, tread wear indicator, wear bar, Michelin India",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a clean catch can stop play in rugby union",
+    "date": "2026-12-19",
+    "url": "rugby-union-mark-own-22-catch-free-kick.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The mark turns certain catches inside a team’s own 22 into free-kicks. A kick-off is an exception.",
+    "keywords": "rugby union, mark, Law 17, own 22, free kick, World Rugby",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Girls’ Last Tour finds a story in the small things",
     "date": "2026-12-18",
     "url": "girls-last-tour-manga-first-volume-small-routines.html",
