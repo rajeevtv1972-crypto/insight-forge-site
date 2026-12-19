@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Wotakoi starts its romance at the office",
+    "date": "2026-12-19",
+    "url": "wotakoi-first-volume-office-romance-hobbies.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Fujita’s first volume finds its comedy in the gap between who coworkers see and who friends already know.",
+    "keywords": "Wotakoi, Fujita, Kodansha, manga, workplace romance",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why some films have black bars on your TV",
+    "date": "2026-12-19",
+    "url": "movie-aspect-ratio-black-bars-letterbox-pillarbox.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "The bars often preserve the edges of the shot. Here’s how to tell a wide picture from a cropped one.",
+    "keywords": "aspect ratio, letterboxing, pillarboxing, TV picture, cinema framing",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Show file extensions in Windows 11 before renaming a file",
+    "date": "2026-12-19",
+    "url": "windows-11-show-file-name-extensions.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Turn on one File Explorer setting to see whether a file ends in .pdf, .docx, .jpg or something else.",
+    "keywords": "Windows 11, File Explorer, file extensions, rename files",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "What NASA’s Roman telescope is orbiting at L2",
+    "date": "2026-12-19",
+    "url": "nasa-roman-l2-quasi-halo-orbit-explained.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Roman travels around the Sun with Earth, but it traces a smaller path around L2 in the moving frame.",
+    "keywords": "Nancy Grace Roman Space Telescope, NASA, L2, quasi-halo orbit, Hubble",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Free up Nintendo Switch storage without deleting your save",
+    "date": "2026-12-19",
+    "url": "nintendo-switch-archive-game-keep-save-data.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use Archive Software on the original Switch family to clear game files and keep your place.",
+    "keywords": "Nintendo Switch, Archive Software, save data, storage, redownload",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What hill-start assist does when you lift off the brake",
+    "date": "2026-12-19",
+    "url": "car-hill-start-assist-not-parking-brake.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A brief brake hold can help you pull away uphill. It isn’t a parking brake or a setting for waiting in traffic.",
+    "keywords": "hill-start assist, hill hold, brakes, parking brake, Hyundai",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Who gets a dropped ball in football?",
+    "date": "2026-12-19",
+    "url": "football-dropped-ball-who-gets-it-law-8.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "It isn’t always the team that touched it last. The ball’s location and likely possession both matter.",
+    "keywords": "football dropped ball, IFAB, Law 8, defending goalkeeper, restart",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "In Hakumei & Mikochi, being tiny changes the whole story",
     "date": "2026-12-19",
     "url": "hakumei-mikochi-manga-first-volume-tiny-world.html",
