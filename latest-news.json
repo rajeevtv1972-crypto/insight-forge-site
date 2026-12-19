@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Flying Witch finds its rhythm in everyday Aomori",
+    "date": "2026-12-20",
+    "url": "flying-witch-volume-one-aomori.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Chihiro Ishizuka starts with a trainee witch moving in with relatives, not a quest to save the world.",
+    "keywords": "Flying Witch, Chihiro Ishizuka, Aomori, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What a repeated outfit can tell you about a film character",
+    "date": "2026-12-20",
+    "url": "film-costumes-repeat-outfit-character.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Watch what stays in the wardrobe as a character’s circumstances change.",
+    "keywords": "costume design, film craft, wardrobe, character",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "How to start a Windows 11 Focus session without an extra app",
+    "date": "2026-12-20",
+    "url": "windows-11-focus-session-clock.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Use the built-in timer and decide which notification distractions to suppress.",
+    "keywords": "Windows 11, Focus session, Clock, do not disturb",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Phobos rises in the west on Mars",
+    "date": "2026-12-20",
+    "url": "mars-phobos-rises-west-deimos-east.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Mars’s moons travel in the same general direction but cross the sky differently.",
+    "keywords": "Mars, Phobos, Deimos, orbit, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to set up one Joy-Con per player on Nintendo Switch",
+    "date": "2026-12-20",
+    "url": "switch-two-joy-con-horizontal-local-two-players.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "If a game supports single Joy-Con play, give each person a controller without buying a second pair.",
+    "keywords": "Nintendo Switch, Joy-Con, SL SR, same-console multiplayer",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why a compact spare tyre is only a temporary replacement",
+    "date": "2026-12-20",
+    "url": "compact-spare-tyre-temporary-not-full-size.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Check the wheel and your car’s manual before treating a spare as a normal tyre.",
+    "keywords": "compact spare, space saver, car tyre, owner manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "What the D outside football’s penalty box is for",
+    "date": "2026-12-20",
+    "url": "football-penalty-arc-d-what-it-means.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The penalty arc marks distance from the spot, not an extension of the box.",
+    "keywords": "football, penalty arc, penalty area, IFAB Law 14",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Wotakoi starts its romance at the office",
     "date": "2026-12-19",
     "url": "wotakoi-first-volume-office-romance-hobbies.html",
