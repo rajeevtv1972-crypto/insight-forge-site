@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Kaguya-sama turns a confession into a contest",
+    "date": "2026-12-20",
+    "url": "kaguya-sama-volume-one-confession-game.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Aka Akasaka makes school council meetings feel like a contest nobody can admit to playing.",
+    "keywords": "Kaguya-sama, Aka Akasaka, romance manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How a match-on-action cut makes two shots feel continuous",
+    "date": "2026-12-20",
+    "url": "film-match-on-action-door-example.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Watch the movement, not the change of camera angle.",
+    "keywords": "film editing, match on action, continuity",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "How Windows Dynamic lock uses your Bluetooth phone",
+    "date": "2026-12-20",
+    "url": "windows-dynamic-lock-bluetooth-phone.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "It can lock a PC when you walk away, but it doesn’t replace Win + L.",
+    "keywords": "Windows 11, Dynamic lock, Bluetooth, sign-in options",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Jupiter’s rings are so hard to see",
+    "date": "2026-12-20",
+    "url": "jupiter-faint-dust-rings-voyager.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Voyager 1 found a dust ring that looks nothing like Saturn’s bright bands.",
+    "keywords": "Jupiter rings, dust, Voyager, Galileo, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to change the language of one Steam game",
+    "date": "2026-12-20",
+    "url": "steam-change-one-game-language.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Try the game’s own Steam properties before changing the entire client.",
+    "keywords": "Steam, game language, Properties, PC gaming",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What a rear fog light does differently from a brake light",
+    "date": "2026-12-20",
+    "url": "rear-fog-light-vs-brake-light.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "One tells drivers where your car is in poor visibility. The other tells them you’re slowing.",
+    "keywords": "rear fog light, brake lights, car lighting",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a rugby try near the touchline makes for a harder conversion",
+    "date": "2026-12-20",
+    "url": "rugby-conversion-try-location-kick-angle.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The kicker can move the ball back, but cannot move the kick to the centre.",
+    "keywords": "rugby union, conversion, try, World Rugby Law 8",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Flying Witch finds its rhythm in everyday Aomori",
     "date": "2026-12-20",
     "url": "flying-witch-volume-one-aomori.html",
