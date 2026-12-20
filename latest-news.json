@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Japan Habba 2027: Which pass do anime fans need?",
+    "date": "2026-12-20",
+    "url": "japan-habba-2027-bengaluru-exhibition-or-concert.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "The Bengaluru festival’s main programme and its evening concert are covered by different ticket options.",
+    "keywords": "Japan Habba, Bengaluru, Studio Orange, anime, tickets",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why filmmakers build miniature sets for big scenes",
+    "date": "2026-12-20",
+    "url": "film-miniatures-why-use-models.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A model can give the camera a real surface to light, even when the full-size setting doesn’t exist.",
+    "keywords": "film miniatures, practical effects, models, filmmaking",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Make the typing cursor easier to find in Windows 11",
+    "date": "2026-12-20",
+    "url": "windows-text-cursor-indicator-thickness.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Give the blinking line a thicker shape or a coloured marker without changing the mouse pointer.",
+    "keywords": "Windows 11, text cursor, accessibility, typing caret",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why an annular eclipse leaves a ring of sunlight",
+    "date": "2026-12-20",
+    "url": "annular-solar-eclipse-ring-of-sunlight.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The Moon crosses the Sun, but its apparent size is too small to cover the whole disc.",
+    "keywords": "annular solar eclipse, Moon, NASA, ring of fire",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Which PS5 can share your digital games offline?",
+    "date": "2026-12-20",
+    "url": "ps5-console-sharing-offline-play-one-console.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "The sharing setting belongs to one PS5 at a time, so check it before replacing a console.",
+    "keywords": "PS5, Console Sharing, Offline Play, PlayStation",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "A speed limiter and cruise control do different jobs",
+    "date": "2026-12-20",
+    "url": "car-speed-limiter-vs-cruise-control.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "One sets a ceiling; the other tries to hold a cruising speed.",
+    "keywords": "speed limiter, cruise control, driving, Hyundai",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why FIBA uses a possession arrow after a held ball",
+    "date": "2026-12-20",
+    "url": "fiba-held-ball-possession-arrow.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The opening tip and a later tie-up don’t usually restart the same way.",
+    "keywords": "basketball, FIBA, held ball, alternating possession",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Kaguya-sama turns a confession into a contest",
     "date": "2026-12-20",
     "url": "kaguya-sama-volume-one-confession-game.html",
