@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "A Bride’s Story makes everyday work worth slowing down for",
+    "date": "2026-12-21",
+    "url": "brides-story-volume-one-kaoru-mori.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Kaoru Mori’s first volume uses an unfamiliar household and its daily routines to draw readers into a historical setting.",
+    "keywords": "Kaoru Mori, A Bride’s Story, historical manga, Yen Press",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How matte paintings make a film set look bigger",
+    "date": "2026-12-21",
+    "url": "film-matte-painting-backgrounds.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A painted skyline can extend a real set without asking the actors to perform on a mountaintop.",
+    "keywords": "matte paintings, filmmaking, visual effects, compositing",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Move the Windows 11 pointer with your number pad",
+    "date": "2026-12-21",
+    "url": "windows-11-mouse-keys-numeric-keypad.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Mouse Keys gives you a way to move and click the pointer when a mouse or touchpad is awkward to use.",
+    "keywords": "Windows 11, Mouse Keys, numeric keypad, accessibility",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Olympus Mons grew so large on Mars",
+    "date": "2026-12-21",
+    "url": "olympus-mons-why-mars-volcano-so-big.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Repeated lava flows and a crust that did not drift over its magma source the way Hawaii does helped build a giant shield volcano.",
+    "keywords": "Olympus Mons, Mars volcano, shield volcano, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Hiding a Steam game isn’t the same as making it private",
+    "date": "2026-12-21",
+    "url": "steam-hide-game-vs-mark-private.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "One option tidies your own library; the other limits what friends can see about a specific game.",
+    "keywords": "Steam, hidden games, private games, Steam library",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What the white and green Auto Hold lights mean",
+    "date": "2026-12-21",
+    "url": "car-auto-hold-white-green-indicator.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "On the Hyundai Tucson, white means Auto Hold is ready; green means it is holding the vehicle at a stop.",
+    "keywords": "Auto Hold, brake hold, Hyundai Tucson, parking brake",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "What ‘use it’ means at a rugby scrum",
+    "date": "2026-12-21",
+    "url": "rugby-scrum-what-use-it-means.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The call is about playing a ball that is already available at the back of a stationary scrum.",
+    "keywords": "rugby union, scrum, use it, World Rugby Law 19",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Japan Habba 2027: Which pass do anime fans need?",
     "date": "2026-12-20",
     "url": "japan-habba-2027-bengaluru-exhibition-or-concert.html",
@@ -1653,7 +1723,7 @@
     "category": "Gaming",
     "title": "Set a PS5 default for smoother motion or sharper graphics",
     "date": "2026-12-10",
-    "url": "ps5-game-presets-performance-resolution-mode.html",
+    "url": "steam-hide-game-vs-mark-private-mode.html",
     "alt": "Insight Forge Gaming section illustration",
     "description": "Game Presets can prefer Performance or Resolution mode in supported games. Check the individual game for the actual options.",
     "keywords": "PS5 game presets, performance mode, resolution mode, frame rate, PlayStation",
