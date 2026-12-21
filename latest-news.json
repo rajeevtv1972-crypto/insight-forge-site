@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "What to Look For in Aria: The Masterpiece, Volume 1",
+    "date": "2026-12-21",
+    "url": "aria-masterpiece-first-volume-neo-venezia.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Kozue Amano’s first Aria volume, from Akari’s gondola training to Neo-Venezia’s unhurried rhythm.",
+    "keywords": "Aria, Kozue Amano, Neo-Venezia, Akari Mizunashi, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a Split Diopter Keeps Near and Far Objects Sharp",
+    "date": "2026-12-21",
+    "url": "split-diopter-close-far-focus-film.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Learn how a split diopter puts two distances in focus at once and how to spot the effect in a film.",
+    "keywords": "split diopter, cinematography, foreground, focus",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Choose Which GPU an App Uses in Windows 11",
+    "date": "2026-12-21",
+    "url": "windows-11-choose-gpu-per-app.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Set a per-app graphics preference on a dual-GPU Windows 11 PC and check whether the setting helps.",
+    "keywords": "Windows 11, graphics settings, GPU preference, hybrid graphics",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How a Tiny Moon Makes Waves in Saturn’s Rings",
+    "date": "2026-12-21",
+    "url": "daphnis-keeler-gap-saturn-ring-waves.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "See why Daphnis curls the edges of Saturn’s Keeler Gap and how Cassini caught the waves casting shadows.",
+    "keywords": "Daphnis, Saturn, Keeler Gap, Cassini, ring waves",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Set Up PS5 3D Audio for a TV or Headphones",
+    "date": "2026-12-21",
+    "url": "ps5-3d-audio-tv-headphones-setup.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Pick the right PS5 sound menu for your setup, then compare 3D audio with stereo at the same listening level.",
+    "keywords": "PS5, 3D Audio, headphones, TV speakers, PlayStation",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What the Tab Under Your Rear-View Mirror Does",
+    "date": "2026-12-21",
+    "url": "rear-view-mirror-day-night-tab-glare.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "The day/night tab cuts glare from headlights behind you, but it also makes the reflection dimmer.",
+    "keywords": "rear-view mirror, anti-glare, day/night mirror, auto-dimming",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "What Deuce and Advantage Mean in Tennis",
+    "date": "2026-12-21",
+    "url": "tennis-deuce-advantage-no-ad.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Follow a tennis game from 40–40 to advantage and see how the no-ad format changes the deciding point.",
+    "keywords": "tennis, deuce, advantage, no-ad scoring, ITF",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "A Bride’s Story makes everyday work worth slowing down for",
     "date": "2026-12-21",
     "url": "brides-story-volume-one-kaoru-mori.html",
