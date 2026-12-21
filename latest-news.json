@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why the First Volume of Wave, Listen to Me! Works on the Page",
+    "date": "2026-12-22",
+    "url": "wave-listen-to-me-first-volume-minare-radio.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free reading guide to Hiroaki Samura’s story about Minare, an accidental radio debut, and a voice that refuses to stay in the background.",
+    "keywords": "Wave Listen to Me, Hiroaki Samura, Minare, Kodansha, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What Fill Light Changes on an Actor’s Face",
+    "date": "2026-12-22",
+    "url": "film-fill-light-shadow-side-face.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Watch the shadow side of a face to see what a cinematographer has chosen to reveal or hold back.",
+    "keywords": "fill light, key light, cinematography, film lighting, contrast",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Find Your Mouse Pointer with One Key in Windows 11",
+    "date": "2026-12-22",
+    "url": "windows-11-find-mouse-pointer-ctrl-ring.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Turn on the built-in Ctrl-key pointer locator, then test it across a large display or multi-monitor desk.",
+    "keywords": "Windows 11, mouse pointer, CTRL, accessibility, monitor",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Rhea Is Saturn’s Second-Largest Moon. Why Does Titan Dwarf It?",
+    "date": "2026-12-22",
+    "url": "saturn-rhea-second-largest-moon-icy.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Use Rhea’s radius and orbit to see why second place can still mean a very different kind of world.",
+    "keywords": "Rhea, Saturn, Titan, icy moons, NASA, Cassini",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Control Which Trophy Screenshots and Videos Your PS5 Saves",
+    "date": "2026-12-22",
+    "url": "ps5-trophy-auto-captures-screenshots-videos.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Choose how the PS5 captures trophy moments without treating screenshots, clips, and trophies as the same thing.",
+    "keywords": "PS5, trophy screenshots, trophy video, auto-captures, media gallery",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Some Cars Tilt Their Side Mirrors in Reverse",
+    "date": "2026-12-22",
+    "url": "why-side-mirrors-tilt-down-in-reverse.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Find out what reverse mirror tilt is for and why a mirror selector can change whether it happens.",
+    "keywords": "reverse parking aid, reverse mirror tilt, side mirrors, Hyundai, parking",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "What ‘Retired Out’ Means on a Cricket Scorecard",
+    "date": "2026-12-22",
+    "url": "cricket-retired-not-out-retired-out-rule.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Learn why the reason a batter leaves matters, when they may resume, and why retirement is not always a dismissal.",
+    "keywords": "cricket, retired out, retired not out, retired hurt, MCC Law 25",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "What to Look For in Aria: The Masterpiece, Volume 1",
     "date": "2026-12-21",
     "url": "aria-masterpiece-first-volume-neo-venezia.html",
