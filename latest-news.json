@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why the First Volume of A Man and His Cat Starts in a Pet Shop",
+    "date": "2026-12-22",
+    "url": "a-man-and-his-cat-first-volume-umi-sakurai.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free reading guide to Umi Sakurai’s manga about an unlikely companionship.",
+    "keywords": "A Man and His Cat, Umi Sakurai, manga, slice of life",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why Actors Sometimes Record Movie Dialogue Twice",
+    "date": "2026-12-22",
+    "url": "film-adr-rerecorded-dialogue-match-performance.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "What automated dialogue replacement does, and why matching a line means more than matching the actor’s lips.",
+    "keywords": "ADR, dialogue replacement, film sound, post production",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Scroll a Background Window Without Bringing It to the Front",
+    "date": "2026-12-22",
+    "url": "windows-11-scroll-inactive-windows-hover.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Use Windows 11’s inactive-window scrolling option to read a reference while typing in another app.",
+    "keywords": "Windows 11, mouse, scroll inactive windows, multitasking",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Jupiter’s Moon Io Has So Many Volcanoes",
+    "date": "2026-12-22",
+    "url": "io-jupiter-moon-tidal-heating-volcanoes.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Io’s changing gravitational squeeze helps explain why this small moon remains intensely volcanic.",
+    "keywords": "Io, Jupiter, tidal heating, volcanoes, Europa, Ganymede",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "PS5 Sound Gone? Check Whether You Held the DualSense Mute Button",
+    "date": "2026-12-22",
+    "url": "ps5-dualsense-mute-button-short-long-press.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "A quick controller check to distinguish microphone mute from muting the console’s audio output.",
+    "keywords": "PS5, DualSense, microphone, mute button, audio",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Your Car May Warn About Traffic You Cannot See Behind It",
+    "date": "2026-12-22",
+    "url": "car-rear-cross-traffic-alert-reversing-parking.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Rear cross-traffic warnings look for vehicles approaching from the sides while you reverse, but are not substitutes for checking.",
+    "keywords": "rear cross traffic, reversing, parking, radar, driver assistance",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "A Throw Hits a Cricket Batter: When Can It Be Obstructing the Field?",
+    "date": "2026-12-22",
+    "url": "cricket-obstructing-field-throw-hits-batter.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "MCC’s interpretation of Law 37 distinguishes a deliberate obstruction from an accidental collision with a throw.",
+    "keywords": "cricket, obstructing the field, Law 37, MCC, IPL",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Planetes Makes Space Travel Feel Like a Job",
     "date": "2026-12-22",
     "url": "planetes-manga-space-debris-first-deluxe-volume.html",
@@ -34,10 +104,10 @@
     "title": "Solar Wind, Flares and CMEs Are Three Different Things",
     "date": "2026-12-22",
     "url": "solar-wind-flare-cme-what-leaves-sun.html",
-    "alt": "Insight Forge Space section illustration",
+    "alt": "Three separate views of the Sun: continuous charged-particle flow, a bright flash of radiation and an expanding magnetized plasma cloud.",
     "description": "Read a space-weather headline by distinguishing a steady particle stream, an outburst of radiation and an erupting cloud of solar material.",
     "keywords": "solar wind, solar flare, coronal mass ejection, space weather, NASA",
-    "image": "image/latest-space.svg"
+    "image": "image/solar-wind-flare-cme.jpg"
   },
   {
     "category": "Gaming",
