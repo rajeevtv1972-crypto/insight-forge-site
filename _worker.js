@@ -263,6 +263,13 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // Preserve links that were previously published with the wrong article slug.
+    if ((request.method === 'GET' || request.method === 'HEAD') &&
+        /^\/steam-hide-game-vs-mark-private-mode(?:\.html)?\/?$/.test(url.pathname)) {
+      url.pathname = '/ps5-game-presets-performance-resolution-mode';
+      return Response.redirect(url.href, 301);
+    }
+
     if (url.pathname === '/rss.xml') return handleRss(request, env);
 
     if (url.pathname === '/api/track' && request.method === 'POST') {
