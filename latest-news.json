@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why The Girl From the Other Side Makes an Ordinary Touch Matter",
+    "date": "2026-12-23",
+    "url": "girl-from-the-other-side-first-volume-touch.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Nagabe’s opening volume, where a boundary between two worlds makes ordinary kindness complicated.",
+    "keywords": "Nagabe, The Girl From the Other Side, Shiva, Teacher, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why Two Films at 24 FPS Can Make Motion Look Different",
+    "date": "2026-12-23",
+    "url": "film-shutter-speed-motion-blur-same-frame-rate.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Frame rate and exposure time do different jobs. Compare the blur of a moving hand to see how shutter speed changes a shot.",
+    "keywords": "film shutter speed, 24 fps, motion blur, shutter angle, cinematography",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Stop an Unneeded App Opening Every Time You Sign In to Windows 11",
+    "date": "2026-12-23",
+    "url": "windows-11-startup-apps-task-manager-impact.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Use Startup apps in Windows Settings or Task Manager to manage programs without uninstalling them.",
+    "keywords": "Windows 11, Startup apps, Task Manager, startup impact, settings",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Dust Devils Can Leave Dark Tracks on Mars",
+    "date": "2026-12-23",
+    "url": "mars-dust-devil-dark-tracks.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "NASA orbital images show how swirling winds remove light-coloured dust and expose darker terrain, leaving temporary marks.",
+    "keywords": "Mars, dust devils, NASA Mars Odyssey, surface dust, planetary science",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "One Friend Too Loud on PS5? Change Their Chat Volume Separately",
+    "date": "2026-12-23",
+    "url": "ps5-party-chat-adjust-one-player-volume.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Adjust an individual player in a PS5 voice chat instead of turning everyone down, and distinguish party audio from game chat.",
+    "keywords": "PS5, party voice chat, player volume, audio balance, PlayStation",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why AUTO Wipers Can Move When You Wash a Car",
+    "date": "2026-12-23",
+    "url": "car-auto-wipers-rain-sensor-car-wash.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Rain-sensing windscreen wipers react to moisture near a sensor, which is why some manuals advise switching them off before washing.",
+    "keywords": "automatic wipers, rain sensor, windshield, car wash, Hyundai",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "When Does FIBA’s Three-Second Rule Actually Start?",
+    "date": "2026-12-23",
+    "url": "fiba-basketball-three-second-restricted-area-clock.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The offensive three-second count depends on live-ball control in the frontcourt and a running game clock, not just standing in the paint.",
+    "keywords": "basketball, FIBA, three seconds, restricted area, paint, Article 26",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "March Comes in Like a Lion Is About More Than Winning at Shogi",
     "date": "2026-12-23",
     "url": "march-comes-in-like-a-lion-first-volume-shogi-home.html",
