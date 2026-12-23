@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "March Comes in Like a Lion Is About More Than Winning at Shogi",
+    "date": "2026-12-23",
+    "url": "march-comes-in-like-a-lion-first-volume-shogi-home.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free look at how Chica Umino’s first manga volume balances professional competition and everyday companionship.",
+    "keywords": "March Comes in Like a Lion, Chica Umino, Rei Kiriyama, shogi, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a Quiet Film Scene Still Has a Soundtrack",
+    "date": "2026-12-23",
+    "url": "film-room-tone-why-silence-has-sound.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Room tone helps editors make dialogue cuts feel like they belong to the same physical space.",
+    "keywords": "film sound, room tone, ambience, dialogue editing",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Try Windows 11 Color Filters When Two Screen Colours Look Alike",
+    "date": "2026-12-23",
+    "url": "windows-11-color-filters-distinguish-screen-colors.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Use Accessibility’s colour filters to test a different screen palette without modifying your files.",
+    "keywords": "Windows 11, color filters, accessibility, screen colours",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Apollo Tracks Are Still Visible on the Moon",
+    "date": "2026-12-23",
+    "url": "moon-apollo-footprints-tracks-lunar-regolith.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "NASA’s lunar orbiter can see patches of disturbed ground left by astronauts and rovers, even decades later.",
+    "keywords": "Moon, Apollo, Lunar Reconnaissance Orbiter, regolith, astronaut tracks",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Charge a DualSense in PS5 Rest Mode Without Leaving the Console Fully On",
+    "date": "2026-12-23",
+    "url": "ps5-dualsense-charge-usb-ports-rest-mode.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "If controller charging stops when PS5 enters rest mode, check the USB power setting first.",
+    "keywords": "PS5, DualSense, USB charging, rest mode, power saving",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Rear Seat Belt Symbols May Light Up Even with Empty Seats",
+    "date": "2026-12-23",
+    "url": "car-rear-seat-belt-warning-light-empty-seat.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Rear seat belt reminders may briefly display at start-up; model-specific warnings are different from proof of a passenger.",
+    "keywords": "seat belt warning, rear seats, dashboard, car safety",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a Badminton Service Judge Watches the Whole Shuttle",
+    "date": "2026-12-23",
+    "url": "badminton-service-height-whole-shuttle-115-metres.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The fixed-height BWF service law uses the shuttle’s height at contact, not the server’s waist.",
+    "keywords": "badminton, service height, BWF, law 9.1.6, service fault",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why the First Volume of A Man and His Cat Starts in a Pet Shop",
     "date": "2026-12-22",
     "url": "a-man-and-his-cat-first-volume-umi-sakurai.html",
