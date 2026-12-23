@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Astra Lost in Space Starts With a Group of Strangers",
+    "date": "2026-12-24",
+    "url": "astra-lost-in-space-first-volume-team-survival.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free reading guide to Kenta Shinohara’s first volume, where a school excursion becomes a problem of survival and teamwork.",
+    "keywords": "Astra Lost in Space, Kenta Shinohara, Aries Spring, manga, space adventure",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What the Shoulder in an Over-the-Shoulder Shot Is Doing",
+    "date": "2026-12-24",
+    "url": "film-over-the-shoulder-shot-conversation-distance.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A guide to understanding how a foreground shoulder establishes who is listening and how two people occupy the same scene.",
+    "keywords": "over the shoulder shot, film composition, dialogue, OTS, cinematography",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Wrong Symbol When Typing? Check Your Windows 11 Keyboard Layout",
+    "date": "2026-12-24",
+    "url": "windows-11-switch-keyboard-layout-win-space.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Switch input layouts with Windows + Space without changing the language of your menus or replacing your keyboard.",
+    "keywords": "Windows 11, keyboard layout, Windows Space, input language, typing",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why a Crescent Venus Can Look Bigger Than a Nearly Full Venus",
+    "date": "2026-12-24",
+    "url": "venus-crescent-apparent-size-orbit.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Venus changes both its illuminated fraction and apparent diameter as it moves relative to Earth and the Sun.",
+    "keywords": "Venus, phases, orbital geometry, apparent size, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Change a DualSense Button Assignment on PS5 Without an Extra Controller",
+    "date": "2026-12-24",
+    "url": "ps5-dualsense-accessibility-custom-button-assignments.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use the console’s accessibility settings to remap supported buttons on the standard DualSense wireless controller.",
+    "keywords": "PS5, DualSense, custom button assignments, accessibility, controller settings",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why the Rear Wiper Can Start When You Reverse",
+    "date": "2026-12-24",
+    "url": "car-rear-wiper-automatic-reverse-front-wipers.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Some cars link rear wiping to reverse gear and active front wipers. Understand the feature before assuming a switch is faulty.",
+    "keywords": "rear wiper, reverse gear, automatic rear wiper, Hyundai owner manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Do Tennis Doubles Partners Have to Alternate Every Shot?",
+    "date": "2026-12-24",
+    "url": "tennis-doubles-receiving-order-not-rally-order.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Tennis doubles fixes the receiving order for service points within a set, but teammates need not take turns on every rally stroke.",
+    "keywords": "tennis doubles, receiving order, ITF Rules of Tennis, Rule 15",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why The Girl From the Other Side Makes an Ordinary Touch Matter",
     "date": "2026-12-23",
     "url": "girl-from-the-other-side-first-volume-touch.html",
