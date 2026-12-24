@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Anime India Bengaluru 2027: Which Pass Should You Choose?",
+    "date": "2026-12-24",
+    "url": "anime-india-bengaluru-2027-expo-concert-pass-guide.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Compare the advertised expo, collector badge and concert passes for the February anime convention at Palace Grounds.",
+    "keywords": "Anime India Bengaluru, Palace Grounds, anime convention, tickets, Rica Matsumoto, Tetsuro Araki",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a Handheld Film Shot Can Feel More Immediate",
+    "date": "2026-12-24",
+    "url": "film-handheld-camera-vs-stable-shot.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Look at how camera movement changes the feeling of a scene even when the framing stays almost the same.",
+    "keywords": "film, cinematography, handheld camera, camera movement, framing",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Make One Windows 11 Monitor Easier to Read Without Lowering Its Resolution",
+    "date": "2026-12-24",
+    "url": "windows-11-external-monitor-scale-vs-resolution.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Set display scaling separately from resolution when a laptop and external screen have different pixel densities.",
+    "keywords": "Windows 11, display scale, monitor, resolution, external display",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why a Day on Mercury Can Last Two Mercury Years",
+    "date": "2026-12-24",
+    "url": "mercury-solar-day-two-orbits.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "A rotation, an orbit and a solar day are different measurements. Mercury makes that distinction unusually clear.",
+    "keywords": "Mercury, solar day, spin orbit resonance, astronomy, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Fortune Seller on Epic: A Free Shopkeeping Roguelike Until 9:30 PM IST",
+    "date": "2026-12-24",
+    "url": "fortune-seller-epic-free-december-24-2026.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "The Epic store lists a limited-time base-game giveaway on 24 December, plus Windows and Mac support.",
+    "keywords": "Fortune Seller, Epic Games Store, December 24 2026, free PC games, roguelike",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Your Car Can Switch Recirculation Off by Itself",
+    "date": "2026-12-24",
+    "url": "car-air-recirculation-automatically-switches-off.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "On some cars automatic ventilation changes the cabin air intake to reduce moisture and improve air quality.",
+    "keywords": "car climate control, recirculation, auto dehumidify, Hyundai, fresh air",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Can a Substitute Fielder Bowl or Keep Wicket in Cricket?",
+    "date": "2026-12-24",
+    "url": "cricket-substitute-fielder-bowl-captain-wicketkeeper.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "MCC Law 24 separates an ordinary temporary substitute from a replacement who becomes part of the nominated side.",
+    "keywords": "cricket laws, substitute fielder, wicketkeeper, MCC Law 24, nominated player",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Astra Lost in Space Starts With a Group of Strangers",
     "date": "2026-12-24",
     "url": "astra-lost-in-space-first-volume-team-survival.html",
