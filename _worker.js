@@ -107,52 +107,46 @@ function articlePath(pathname) {
   return pathname.replace(/^\/+|\/+$/g, '').replace(/\.html$/i, '');
 }
 
+// Related cards must stay cheap enough to render on the free Pages Worker.
+  // Restrict matching to the article's editorial category first. Avoid parsing
+  // hundreds of URLs and normalizing the whole archive on every reader visit.
 function relatedStories(current, feed, keywords) {
-  const currentUrl = new URL(current.url);
-  const currentPath = articlePath(currentUrl.pathname);
-  const currentTerms = new Set(
-    normalize((keywords || '') + ' ' + (current?.title || '') + ' ' + (current?.category || ''))
-      .split(/\s+/)
-      .filter(token => token.length > 2)
-  );
+  const currentPath = articlePath(new URL(current.url).pathname);
+  const currentTitle = normalize(current.title);
+  const terms = [...new Set(normalize((keywords || '') + ' ' + currentTitle)
+    .split(/\s+/).filter(token => token.length > 3))].slice(0, 18);
+  const candidates = feed.filter(item => typeof item?.url === 'string' &&
+    /^\/?[a-z0-9][a-z0-9-]*(?:\.html)?$/i.test(item.url) &&
+    articlePath(item.url) !== currentPath);
+  const category = candidates.filter(item => item.category === current.category);
+  const pool = category.length >= 4 ? category : candidates.filter(item => item.category !== current.category).slice(0,24).concat(category);
+  return pool.map(item => {
+    const title = String(item.title || '').toLowerCase();
+    const details = (String(item.keywords || '') + ' ' + String(item.description || '')).toLowerCase();
+    let score = item.category === current.category ? 12 : 0;
+    for (const term of terms) {
+      if (title.includes(term)) score += 5;
+      else if (details.includes(term)) score += 2;
+    }
+    return {item, score};
+  }).sort((a,b) => b.score - a.score || String(b.item.date).localeCompare(String(a.item.date)))
+    .slice(0,4).map(entry => entry.item);
+}
 
-  return feed
-    .filter(item => {
-      if (!item?.url) return false;
-      try {
-        const candidate = new URL(item.url, currentUrl.origin + '/');
-        return candidate.origin !== currentUrl.origin || articlePath(candidate.pathname) !== currentPath;
-      } catch {
-        return false;
-      }
-    })
-    .map(item => {
-      const itemTerms = new Set(
-        normalize((item.title || '') + ' ' + (item.category || '') + ' ' + (item.keywords || '') + ' ' + (item.description || '') + ' ' + (item.alt || ''))
-          .split(/\s+/)
-          .filter(token => token.length > 2)
-      );
-
-      let score = 0;
-      if (item.category === current.category) score += 12;
-
-      for (const term of currentTerms) {
-        if (itemTerms.has(term)) score += 2;
-      }
-
-      const currentTitle = normalize(current.title);
-      const itemTitle = normalize(item.title);
-      const currentTitleTokens = currentTitle.split(/\s+/).filter(t => t.length > 3);
-      for (const token of currentTitleTokens) {
-        if (itemTitle.includes(token)) score += 3;
-      }
-
-      return { item, score };
-    })
-    .filter(entry => entry.score > 0)
-    .sort((a, b) => b.score - a.score || String(b.item.date).localeCompare(String(a.item.date)))
-    .slice(0, 4)
-    .map(entry => entry.item);
+// A deployment replaces the underlying static feed. Keep parsed data for at
+// most one minute per isolate; failed reads are never cached.
+let editorialFeedCache = null;
+let editorialFeedExpires = 0;
+async function getEditorialFeed(env, requestUrl) {
+  const now = Date.now();
+  if (editorialFeedCache && now < editorialFeedExpires) return editorialFeedCache;
+  const response = await env.ASSETS.fetch(new Request(new URL('/latest-news.json', requestUrl)));
+  if (!response.ok) return null;
+  const feed = await response.json();
+  if (!Array.isArray(feed)) return null;
+  editorialFeedCache = feed;
+  editorialFeedExpires = now + 60000;
+  return feed;
 }
 
 function relatedMarkup(items, url) {
@@ -322,9 +316,8 @@ export default {
 
     if (isLikelyArticle) {
       try {
-        const feedResponse = await env.ASSETS.fetch(new Request(new URL('/latest-news.json', request.url)));
-        if (feedResponse.ok) {
-          const feed = await feedResponse.json();
+        const feed = await getEditorialFeed(env, request.url);
+        if (feed) {
           const normalizedPath = articlePath(pathname);
           const item = Array.isArray(feed) ? feed.find(entry =>
             entry && articlePath(String(entry.url || '')) === normalizedPath
@@ -370,8 +363,8 @@ export default {
     }
 
 
-    function detectTopic(meta, sourceHtml) {
-      const text = normalize((meta?.title || '') + ' ' + (meta?.description || '') + ' ' + (meta?.keywords || '') + ' ' + (sourceHtml || '').slice(0, 12000));
+    function detectTopic(meta) {
+      const text = normalize((meta?.title || '') + ' ' + (meta?.description || '') + ' ' + (meta?.keywords || ''));
       const topics = [
         {name:'Marvel', patterns:['marvel','avengers','mcu','endgame','doomsday'], url:'/movies.html'},
         {name:'Dragon Ball', patterns:['dragon ball','beerus','goku','vegeta'], url:'/anime.html'},
@@ -396,7 +389,7 @@ export default {
       return {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:list};
     }
 
-    const breadcrumbTopic = articleMeta ? detectTopic(articleMeta, articleHtml) : null;
+    const breadcrumbTopic = articleMeta ? detectTopic(articleMeta) : null;
     const breadcrumbData = articleMeta ? buildBreadcrumbData(articleMeta, breadcrumbTopic, url) : null;
     const breadcrumbStyles = articleMeta ? [
       '<style>',
