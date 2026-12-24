@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Skip and Loafer Begins With an Unfamiliar School",
+    "date": "2026-12-25",
+    "url": "skip-and-loafer-volume-one-new-school.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Misaki Takamatsu’s first volume and how a move to Tokyo turns ordinary school interactions into a story.",
+    "keywords": "Skip and Loafer, Misaki Takamatsu, Mitsumi, manga, school comedy",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How a Tracking Shot Makes You Travel With a Character",
+    "date": "2026-12-25",
+    "url": "film-tracking-shot-camera-moves-with-subject.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "See the difference between moving through a scene with a character and watching them from a stationary camera.",
+    "keywords": "tracking shot, dolly shot, cinematography, camera movement, film editing",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Set Windows 11 Active Hours to Avoid Inconvenient Update Restarts",
+    "date": "2026-12-25",
+    "url": "windows-11-active-hours-restart-updates.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Tell Windows when you normally use your PC without switching off security updates.",
+    "keywords": "Windows 11, Windows Update, active hours, restart, advanced options",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Neptune’s Cold Atmosphere Can Still Have Enormous Winds",
+    "date": "2026-12-25",
+    "url": "neptune-winds-speed-cold-ice-giant.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Neptune is far from the Sun, but its atmosphere moves at extraordinary speeds. Here is what NASA’s measurements tell us.",
+    "keywords": "Neptune, ice giant, wind speed, methane clouds, planetary atmospheres",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Move an Installed PS5 Game to M.2 Storage Without Downloading It Again",
+    "date": "2026-12-25",
+    "url": "ps5-m2-ssd-move-installed-game.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use the PlayStation storage menu to relocate existing games to a compatible installed M.2 SSD.",
+    "keywords": "PS5, PlayStation, M.2 SSD, storage, Game Library, Move Games and Apps",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Lane Departure Warning and Lane Keeping Assist Are Not the Same",
+    "date": "2026-12-25",
+    "url": "lane-departure-warning-vs-lane-keeping-assist.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand the difference between a warning that asks you to steer and assistance that can help turn the wheel.",
+    "keywords": "lane departure warning, lane keeping assist, driver assistance, Hyundai, ADAS",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Can a Volleyball Player Jump From Behind the End Line and Land Inside?",
+    "date": "2026-12-25",
+    "url": "volleyball-jump-serve-end-line-foot-fault.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The indoor volleyball service rule explains why landing inside the court after a jump serve may be perfectly legal.",
+    "keywords": "volleyball, FIVB, service, jump serve, foot fault, rule 12.4.3",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Anime India Bengaluru 2027: Which Pass Should You Choose?",
     "date": "2026-12-24",
     "url": "anime-india-bengaluru-2027-expo-concert-pass-guide.html",
