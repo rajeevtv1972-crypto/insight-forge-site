@@ -1,4 +1,4 @@
-const THEME_HREF = '/css/liquid-glass.css?v=3';
+const THEME_HREF = '/css/liquid-glass.css?v=4';
 const FAVICON_HREF = '/favicon.svg?v=1';
 const SITE_NAME = 'Insight Forge';
 
@@ -578,6 +578,27 @@ ${articleMeta.datePublished ? `<meta property="article:published_time" content="
       .on('html', {
         element(element) {
           element.setAttribute('data-insight-forge-theme', 'liquid-glass');
+          // Distinguish reading pages from indexes without changing source articles.
+          const layout = isLikelyArticle ? 'article' :
+            (!routePath || routePath === 'index') ? 'home' :
+            ['anime','movies','tech','gaming','space-science','sports','automobile'].includes(routePath) ? 'category' :
+            routePath === 'latest-news' ? 'archive' : routePath === 'search' ? 'search' : 'info';
+          element.setAttribute('data-if-layout', layout);
+        }
+      })
+      .on('nav a[href]', {
+        element(element) {
+          try {
+            const target = new URL(element.getAttribute('href'), url);
+            if (target.origin !== url.origin || target.hash) return;
+            const linkedRoute = articlePath(target.pathname).toLowerCase().replace(/^index$/, '');
+            const currentRoute = routePath.replace(/^index$/, '');
+            if (linkedRoute === currentRoute) element.setAttribute('aria-current', 'page');
+            else if (articleMeta) {
+              const categoryRoutes = {Anime:'anime',Movies:'movies',Technology:'tech',Space:'space-science',Gaming:'gaming',Automobile:'automobile',Sports:'sports'};
+              if (linkedRoute === categoryRoutes[articleMeta.category]) element.setAttribute('data-if-section', 'true');
+            }
+          } catch {}
         }
       })
       .on('main img', {
