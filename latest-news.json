@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Insomniacs After School Begins in an Empty Observatory",
+    "date": "2026-12-25",
+    "url": "insomniacs-after-school-volume-one-observatory.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free look at how Makoto Ojiro gives two sleepless students a quiet place to begin a friendship.",
+    "keywords": "Insomniacs After School, Makoto Ojiro, Ganta Nakami, Isaki Magari, manga, astronomy club",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How a Tilt Shot Reveals Height Without Moving the Camera",
+    "date": "2026-12-25",
+    "url": "film-tilt-shot-vertical-camera-movement.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A simple way to distinguish a camera tilt from a pan, a moving camera and a tilted horizon.",
+    "keywords": "tilt shot, camera movement, cinematography, film, vertical reveal",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Use Windows 11 Clipboard History Without Losing the Last Thing You Copied",
+    "date": "2026-12-25",
+    "url": "windows-11-clipboard-history-copy-multiple-items.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Recover earlier copied text with Windows + V, pin reusable items and keep sensitive information out of clipboard history.",
+    "keywords": "Windows 11, clipboard history, Windows V, copy paste, privacy, productivity",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why One Crater Dominates Saturn’s Small Moon Mimas",
+    "date": "2026-12-25",
+    "url": "mimas-herschel-crater-one-third-moon-diameter.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The Herschel crater spans about one third of Mimas itself, a striking clue to impacts on small icy worlds.",
+    "keywords": "Mimas, Saturn moon, Herschel crater, Cassini, NASA, impact crater",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Check Each Nintendo Switch Controller’s Battery Before Local Multiplayer",
+    "date": "2026-12-25",
+    "url": "nintendo-switch-check-each-controller-battery.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use the Controllers screen to spot which paired controller has low charge before starting a shared game.",
+    "keywords": "Nintendo Switch, Joy-Con, controller battery, local multiplayer, HOME Menu",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Tyre Rotation Patterns Depend on Your Car and Tyres",
+    "date": "2026-12-25",
+    "url": "tyre-rotation-directional-tyres-owner-manual.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand why swapping front and rear tyres is not always the same as crossing them from one side to the other.",
+    "keywords": "tyre rotation, directional tyres, tyre maintenance, car owner manual, tread wear",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "In Table Tennis, Is an Edge Ball In or Out?",
+    "date": "2026-12-25",
+    "url": "table-tennis-edge-ball-top-versus-vertical-side.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The legal playing surface includes the top edge but excludes the vertical side of the table. Here is how that changes a rally.",
+    "keywords": "table tennis, edge ball, side ball, ITTF, playing surface, rules",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Skip and Loafer Begins With an Unfamiliar School",
     "date": "2026-12-25",
     "url": "skip-and-loafer-volume-one-new-school.html",
