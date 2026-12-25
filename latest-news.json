@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Blue Box Makes Training Part of Its Romance",
+    "date": "2026-12-25",
+    "url": "blue-box-volume-one-badminton-basketball.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Kouji Miura’s first volume and the athletic routines that bring its two leads together.",
+    "keywords": "Blue Box, Kouji Miura, Taiki Inomata, Chinatsu Kano, badminton, basketball, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a Jump Cut Makes Time Suddenly Leap Forward",
+    "date": "2026-12-25",
+    "url": "film-jump-cut-remove-time-single-shot.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Learn to spot the missing middle of a continuous shot and use that interruption intentionally in your own videos.",
+    "keywords": "jump cut, time compression, editing, filmmaking, Premiere Pro, continuity",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Keep Windows 11 App Notifications Without the Pop-Up Banners",
+    "date": "2026-12-25",
+    "url": "windows-11-hide-app-notification-banners.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Use separate notification controls to reduce interruptions while keeping useful alerts available in Notification Center.",
+    "keywords": "Windows 11, notifications, banners, notification center, app settings, productivity",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Saturn’s Moon Hyperion Looks Like a Sponge",
+    "date": "2026-12-25",
+    "url": "hyperion-porous-moon-saturn-craters.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Cassini observations reveal how an unusually porous icy moon may form craters differently from denser worlds.",
+    "keywords": "Hyperion, Saturn, Cassini, porous moon, impact craters, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How Sea of Stars Turns a Solo RPG Into a Three-Player Adventure",
+    "date": "2026-12-25",
+    "url": "sea-of-stars-local-co-op-three-players.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "What to expect when sharing the turn-based adventure locally with a second or third player.",
+    "keywords": "Sea of Stars, Sabotage Studio, local co-op, Dawn of Equinox, Sunset Edition, RPG",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Automatic Headlights and High Beam Assist Do Different Jobs",
+    "date": "2026-12-25",
+    "url": "automatic-headlights-versus-high-beam-assist.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand what each lighting feature detects and when drivers still need to choose the correct lights themselves.",
+    "keywords": "automatic headlights, high beam assist, ambient light sensor, headlamp, driver assistance",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "When a Tennis Ball Clips a Line, Which Court Is It In?",
+    "date": "2026-12-25",
+    "url": "tennis-ball-touches-line-singles-doubles-court.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "The line is part of the court it marks, but singles, doubles and service boundaries are not interchangeable.",
+    "keywords": "tennis line call, singles, doubles, service box, ITF rule 12, tennis rules",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Insomniacs After School Begins in an Empty Observatory",
     "date": "2026-12-25",
     "url": "insomniacs-after-school-volume-one-observatory.html",
