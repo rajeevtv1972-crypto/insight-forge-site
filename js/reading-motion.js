@@ -6,7 +6,6 @@
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const fine = matchMedia('(hover: hover) and (pointer: fine)');
   const icon = name => ({
     bookmark:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z" stroke-linejoin="round"/></svg>',
     top:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 13 6-6 6 6M12 7v13" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -119,64 +118,147 @@
       return el;
     }
 
-    // Real sliding navigation/filter selection. Pointer hover does not alter current page.
+    // Selection-driven tab pill. FLIP (first/last geometry) keeps movement
+    // on the pill itself; labels and click targets stay in their normal layout.
+    // A short-lived, same-tab handoff lets full-page navigations continue the
+    // glide without delaying navigation or storing a browsing history.
+    const glideKey = 'insightForgeTabGlideV1';
+    const routeKey = input => {
+      try {
+        const u = new URL(input,location.href);
+        if(u.origin!==location.origin)return null;
+        const route=u.pathname.replace(/\.html$/i,'').replace(/\/+$/,'');
+        return (!route||route==='/index')?'/':route.toLowerCase();
+      }catch{return null;}
+    };
+    let incoming = null;
+    try {
+      const pending=JSON.parse(sessionStorage.getItem(glideKey)||'null');
+      sessionStorage.removeItem(glideKey);
+      const age=Date.now()-Number(pending?.at);
+      if(pending && typeof pending.from==='string' && pending.to===routeKey(location.href) && age>=0 && age<15000)incoming=pending;
+    }catch{}
     function sliding(wrap, selector, activeSelector, isFilter=false) {
-      if (!wrap || wrap.querySelector('.if-slide-pill')) return;
+      if(!wrap||wrap.querySelector('.if-slide-pill'))return;
       wrap.classList.add('if-slide-wrap');
-      const pill = create('span','if-slide-pill');
+      const pill=create('span','if-slide-pill');
       pill.setAttribute('aria-hidden','true');
       wrap.appendChild(pill);
-      const select = () => $(activeSelector,wrap);
-      let preview = null, scheduled = 0, lastTarget = null;
-      function place(target, instant=false) {
-        if (!target || !target.isConnected || !target.getClientRects().length) {
-          pill.dataset.visible = 'false'; wrap.removeAttribute('data-ready'); lastTarget = null; return;
+      const tabs=()=> $$(selector,wrap);
+      function select(){
+        if(isFilter)return $(activeSelector,wrap);
+        const exact=tabs().find(t=>t.tagName==='A'&&routeKey(t.href)===routeKey(location.href));
+        if(exact){
+          // Search and FAQ links can be inserted after the HTML was rewritten.
+          for(const tab of tabs())if(tab!==exact&&tab.getAttribute('aria-current')==='page')tab.removeAttribute('aria-current');
+          exact.setAttribute('aria-current','page');
+          return exact;
         }
-        const a=target.getBoundingClientRect(), b=wrap.getBoundingClientRect();
-        if (!a.width || !a.height) return;
-        if (instant || reduced.matches) pill.dataset.instant='true';
-        else delete pill.dataset.instant;
-        pill.style.setProperty('--if-pill-x',(a.left-b.left+wrap.scrollLeft-wrap.clientLeft)+'px');
-        pill.style.setProperty('--if-pill-y',(a.top-b.top+wrap.scrollTop-wrap.clientTop)+'px');
-        pill.style.width=a.width+'px'; pill.style.height=a.height+'px';
-        pill.dataset.visible='true'; wrap.dataset.ready='true';
-        lastTarget=target;
-        if(instant) requestAnimationFrame(()=>requestAnimationFrame(()=>delete pill.dataset.instant));
+        return $('a[data-if-section="true"]',wrap)||$(activeSelector,wrap);
       }
-      function refresh(instant=false) {
-        if(scheduled)cancelAnimationFrame(scheduled);
-        scheduled=requestAnimationFrame(()=>{scheduled=0; place(preview?.isConnected?preview:select(),instant);});
+      let selected=null, placed=null, running=null, frame=0;
+      const relativeRect = node => {
+        if(!node?.isConnected||!node.getClientRects().length)return null;
+        const a=node.getBoundingClientRect(),b=wrap.getBoundingClientRect();
+        if(!a.width||!a.height)return null;
+        return {x:a.left-b.left+wrap.scrollLeft-wrap.clientLeft,y:a.top-b.top+wrap.scrollTop-wrap.clientTop,w:a.width,h:a.height};
+      };
+      const same=(a,b)=>!!a&&!!b&&['x','y','w','h'].every(k=>Math.abs(a[k]-b[k])<.4);
+      const translate = rect => 'translate3d('+rect.x+'px,'+rect.y+'px,0)';
+      function stop(){
+        if(running){running.cancel();running=null;}
+        delete pill.dataset.ifGliding;
+      }
+      function setSelected(target){
+        if(selected&&selected!==target)selected.removeAttribute('data-if-pill-selected');
+        selected=target;
+        if(target)target.dataset.ifPillSelected='true';
+        if(isFilter)for(const btn of tabs())btn.setAttribute('aria-pressed',String(btn===target));
+      }
+      function place(target, animate=false, explicitFrom=null){
+        const next=relativeRect(target);
+        setSelected(target);
+        if(!next){
+          stop();placed=null;pill.dataset.visible='false';wrap.removeAttribute('data-ready');return;
+        }
+        const previous=explicitFrom||(pill.dataset.visible==='true'?relativeRect(pill):null);
+        // ResizeObserver fires on the initial observation. Do not cancel a
+        // running animation when the destination geometry has not changed.
+        if(same(placed,next)&&!explicitFrom){if(reduced.matches)stop();return;}
+        stop();
+        pill.style.setProperty('--if-pill-x',next.x+'px');
+        pill.style.setProperty('--if-pill-y',next.y+'px');
+        pill.style.width=next.w+'px';pill.style.height=next.h+'px';
+        pill.dataset.visible='true';wrap.dataset.ready='true';placed=next;
+        if(!animate||reduced.matches||!previous||same(previous,next)||typeof pill.animate!=='function')return;
+        const from=translate(previous)+' scale('+previous.w/next.w+','+previous.h/next.h+')';
+        const duration=Math.min(500,Math.max(320,320+Math.hypot(previous.x-next.x,previous.y-next.y)*.22));
+        const animation=pill.animate([{transform:from},{transform:translate(next)+' scale(1,1)'}],
+          {duration,easing:'cubic-bezier(.2,.78,.22,1)',fill:'none'});
+        running=animation;pill.dataset.ifGliding='true';
+        animation.finished.then(()=>{
+          if(running===animation){running=null;delete pill.dataset.ifGliding;}
+        },()=>{});
+      }
+      function refresh(animate=false){
+        if(frame)cancelAnimationFrame(frame);
+        frame=requestAnimationFrame(()=>{frame=0;place(isFilter?select():(selected?.isConnected?selected:select()),animate);});
       }
       const current=select();
-      // For narrow navs show the current section, without moving page scroll.
-      if(current && !isFilter && wrap.scrollWidth>wrap.clientWidth) {
+      // Centre the selected section inside a narrow scrollable navigation bar
+      // without changing vertical page scroll.
+      if(current&&!isFilter&&wrap.scrollWidth>wrap.clientWidth){
         const a=current.getBoundingClientRect(),b=wrap.getBoundingClientRect();
-        if(a.left<b.left || a.right>b.right) wrap.scrollLeft += a.left-b.left-(wrap.clientWidth-a.width)/2;
+        if(a.left<b.left||a.right>b.right)wrap.scrollLeft+=a.left-b.left-(wrap.clientWidth-a.width)/2;
       }
-      place(current,true);
-      if (!isFilter) {
-        wrap.addEventListener('pointerover',e=>{
-          if (!fine.matches) return;
-          const t=e.target.closest(selector);
-          if(t && wrap.contains(t)){preview=t; if(t!==lastTarget) refresh();}
+      const previousTab=!isFilter&&incoming?tabs().find(t=>t.tagName==='A'&&routeKey(t.href)===incoming.from):null;
+      const enterFrom=previousTab&&previousTab!==current?relativeRect(previousTab):null;
+      place(current,!!enterFrom,enterFrom);
+      if(!isFilter){
+        // Hover and focus don't move the selected pill. On activation start
+        // the glide immediately, then let the native link navigate normally.
+        wrap.addEventListener('click',e=>{
+          if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+          const link=e.target.closest('a[href]');
+          if(!link||!wrap.contains(link)||link.hasAttribute('download')||(link.target&&link.target!=='_self'))return;
+          let url;try{url=new URL(link.href);}catch{return;}
+          const to=routeKey(link.href),from=selected?.tagName==='A'?routeKey(selected.href):null;
+          if(!to||url.hash||to===routeKey(location.href)||!from)return;
+          if(!reduced.matches)try{sessionStorage.setItem(glideKey,JSON.stringify({from,to,at:Date.now()}));}catch{}
+          place(link,true);
         });
-        wrap.addEventListener('pointerleave',()=>{preview=null;refresh();});
-        wrap.addEventListener('focusin',e=>{const t=e.target.closest(selector);if(t){preview=t;refresh();}});
-        wrap.addEventListener('focusout',e=>{if(!wrap.contains(e.relatedTarget)){preview=null;refresh();}});
-      } else {
-        const observer=new MutationObserver(()=>refresh());
-        $$(selector,wrap).forEach(btn=>observer.observe(btn,{attributes:true,attributeFilter:['class']}));
+      }else{
+        const observer=new MutationObserver(()=>refresh(true));
+        tabs().forEach(btn=>observer.observe(btn,{attributes:true,attributeFilter:['class']}));
       }
-      if (window.ResizeObserver) new ResizeObserver(()=>refresh(true)).observe(wrap);
-      window.addEventListener('resize',()=>refresh(true),{passive:true});
-      wrap.addEventListener('scroll',()=>refresh(true),{passive:true});
+      if(window.ResizeObserver){
+        const size=new ResizeObserver(()=>refresh(false));
+        size.observe(wrap);tabs().forEach(t=>size.observe(t));
+      }
+      window.addEventListener('resize',()=>refresh(false),{passive:true});
+      // Restoring a page from the back-forward cache must restore its real tab.
+      window.addEventListener('pageshow',e=>{if(e.persisted){stop();placed=null;place(select(),false);}});
+      reduced.addEventListener?.('change',()=>{if(reduced.matches)stop();placed=null;place(select(),false);});
     }
     for(const nav of navs){
       const wrap=$('.nav-container',nav)||nav;
-      if(typeof HTMLDialogElement!=='undefined' && typeof HTMLDialogElement.prototype.showModal==='function') wrap.appendChild(savedButton());
-      sliding(wrap,'a[href],.if-nav-saved','a[aria-current="page"],a[data-if-section="true"]');
+      if(typeof HTMLDialogElement!=='undefined'&&typeof HTMLDialogElement.prototype.showModal==='function')wrap.appendChild(savedButton());
+      sliding(wrap,'a[href]','a[aria-current="page"],a[data-if-section="true"]');
     }
     $$('.filters').forEach(wrap=>sliding(wrap,'.filter','.filter.active',true));
+    // Homepage shortcut links also carry the current navigation selection
+    // into their destination; hash links keep their native scroll behavior.
+    $('.header-links')?.addEventListener('click',e=>{
+      if(reduced.matches||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+      const link=e.target.closest('a[href]');
+      if(!link||link.hasAttribute('download')||(link.target&&link.target!=='_self'))return;
+      let u;try{u=new URL(link.href);}catch{return;}
+      const fromLink=$('body > nav a[data-if-pill-selected="true"],body > header > nav a[data-if-pill-selected="true"]');
+      const from=fromLink?routeKey(fromLink.href):null,to=routeKey(link.href);
+      if(!from||!to||u.hash||to===routeKey(location.href))return;
+      try{sessionStorage.setItem(glideKey,JSON.stringify({from,to,at:Date.now()}));}catch{}
+    });
+
 
     if (path && main) {
       const content = $('main > article,main > .story-content,main > .article-content,main > .content') || main;

@@ -1,6 +1,6 @@
 const THEME_HREF = '/css/liquid-glass.css?v=4';
-const MOTION_HREF = '/css/reading-motion.css?v=2';
-const MOTION_JS = '/js/reading-motion.js?v=2';
+const MOTION_HREF = '/css/reading-motion.css?v=3';
+const MOTION_JS = '/js/reading-motion.js?v=3';
 const FAVICON_HREF = '/favicon.svg?v=1';
 const SITE_NAME = 'Insight Forge';
 

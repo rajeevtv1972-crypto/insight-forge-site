@@ -22,31 +22,44 @@ img[data-if-image-pending="true"]{
   transition:scale .16s var(--if-motion-ease),background-color .16s ease,box-shadow .16s ease;
 }
 :is(body > nav a,body > header > nav a,.if-nav-saved,.filter,.search-button,.suggestion,.view-all,.email-button,.button,.header-links a,.hero-actions a,.if-related-all,.if-dock button,.if-saved-dialog button):active{scale:.95}
-/* One sliding surface for navigation and one for the archive filter group.
-   The native active style remains when JavaScript is absent. */
+/* A single glass pill glides across selected tabs. The native active style
+   remains for browsers that do not run JavaScript. The FLIP animation moves
+   only the pill, not its surrounding labels or click targets. */
 .if-slide-wrap{isolation:isolate}
 .nav-container.if-slide-wrap,.filters.if-slide-wrap{position:relative}
 .if-slide-wrap > :is(a,button){position:relative;z-index:1}
 .if-slide-pill{
   position:absolute;z-index:0;pointer-events:none;left:0;top:0;
   width:0;height:0;border-radius:999px;opacity:0;
-  background:linear-gradient(145deg,#e9f2ff,#cddcff);
-  box-shadow:inset 0 1px 1px #fff,0 2px 5px #254a8b18;
+  background:linear-gradient(145deg,#f6fbff,#d0e0ff 76%,#c3d6fb);
+  border:1px solid #fff;
+  box-shadow:inset 0 1px 2px #fff,0 3px 8px #254a8b20;
+  transform-origin:0 0;
   transform:translate3d(var(--if-pill-x,0px),var(--if-pill-y,0px),0);
-  transition:transform .26s var(--if-motion-ease),width .26s var(--if-motion-ease),height .26s var(--if-motion-ease),opacity .16s ease;
+  transition:opacity .15s ease;
 }
 .if-slide-pill[data-visible="true"]{opacity:1}
-.if-slide-pill[data-instant="true"]{transition:none!important}
 .if-slide-wrap[data-ready="true"] > a:is([aria-current="page"],[data-if-section="true"]),
 .if-slide-wrap[data-ready="true"] > a:hover{
   background:transparent!important;box-shadow:none!important;
 }
+.if-slide-wrap[data-ready="true"] > a:is([aria-current="page"],[data-if-section="true"]):not([data-if-pill-selected]){
+  color:#273b58!important;
+}
+.if-slide-wrap[data-ready="true"] > a[data-if-pill-selected]{color:#17458f!important}
+.if-slide-wrap[data-ready="true"] > a:hover:not([data-if-pill-selected]){color:#2159c0!important}
+/* A tab never squishes or jumps under the pointer. Other controls keep their
+   existing button squeeze and feedback. */
+.if-slide-wrap > :is(a,button.filter):active{scale:none!important;transform:none!important}
+.if-slide-wrap > :is(a,button.filter){transition:color .16s ease!important}
+.if-slide-wrap > :is(a,button):focus-visible{outline-offset:-3px!important}
 .filters.if-slide-wrap > .if-slide-pill{
-  background:linear-gradient(155deg,#477de1,#245ac6);
-  box-shadow:0 5px 15px #255cbd30,inset 0 1px 1px #ffffff75;
+  background:linear-gradient(145deg,#f3f9ff,#c9dcff);
+  box-shadow:0 3px 11px #255cbd20,inset 0 1px 1px #fff;
 }
 .filters.if-slide-wrap[data-ready="true"] > .filter.active{
-  background:transparent!important;box-shadow:none!important;
+  background:transparent!important;box-shadow:none!important;border-color:transparent!important;
+  color:#18458f!important;
 }
 .if-nav-saved{
   display:inline-flex;align-items:center;gap:6px;justify-content:center;min-height:44px;
@@ -187,4 +200,36 @@ html[data-if-layout="article"] body.if-has-dock{padding-bottom:84px!important}
 
 @media(prefers-reduced-transparency:reduce){
   :is(#main-content,main,body > .container) .if-uiverse-cards > [data-if-uiverse-card]{background:linear-gradient(145deg,var(--if-focus-tint),#f9fcff 80%)!important}
+}
+
+/* From Uiverse.io by kamehame-ha - https://uiverse.io/kamehame-ha/chilly-snake-91
+   MIT License, Copyright (c) kamehame-ha (kameHame HA)
+   Homepage shortcut pills use the same scoped focus effect as story cards.
+   The full MIT permission notice is included in the card adaptation above. */
+html[data-if-layout="home"] .header-links > a{
+  --if-shortcut-tint:#ffdbe4;
+  --if-shortcut-color:#f43f5e;
+  transition:transform 400ms var(--if-motion-ease),filter 400ms var(--if-motion-ease),scale .16s var(--if-motion-ease)!important;
+}
+html[data-if-layout="home"] .header-links > a:nth-child(3n+2){--if-shortcut-tint:#d9e8ff;--if-shortcut-color:#3b82f6}
+html[data-if-layout="home"] .header-links > a:nth-child(3n+3){--if-shortcut-tint:#d5f9e5;--if-shortcut-color:#22c55e}
+html[data-if-layout="home"] .header-links > a:not(.primary){
+  background:linear-gradient(145deg,var(--if-shortcut-tint),#f9fcffe8 78%)!important;
+  border-color:#fff!important;
+  box-shadow:var(--if-rim),inset 0 2px 0 var(--if-shortcut-color)!important;
+}
+@media(min-width:769px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  html[data-if-layout="home"] .header-links > a:hover{
+    position:relative;z-index:2;transform:scale(1.1)!important;
+  }
+  html[data-if-layout="home"] .header-links:has(> a:hover) > a:not(:hover):not(:focus-within){
+    filter:blur(10px);transform:scale(.9)!important;
+  }
+  html[data-if-layout="home"] .header-links > a:focus-visible{filter:none}
+}
+@media(prefers-reduced-motion:reduce){
+  html[data-if-layout="home"] .header-links > a{transition:none!important;transform:none!important;scale:none!important}
+}
+@media(prefers-reduced-transparency:reduce){
+  html[data-if-layout="home"] .header-links > a:not(.primary){background:linear-gradient(145deg,var(--if-shortcut-tint),#f9fcff 78%)!important}
 }
