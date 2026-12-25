@@ -267,10 +267,18 @@
       const cardSelector='.story-card,.rank-card,.card,.row,.result-card,.if-related-card';
       const imageSelector='img.story-image,img.result-image,img.thumb,img.cover,.hero-media img,.if-related-card img';
       const seen = new WeakSet();
+      const revealed = new WeakSet();
+      const groupSelector='.card-grid,.category-grid,.article-grid,.grid,.trending-list,.results,.list,.if-related-grid';
       const io=new IntersectionObserver(entries=>{
         for(const {target,isIntersecting} of entries){
+          if(target.hasAttribute('data-if-uiverse-card')){
+            if(isIntersecting)target.dataset.ifCardNear='true';
+            else delete target.dataset.ifCardNear;
+          }
           if(!isIntersecting)continue;
-          io.unobserve(target);
+          // Keep observing only eligible cards, so long lists blur nearby
+          // siblings without affecting hundreds of off-screen articles.
+          if(!target.hasAttribute('data-if-uiverse-card'))io.unobserve(target);
           if(target.tagName==='IMG'){
             if(target.complete)continue;
             target.dataset.ifImagePending='true';
@@ -278,7 +286,9 @@
             target.addEventListener('load',finish,{once:true});
             target.addEventListener('error',finish,{once:true});
             if(target.complete)finish();
-          }else if(!reduced.matches) {
+          }else if(!revealed.has(target)) {
+            revealed.add(target);
+            if(reduced.matches)continue;
             target.dataset.ifReveal='enter';
             target.addEventListener('animationend',()=>delete target.dataset.ifReveal,{once:true});
           }
@@ -292,6 +302,11 @@
           if(seen.has(n)||n.closest('#disqus_thread,ins.adsbygoogle,.google-auto-placed'))continue;
           // Cards on a reading page are only related-story cards, not prose.
           if(root.dataset.ifLayout==='article'&&n.tagName!=='IMG'&&!n.closest('.if-related'))continue;
+          if(n.matches(cardSelector)&&n.parentElement?.matches(groupSelector)&&
+             ['home','category','archive','search','article'].includes(root.dataset.ifLayout)){
+            n.dataset.ifUiverseCard='';
+            n.parentElement.classList.add('if-uiverse-cards');
+          }
           seen.add(n);io.observe(n);
         }
       }
