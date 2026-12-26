@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "The Fragrant Flower Blooms With Dignity: A First-Volume Reading Guide",
+    "date": "2026-12-27",
+    "url": "fragrant-flower-volume-one-first-impressions.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free look at Saka Mikami’s romance, where a bakery meeting challenges the assumptions surrounding two neighbouring schools.",
+    "keywords": "Saka Mikami, Fragrant Flower Blooms With Dignity, Rintaro, Kaoruko, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why Filmmakers Use Shallow Focus to Guide Your Eye",
+    "date": "2026-12-27",
+    "url": "film-shallow-focus-guide-background-blur.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "How a narrow region of sharpness can shape attention and emotion, even when nothing in a film scene moves.",
+    "keywords": "shallow focus, depth of field, cinematography, aperture, lens",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "When to Turn On Energy Saver in Windows 11",
+    "date": "2026-12-27",
+    "url": "windows-11-energy-saver-when-to-use.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "A practical guide to reducing laptop power use and deciding when to disable Energy Saver for demanding work.",
+    "keywords": "Windows 11, Energy Saver, power settings, laptop battery",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Sunspots Look Dark Even Though They Are Hot",
+    "date": "2026-12-27",
+    "url": "sunspots-dark-magnetic-regions.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "A guide to the magnetic regions on the Sun, their contrast with surrounding material and what scientists learn from them.",
+    "keywords": "Sun, sunspots, magnetic field, photosphere, solar cycle",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Check PS5 Accessibility Tags Before Buying a Game",
+    "date": "2026-12-27",
+    "url": "ps5-playstation-store-accessibility-tags.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "How PlayStation Store accessibility information can help you find games with readable menus, configurable controls and suitable audio options.",
+    "keywords": "PS5, PlayStation Store, accessibility tags, controls, subtitles",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Your Rear Defroster May Also Clear the Side Mirrors",
+    "date": "2026-12-27",
+    "url": "rear-window-defroster-heated-side-mirrors.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "How a car equipped with heated exterior mirrors can link them to the rear-window demister, and what to check before driving.",
+    "keywords": "heated mirrors, rear defroster, rear window demister, car visibility",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "When Does a Volleyball Team Rotate to a New Server?",
+    "date": "2026-12-27",
+    "url": "volleyball-rotation-when-team-regains-serve.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A beginner’s guide to the clockwise rotation in six-player indoor volleyball and why serving order matters.",
+    "keywords": "indoor volleyball, rotation, serving order, side out, FIVB",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "The Unlikely Hero at the Heart of My Love Story!! Volume 1",
     "date": "2026-12-26",
     "url": "my-love-story-volume-one-takeo-kindness.html",
