@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Small Conversations Matter in Komi Can’t Communicate",
+    "date": "2026-12-26",
+    "url": "komi-cant-communicate-volume-one-small-conversations.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free look at Tomohito Oda’s opening volume and the gap between being admired and feeling understood.",
+    "keywords": "Komi Can’t Communicate, Tomohito Oda, Shoko Komi, Tadano, manga, school comedy",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "What a Wipe Transition Adds to a Scene Change",
+    "date": "2026-12-26",
+    "url": "film-wipe-transition-natural-object-scene-change.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Compare a graphic wipe with a natural foreground wipe and practise both using ordinary footage.",
+    "keywords": "wipe transition, natural wipe, film editing, Adobe Premiere, scene change",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Change How Far Your Mouse Wheel Scrolls in Windows 11",
+    "date": "2026-12-26",
+    "url": "windows-11-mouse-wheel-lines-versus-one-screen.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Choose between smaller line-by-line increments and whole-screen scrolling without changing mouse pointer speed.",
+    "keywords": "Windows 11, mouse wheel, scrolling, lines per notch, mouse settings, accessibility",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Uranus’s Tiny Moon Miranda Has Such Complicated Terrain",
+    "date": "2026-12-26",
+    "url": "uranus-moon-miranda-coronae-geology.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Voyager 2 revealed a puzzling mixture of cratered plains, ridges, cliffs and enormous features called coronae.",
+    "keywords": "Miranda, Uranus, Voyager 2, coronae, planetary geology, NASA",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to Update Paired Nintendo Switch Controllers",
+    "date": "2026-12-26",
+    "url": "nintendo-switch-update-paired-controller-firmware.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use the original Switch system menu to check controller firmware separately from game updates.",
+    "keywords": "Nintendo Switch, Joy-Con, controller firmware, Pro Controller, system settings",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Parking Sensors Can Miss a Narrow Obstacle",
+    "date": "2026-12-26",
+    "url": "reverse-parking-sensor-limitations-thin-obstacles.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand the limits of ultrasonic parking warnings and what a blocked-sensor warning means.",
+    "keywords": "parking sensors, ultrasonic sensors, reverse parking, driver assistance, Hyundai manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "When Do Tennis Players Change Ends of the Court?",
+    "date": "2026-12-26",
+    "url": "tennis-change-ends-odd-games-six-point-tiebreak.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Use the game score, tie-break points and set-ending exception to understand the standard changeover schedule.",
+    "keywords": "tennis, changeover, change of ends, ITF rule 10, tie-break, rules",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Blue Box Makes Training Part of Its Romance",
     "date": "2026-12-25",
     "url": "blue-box-volume-one-badminton-basketball.html",
