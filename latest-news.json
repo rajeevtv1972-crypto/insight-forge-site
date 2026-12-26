@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "The Unlikely Hero at the Heart of My Love Story!! Volume 1",
+    "date": "2026-12-26",
+    "url": "my-love-story-volume-one-takeo-kindness.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Kazune Kawahara and Aruko’s romantic comedy about Takeo, his friendship with Sunakawa and the assumptions he makes about himself.",
+    "keywords": "My Love Story, Kazune Kawahara, Aruko, Takeo Goda, Yamato, Sunakawa, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Cross-Cutting Makes Two Separate Scenes Feel Connected",
+    "date": "2026-12-26",
+    "url": "film-cross-cutting-connect-separate-scenes.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Learn how alternating between locations creates a shared deadline or an emotional connection, then try a small editing exercise.",
+    "keywords": "cross-cutting, parallel editing, film editing, scene pacing, Adobe Premiere",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Choose a Windows 11 Lock Screen Background Without Changing the Desktop",
+    "date": "2026-12-26",
+    "url": "windows-11-lock-screen-background-picture-spotlight.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Set a single image, folder slideshow or rotating Spotlight picture on the Windows 11 screen that appears before you sign in.",
+    "keywords": "Windows 11, lock screen, personalization, Windows spotlight, wallpaper",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Jupiter’s Moon Callisto Still Carries So Many Craters",
+    "date": "2026-12-26",
+    "url": "jupiter-moon-callisto-ancient-craters.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Explore how an ancient icy surface preserves impact scars, including the enormous Valhalla ring structure photographed by Galileo.",
+    "keywords": "Callisto, Jupiter, Galilean moons, impact craters, Valhalla, NASA Galileo",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Take a Screenshot on Nintendo Switch and Find It Later in Album",
+    "date": "2026-12-26",
+    "url": "nintendo-switch-capture-screenshot-album.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Save a game moment with the Capture Button, locate it from the HOME Menu and choose whether to transfer it to your phone.",
+    "keywords": "Nintendo Switch, Capture Button, screenshot, Album, game capture",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Your Rear Window Switch May Stop Working When Window Lock Is On",
+    "date": "2026-12-26",
+    "url": "car-rear-power-window-switch-lock-button.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "A driver’s window-lock control can disable passenger switches without indicating a faulty motor. Learn what to check in your owner’s manual.",
+    "keywords": "power window lock, rear passenger window, Hyundai, car controls, owner manual",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a Wide Ball Call Can Be Cancelled in Cricket",
+    "date": "2026-12-26",
+    "url": "cricket-wide-ball-call-revoked-no-ball.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "MCC Law 22 explains what happens when a delivery touches the striker or is ruled a no-ball, and why a wide does not count in the over.",
+    "keywords": "cricket wide ball, MCC Law 22, no ball, umpire signal, cricket laws",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Small Conversations Matter in Komi Can’t Communicate",
     "date": "2026-12-26",
     "url": "komi-cant-communicate-volume-one-small-conversations.html",
