@@ -1,4 +1,4 @@
-/* Insight Forge | Liquid Glass 4
+/* Insight Forge | Liquid Glass 5
    One visual system across every HTML route. Page-local styles still own layout
    details; this stylesheet owns surfaces, navigation, typography and controls.
    Glass on long lists is painted, not live-blurred (hundreds of articles). */
@@ -290,3 +290,231 @@ section{scroll-margin-top:88px}
   body > :is(header,nav),body > header > nav{background:#f7faff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
   body > footer{background:#263c5c!important}
 }
+
+/* Editorial glass refinement — a magazine hierarchy, not a new page template.
+   The chrome has depth; story surfaces are painted and stable. This layer
+   builds on the existing local styles and keeps the motion/hover layer intact. */
+:root{
+  --if-ink:#17253d;
+  --if-muted:#46566e;
+  --if-accent:#174eae;
+  --if-glass:linear-gradient(150deg,#ffffffee,#f4f8ffdd);
+  --if-reading:linear-gradient(155deg,#fff,#fbfcff);
+  --if-rim:inset 0 1px 1px #fff,inset 0 -1px 1px #b9c9e51c;
+  --if-shadow:0 9px 28px #253b6715,0 2px 6px #253b670c,var(--if-rim);
+  --if-radius:20px;
+  --if-display:Georgia,"Times New Roman",serif;
+}
+body::before{
+  background:
+    radial-gradient(ellipse at 3% 2%,#c1dfff 0%,transparent 45%),
+    radial-gradient(ellipse at 100% 2%,#e1d7ff 0%,transparent 45%),
+    radial-gradient(ellipse at 70% 100%,#d0f4ef 0%,transparent 48%),
+    linear-gradient(130deg,#f4f8fc,#e8effa 55%,#f5f9fc);
+}
+body > :is(.site-banner,.banner),body > .top:not(:has(.pill)){
+  color:#304764!important;letter-spacing:.15em!important;
+  background:#f8fbffbe!important;border-color:#ffffffb5!important;
+  text-transform:uppercase;font-size:.69rem!important;
+}
+body > header{
+  color:#f8fbff!important;background:
+    radial-gradient(ellipse at 96% -18%,#5676cba0,transparent 59%),
+    radial-gradient(ellipse at -12% 120%,#277d8790,transparent 52%),
+    linear-gradient(130deg,#101c35,#1b3055 60%,#213b62)!important;
+  border:1px solid #ffffffa8!important;
+  border-radius:30px!important;
+  box-shadow:0 18px 52px #20385b30,inset 0 1px 1px #f3f8ff80,inset 0 -1px 1px #040b1870!important;
+  padding:clamp(22px,3.4vw,40px) clamp(22px,3.6vw,48px)!important;
+}
+body > header h1{
+  font-family:var(--if-display)!important;font-weight:700!important;
+  color:#faffff!important;letter-spacing:-.045em!important;
+  line-height:1.08!important;max-width:1000px!important;
+  text-shadow:0 2px 10px #08152930;
+}
+body > header p{color:#e1ebfa!important;font-weight:450!important}
+body > header :is(.eyebrow,.kicker,.label){
+  background:#eef5ff17!important;color:#e4f0ff!important;
+  border:1px solid #ffffff55!important;
+  box-shadow:inset 0 1px 0 #ffffff20!important;
+}
+body > header .date{color:#d7e5f7!important;font-weight:600}
+body > header .date a:not(nav a){color:#e4efff!important}
+html[data-if-layout="home"] > body > header h1{font-size:clamp(3rem,6vw,5.35rem)!important}
+html[data-if-layout="home"] .header-links{margin-top:18px}
+html[data-if-layout="home"] .header-links a.primary{
+  background:linear-gradient(145deg,#e9f7ff,#c5e7ff)!important;
+  color:#17365e!important;
+  border-color:#f0faff!important;
+  box-shadow:0 5px 16px #05152946,inset 0 1px 1px #fff!important;
+}
+html[data-if-layout="home"] .header-links a:not(.primary){color:#193b66!important}
+body > nav,body > header > nav{
+  background:#f6faffed!important;
+  border-color:#ffffffeb!important;
+  box-shadow:0 6px 25px #21385d1b,inset 0 1px 0 #fff!important;
+  -webkit-backdrop-filter:blur(12px) saturate(120%);
+  backdrop-filter:blur(12px) saturate(120%);
+}
+nav a,.if-nav-saved{padding-left:14px!important;padding-right:14px!important}
+nav a[aria-current="page"],nav a[data-if-section="true"]{
+  background:linear-gradient(145deg,#d9eaff,#bed4ff)!important;
+  color:#183b79!important;
+}
+html[data-if-layout="article"] body > header{
+  max-width:1120px!important;
+}
+html[data-if-layout="article"] body > header:not(:has(> nav)){
+  text-align:left;padding-inline:clamp(24px,5vw,64px)!important;
+}
+html[data-if-layout="article"] body > header:not(:has(> nav)) h1{
+  margin:12px 0!important;max-width:920px!important;
+  font-size:clamp(2.2rem,4.1vw,3.8rem)!important;
+}
+html[data-if-layout="article"] body > header:not(:has(> nav)) p{
+  margin-left:0!important;margin-right:0!important;max-width:74ch!important;
+}
+html:is([data-if-layout="category"],[data-if-layout="archive"],[data-if-layout="search"],[data-if-layout="info"]) body > header h1{
+  font-size:clamp(2.15rem,4.1vw,3.65rem)!important;
+}
+/* Visual separation and rhythm shared by home, category, and archive views. */
+:is(.section-head,.section-header,.section-title) h2,.section-title{
+  font-family:var(--if-display);letter-spacing:-.035em;font-weight:700;
+}
+.section-head{
+  border-bottom:1px solid #b2c9e2bb;
+  padding-bottom:12px;
+}
+.section-head .category-icon{display:inline-flex;align-items:center;justify-content:center;min-width:38px;min-height:38px;border-radius:12px;background:#f6faffd8;border:1px solid #fff;box-shadow:var(--if-rim)}
+.hero-card{
+  background:linear-gradient(140deg,#fff,#edf6ff)!important;
+  border-radius:27px!important;
+  min-height:0!important;
+}
+.hero-card .hero-media{
+  padding:18px;min-height:0!important;
+  background:linear-gradient(140deg,#e7f0ff,#d4e3fddd)!important;
+}
+.hero-media img{
+  border-radius:16px!important;max-height:420px;
+  box-shadow:0 6px 22px #11295022!important;
+}
+.hero-copy{
+  padding:clamp(22px,3vw,40px)!important;
+}
+.hero-copy h2{
+  font-family:var(--if-display);font-weight:700;
+  font-size:clamp(1.9rem,3.25vw,3.25rem)!important;
+  line-height:1.12!important;letter-spacing:-.035em;
+}
+.hero-copy p{-webkit-line-clamp:unset;display:block;overflow:visible}
+.hero-meta{color:#4c627e!important}
+.hero-kicker{max-width:100%;width:max-content;text-wrap:wrap}
+:is(.hero-actions a:not(.secondary),.search-button,.filter.active,.email-button){
+  background:linear-gradient(145deg,#2760bc,#16458f)!important;
+}
+.story-card .story-image{
+  margin:7px 7px 0!important;width:calc(100% - 14px)!important;
+  border-radius:13px!important;
+}
+.story-body{padding:14px 15px 16px!important}
+:is(.story-title,.result-title,.row .title,.card > a){
+  letter-spacing:-.018em!important;line-height:1.35!important;
+}
+.card > a{font-weight:750}
+.story-meta{gap:5px}
+:is(.story-cat,.result-cat,.hero-kicker,.cat,.tag,.if-related-cat){
+  font-weight:800!important;
+}
+:is(.row,.result-card) .date{font-variant-numeric:tabular-nums}
+/* Reading has a quieter palette and comfortable line length. Keep older article
+   templates and their inline tables/media; only the shared reading pane changes. */
+html[data-if-layout="article"] body > :is(main,.container){
+  max-width:940px!important;
+}
+html[data-if-layout="article"] main > :is(article,.story-content,.content,.article-content),
+html[data-if-layout="article"] body > main:not(:has(> article,.story-content,.content,.article-content)),
+html[data-if-layout="article"] body > .container{
+  padding:clamp(22px,4vw,52px)!important;
+  border-radius:22px!important;
+}
+html[data-if-layout="article"] :is(main,.container) p:not(.cta p,.if-related p,.if-breadcrumb p,.sources p,.notice p,.note p,.facts p,.takeaway p,.callout p,footer p,#disqus_thread p){
+  font-family:var(--if-display);font-size:clamp(1.05rem,1.5vw,1.18rem)!important;
+  line-height:1.85!important;color:#24364d!important;
+}
+html[data-if-layout="article"] :is(main,.container) :is(h2,h3):not(.cta h2,.cta h3,.if-related h2,.if-related h3,#disqus_thread h2,#disqus_thread h3){
+  font-family:var(--if-display);font-weight:700;
+  line-height:1.22!important;
+}
+html[data-if-layout="article"] :is(main,.container) h2:not(.cta h2,.if-related h2,#disqus_thread h2){
+  font-size:clamp(1.45rem,2vw,1.85rem)!important;
+  margin-top:1.6em;
+}
+html[data-if-layout="article"] :is(main,.container) .cover{margin-bottom:8px}
+html[data-if-layout="article"] :is(main,.container) .sources{
+  background:#f0f5fc!important;border-color:#dbe5f2!important;
+  box-shadow:none!important;
+}
+html[data-if-layout="article"] .sources h2{margin-top:0!important}
+body > footer{border-radius:25px!important;background:linear-gradient(145deg,#152441,#233b5c)!important}
+
+/* Size sweep and touch safe areas: avoid a double-wrapped set of shortcuts on
+   phone, preserve horizontally swipeable navigation and native keyboard focus. */
+@media(min-width:769px) and (max-width:1120px){
+  html[data-if-layout="home"] .card-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:768px){
+  :root{--if-radius:17px}
+  body > header{padding:21px 18px!important;border-radius:24px!important}
+  body > header h1{font-size:clamp(1.8rem,7.7vw,2.8rem)!important}
+  html[data-if-layout="home"] > body > header h1{font-size:clamp(2.75rem,11vw,3.65rem)!important}
+  html[data-if-layout="article"] body > header:not(:has(> nav)){
+    padding:21px 18px!important
+  }
+  html[data-if-layout="article"] body > header:not(:has(> nav)) h1,
+  html:is([data-if-layout="category"],[data-if-layout="archive"],[data-if-layout="search"],[data-if-layout="info"]) body > header h1{
+    font-size:clamp(1.85rem,7.6vw,2.7rem)!important
+  }
+  html[data-if-layout="home"] .header-links{
+    display:flex!important;flex-wrap:nowrap!important;overflow:auto;
+    padding:4px 2px 9px;scrollbar-width:thin;
+    scrollbar-color:#91b7e0 #253d6190;gap:8px!important
+  }
+  html[data-if-layout="home"] .header-links a{flex:0 0 auto!important;padding:9px 12px!important}
+  nav a,.if-nav-saved{padding-left:12px!important;padding-right:12px!important}
+  .hero-card .hero-media{
+    padding:10px!important;aspect-ratio:16/9!important
+  }
+  .hero-media img{border-radius:12px!important}
+  .hero-copy{padding:20px 17px!important}
+  .hero-copy h2{font-size:clamp(1.65rem,7.3vw,2.15rem)!important}
+  .section-head{padding-bottom:9px}
+  html[data-if-layout="article"] main > :is(article,.story-content,.content,.article-content),
+  html[data-if-layout="article"] body > main:not(:has(> article,.story-content,.content,.article-content)),
+  html[data-if-layout="article"] body > .container{padding:20px 16px!important}
+}
+@media(prefers-reduced-transparency:reduce){
+  body > header{background:#1c3254!important}
+  body > nav,body > header > nav{background:#f7faff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+  body > footer{background:#1c3254!important}
+  :root{--if-glass:#fff;--if-reading:#fff}
+}
+
+/* Keep the lead headline/action closer to the fold; the decorative hero art
+   remains visible and is never cropped to force a fixed height. */
+@media(min-width:1000px){
+  .hero-card{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)!important}
+  .hero-copy{padding:clamp(22px,2.5vw,35px)!important}
+}
+@media(max-width:768px){
+  body > :is(.site-banner,.banner),body > .top:not(:has(.pill)){
+    font-size:.61rem!important;letter-spacing:.055em!important
+  }
+  html[data-if-layout="home"] .hero-copy{grid-row:1}
+  html[data-if-layout="home"] .hero-card .hero-media{grid-row:2}
+  .if-breadcrumb{white-space:normal!important;overflow:visible!important;border-radius:16px!important}
+}
+/* Older templates call their publication line .published (not .date). */
+body > header :is(.published,.date){color:#d7e5f7!important}
+body > header > div:not(.header-inner):not(.header-links){color:#e1ebfa!important}
