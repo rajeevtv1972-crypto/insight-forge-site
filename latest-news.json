@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Land of the Lustrous: Why Phos Begins with an Unwanted Assignment",
+    "date": "2026-12-27",
+    "url": "land-of-the-lustrous-volume-one-phos.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Haruko Ichikawa’s first volume and the difference between strength and purpose in its unusual fantasy world.",
+    "keywords": "Land of the Lustrous, Haruko Ichikawa, Phosphophyllite, Cinnabar, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "How an Invisible Split Screen Can Combine Two Film Takes",
+    "date": "2026-12-27",
+    "url": "film-invisible-split-screen-compositing-takes.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Why an editor might join different performances in one frame, and how this differs from a visible split screen.",
+    "keywords": "split screen, film editing, compositing, performance, filmmaking",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Set a Default App for One File Type in Windows 11",
+    "date": "2026-12-27",
+    "url": "windows-11-default-app-for-file-type.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Change which application opens a PDF, image or document without switching every file to the same program.",
+    "keywords": "Windows 11, default apps, file extensions, PDF, settings",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "How Saturn’s Small Moon Prometheus Shapes the F Ring",
+    "date": "2026-12-27",
+    "url": "saturn-prometheus-f-ring-shepherd.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "The gravitational relationship between a small irregular moon and a narrow, changing band of Saturn’s icy ring material.",
+    "keywords": "Saturn, Prometheus, F ring, shepherd moon, Cassini",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Test and Calibrate an Original Switch Control Stick Before Replacing It",
+    "date": "2026-12-27",
+    "url": "nintendo-switch-calibrate-control-stick.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use Nintendo’s built-in calibration screen to check unexpected controller movement and recognise when a repair may be needed.",
+    "keywords": "Nintendo Switch, control stick, Joy-Con, calibration, controller drift",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Some Car Indicators Flash Several Times After One Light Tap",
+    "date": "2026-12-27",
+    "url": "car-one-touch-turn-indicator-lane-change.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "How the one-touch lane-change indicator differs from a fully engaged turn signal, and why timing still matters.",
+    "keywords": "one touch turn indicator, lane change signal, Hyundai, car controls",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why 3x3 Basketball Uses One- and Two-Point Baskets",
+    "date": "2026-12-27",
+    "url": "fiba-3x3-basketball-one-two-point-scoring.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A spectator’s guide to the scoring arc, the short shot clock and the distinctive finish in FIBA 3x3 basketball.",
+    "keywords": "FIBA, 3x3 basketball, scoring arc, shot clock, overtime",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "The Fragrant Flower Blooms With Dignity: A First-Volume Reading Guide",
     "date": "2026-12-27",
     "url": "fragrant-flower-volume-one-first-impressions.html",
