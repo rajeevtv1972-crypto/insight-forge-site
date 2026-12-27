@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "The Ancient Magus’ Bride: What to Expect from the First Volume",
+    "date": "2026-12-27",
+    "url": "ancient-magus-bride-volume-one-chise.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Chise Hatori’s unsettling arrival in a world of magic and the questions that shape the opening manga.",
+    "keywords": "Ancient Magus Bride, Kore Yamazaki, Chise Hatori, Elias, fantasy manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why Foley Artists Record Everyday Sounds After Filming",
+    "date": "2026-12-27",
+    "url": "film-foley-sound-matching-actions.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "How deliberately performed sounds give on-screen movement weight, and why good Foley is more than a sound-effect library.",
+    "keywords": "Foley, movie sound, footsteps, sound design, post-production",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Make the Blinking Text Cursor Easier to Find in Windows 11",
+    "date": "2026-12-27",
+    "url": "windows-11-text-cursor-indicator.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Use the text cursor indicator and thickness controls to make your insertion point easier to see while typing.",
+    "keywords": "Windows 11, text cursor indicator, accessibility, typing, cursor thickness",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Pluto and Charon Orbit a Point Between Them",
+    "date": "2026-12-27",
+    "url": "pluto-charon-shared-centre-of-mass.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "How Pluto’s unusually large moon makes their shared centre of mass lie outside Pluto and what mutual tidal locking means.",
+    "keywords": "Pluto, Charon, barycenter, dwarf planet, tidal locking, New Horizons",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "A Padlock on a PS5 Game? Check Its License Before Reinstalling",
+    "date": "2026-12-27",
+    "url": "ps5-restore-game-license-padlock.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "How to use the built-in license restoration option and recognise when the game’s entitlement needs a separate check.",
+    "keywords": "PS5, PlayStation Store, restore licenses, game padlock, digital games",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What Tilt and Telescopic Steering Adjustments Actually Change",
+    "date": "2026-12-27",
+    "url": "car-steering-wheel-tilt-telescopic-adjustment.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand the difference between steering-wheel angle and reach, and how to confirm the wheel is locked before driving.",
+    "keywords": "tilt steering, telescopic steering, steering wheel, vehicle controls, driving position",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why Rugby Uses Two Different Drop-Out Restart Lines",
+    "date": "2026-12-27",
+    "url": "rugby-try-line-versus-22-metre-drop-out.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A spectator’s guide to the try-line and 22-metre drop-outs under World Rugby Law 12, including the July 2026 clarifications.",
+    "keywords": "rugby union, try line drop out, 22 metre drop out, Law 12, restart",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Land of the Lustrous: Why Phos Begins with an Unwanted Assignment",
     "date": "2026-12-27",
     "url": "land-of-the-lustrous-volume-one-phos.html",
