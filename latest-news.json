@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Snow White with the Red Hair: A First-Volume Reading Guide",
+    "date": "2026-12-28",
+    "url": "snow-white-red-hair-volume-one-shirayuki.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Why Shirayuki’s herbalist skills and independence make Sorata Akiduki’s fantasy romance worth exploring.",
+    "keywords": "Snow White with the Red Hair, Sorata Akiduki, Shirayuki, manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why Films Cut Between Two Faces During a Conversation",
+    "date": "2026-12-28",
+    "url": "film-shot-reverse-shot-dialogue-reactions.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A practical guide to shot-reverse-shot editing, eyelines and the power of a silent reaction.",
+    "keywords": "shot reverse shot, dialogue editing, reaction shots, cinematography",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Move the Windows 11 Start Button Back to the Left",
+    "date": "2026-12-28",
+    "url": "windows-11-taskbar-align-start-left.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Change taskbar alignment without replacing the Windows shell or installing a customization utility.",
+    "keywords": "Windows 11, taskbar alignment, Start button, personalization",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Saturn’s Moon Tethys Has an Enormous Crater and Canyon",
+    "date": "2026-12-28",
+    "url": "saturn-tethys-odysseus-crater-ithaca-chasma.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Explore Odysseus and Ithaca Chasma, two clues to the icy moon’s ancient geological history.",
+    "keywords": "Tethys, Saturn moons, Odysseus crater, Ithaca Chasma, Cassini",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Adjust DualSense Vibration and Trigger Resistance on PS5",
+    "date": "2026-12-28",
+    "url": "ps5-dualsense-vibration-trigger-effect-intensity.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Separate controller feedback from adaptive trigger resistance using the console settings.",
+    "keywords": "PS5, DualSense, vibration intensity, adaptive triggers, accessibility",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "How Driver Seat Memory Buttons Save a Preferred Driving Position",
+    "date": "2026-12-28",
+    "url": "car-driver-seat-memory-position-buttons.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand memory slots in equipped cars and how to use them safely when sharing a vehicle.",
+    "keywords": "driver seat memory, seat position, memory buttons, Hyundai, car features",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why Football Penalty Shoot-Outs Sometimes End Before Ten Kicks",
+    "date": "2026-12-28",
+    "url": "football-penalty-shootout-early-finish-sudden-death.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Understand the five-kick format, an early winning score and sudden death under IFAB Law 10.",
+    "keywords": "football, penalties, penalty shoot-out, sudden death, IFAB Law 10",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "The Ancient Magus’ Bride: What to Expect from the First Volume",
     "date": "2026-12-27",
     "url": "ancient-magus-bride-volume-one-chise.html",
