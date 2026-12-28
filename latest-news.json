@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "The Case Study of Vanitas: A Spoiler-Free First-Volume Guide",
+    "date": "2026-12-28",
+    "url": "case-study-vanitas-volume-one-paris-mystery.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "Jun Mochizuki’s vampire mystery uses a strange book, an uneasy partnership and a reimagined Paris to set up its opening volume.",
+    "keywords": "The Case Study of Vanitas, Jun Mochizuki, Noé, vampire manga",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a Wide-Angle Lens and a Telephoto Lens Make the Same Scene Feel Different",
+    "date": "2026-12-28",
+    "url": "film-wide-angle-telephoto-perspective-distance.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "A practical cinematography guide to field of view, camera distance and the apparent spacing of foreground and background objects.",
+    "keywords": "cinematography, wide-angle lens, telephoto lens, perspective compression",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "Arrange Windows 11 Apps with Snap Layouts",
+    "date": "2026-12-28",
+    "url": "windows-11-snap-layouts-window-groups.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Use a keyboard shortcut to arrange open apps into a useful workspace and return to the arrangement after interruptions.",
+    "keywords": "Windows 11, Snap layouts, Windows Z, Snap Assist, window management",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Asteroid Bennu Was Almost Too Soft to Touch",
+    "date": "2026-12-28",
+    "url": "asteroid-bennu-loose-rubble-surface-osiris-rex.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "NASA’s sampling mission found that Bennu’s rocky-looking surface is made of loosely bound material that offered remarkably little resistance.",
+    "keywords": "Bennu, OSIRIS-REx, asteroid rubble pile, sample return",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "Set Play-Time Limits on Nintendo Switch Without Surprising Players",
+    "date": "2026-12-28",
+    "url": "nintendo-switch-play-time-limits-suspend-software.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "The original Switch allows time reminders or automatic suspension through its parental controls app; learn how they differ before enabling a limit.",
+    "keywords": "Nintendo Switch, parental controls, play time limits, suspend software",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What the Click on a Car’s Fuel Filler Cap Tells You",
+    "date": "2026-12-28",
+    "url": "car-fuel-filler-cap-click-secure-close.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "For cars equipped with screw-on fuel caps, the owner’s manual explains how to secure the cap after refuelling and why the seal matters.",
+    "keywords": "car fuel cap, filler door, fuel tank, refuelling",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "What a Let Means in Badminton and Why the Same Player Serves Again",
+    "date": "2026-12-28",
+    "url": "badminton-let-replay-point-same-server.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A standard badminton let cancels the unfinished rally rather than awarding a point, with different rules for a service fault.",
+    "keywords": "badminton let, BWF Law 14, replay rally, service rules",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Snow White with the Red Hair: A First-Volume Reading Guide",
     "date": "2026-12-28",
     "url": "snow-white-red-hair-volume-one-shirayuki.html",
