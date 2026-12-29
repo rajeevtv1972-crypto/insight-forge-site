@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "What to Notice in The Girl I Like Forgot Her Glasses, Volume 1",
+    "date": "2026-12-30",
+    "url": "girl-i-like-forgot-her-glasses-volume-one-reading-guide.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free introduction to Koume Fujichika’s school romance and its small everyday misunderstandings.",
+    "keywords": "Koume Fujichika, The Girl I Like Forgot Her Glasses, manga, school romance",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Colour Correction and Colour Grading Are Not the Same Job",
+    "date": "2026-12-30",
+    "url": "film-colour-correction-versus-creative-grading.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Learn why matching two shots is different from creating the visual mood of a film.",
+    "keywords": "film colour correction, creative colour grading, cinematography, editing",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "How to Start and Stop Narrator in Windows 11",
+    "date": "2026-12-30",
+    "url": "windows-11-start-stop-narrator-screen-reader.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Find the built-in screen reader, its keyboard shortcut and a practical way to explore its settings.",
+    "keywords": "Windows 11 Narrator, screen reader, accessibility, keyboard",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Some Moon Craters Have Bright Rays",
+    "date": "2026-12-30",
+    "url": "moon-bright-crater-rays-impact-ejecta.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Learn how impact debris produces bright streaks and why their appearance changes over geological time.",
+    "keywords": "Moon, lunar crater rays, impact ejecta, lunar geology",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to Adjust Auto-Sleep on Nintendo Switch",
+    "date": "2026-12-30",
+    "url": "nintendo-switch-auto-sleep-console-screen-tv.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Understand why the Switch sleeps after inactivity and where to adjust the handheld and TV timers.",
+    "keywords": "Nintendo Switch, Switch OLED, Switch Lite, auto sleep, battery",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What a Blind-Spot Warning in Your Side Mirror Means",
+    "date": "2026-12-30",
+    "url": "car-blind-spot-warning-side-mirror-meaning.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand why a blind-spot indicator can illuminate and why a quiet dashboard does not guarantee a clear lane.",
+    "keywords": "blind spot warning, driver assistance, side mirror, radar",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "When Can a Basketball Player Lift the Pivot Foot?",
+    "date": "2026-12-30",
+    "url": "basketball-pivot-foot-travelling-start-dribble.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A practical guide to the FIBA distinction between beginning a dribble and passing or shooting.",
+    "keywords": "FIBA basketball, pivot foot, travelling, dribbling",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "What Makes A Bride’s Story Volume 1 Visually Distinct",
     "date": "2026-12-29",
     "url": "a-brides-story-volume-one-art-and-daily-life.html",
