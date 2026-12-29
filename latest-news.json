@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "What Makes A Bride’s Story Volume 1 Visually Distinct",
+    "date": "2026-12-29",
+    "url": "a-brides-story-volume-one-art-and-daily-life.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free look at Kaoru Mori’s historical manga and the narrative role of textiles, architecture and everyday work.",
+    "keywords": "A Bride’s Story, Kaoru Mori, historical manga, Silk Road",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why Filmmakers Use a Master Shot",
+    "date": "2026-12-29",
+    "url": "master-shot-in-film-scenes-explained.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "How a broad view of a scene establishes spatial relationships and gives an editor flexible coverage.",
+    "keywords": "master shot, cinematography, editing, film coverage",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "How Windows Mouse Keys Work",
+    "date": "2026-12-29",
+    "url": "windows-mouse-keys-numeric-keypad.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Use the numeric keypad to move and click the pointer when a conventional mouse is inconvenient.",
+    "keywords": "Windows 11, Mouse Keys, accessibility, keyboard",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why Hayabusa2 Brought Samples Back from Ryugu",
+    "date": "2026-12-29",
+    "url": "ryugu-hayabusa2-returned-asteroid-samples.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "What scientists can learn from material collected by JAXA’s asteroid sample-return mission.",
+    "keywords": "Ryugu, Hayabusa2, JAXA, asteroid samples, planetary science",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to Change Controller Grip and Order on Nintendo Switch",
+    "date": "2026-12-29",
+    "url": "nintendo-switch-change-controller-grip-order.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Reassign Joy-Con controllers before local multiplayer and understand why supported player counts depend on the game.",
+    "keywords": "Nintendo Switch, Joy-Con, controllers, local multiplayer",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What a Tyre Load Index Tells You",
+    "date": "2026-12-29",
+    "url": "tyre-load-index-sidewall-rating-explained.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand the load index on a tyre sidewall and use your vehicle’s specifications when shopping for replacements.",
+    "keywords": "tyre load index, sidewall markings, tyre rating",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "When Is the Ball Dead in Cricket?",
+    "date": "2026-12-29",
+    "url": "cricket-dead-ball-law-20-explained.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Understand the difference between a live ball, a dead ball and a delivery that does not count in the over.",
+    "keywords": "cricket, dead ball, MCC Law 20, umpire",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Mushishi: Small Mysteries in a World That Feels Alive",
     "date": "2026-12-29",
     "url": "mushishi-volume-one-ginko-quiet-mystery.html",
