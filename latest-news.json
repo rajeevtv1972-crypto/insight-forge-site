@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "What Makes A Galaxy Next Door Volume 1 an Unusual Romance",
+    "date": "2026-12-30",
+    "url": "a-galaxy-next-door-volume-one-manga-family-work.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free introduction to Gido Amagakure’s story about a manga creator, his family and a new assistant.",
+    "keywords": "A Galaxy Next Door, Gido Amagakure, manga, romance",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why Movie Scenes Use Lamps That You Can Actually See",
+    "date": "2026-12-30",
+    "url": "film-practical-lighting-lamps-visible-in-scene.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Understand practical light sources and how off-camera lighting can make them feel convincing.",
+    "keywords": "practical lighting, cinematography, lamps, motivated lighting, film",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "How to Make a Moving Mouse Pointer Easier to Follow in Windows 11",
+    "date": "2026-12-30",
+    "url": "windows-11-mouse-pointer-trails-short-long.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Use pointer trails and choose their length without permanently changing pointer speed or size.",
+    "keywords": "Windows 11, mouse pointer trails, accessibility, pointer options",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why the Polar Caps on Mars Change with the Seasons",
+    "date": "2026-12-30",
+    "url": "mars-seasonal-polar-caps-carbon-dioxide-frost.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Explore how carbon dioxide freezes onto Mars and returns to the atmosphere as the seasons change.",
+    "keywords": "Mars polar caps, carbon dioxide frost, sublimation, Martian seasons",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "What PS5 Power Saver for Games Changes",
+    "date": "2026-12-30",
+    "url": "ps5-power-saver-supported-games-performance.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Find the setting for supported PS5 games and understand how it differs from the console’s rest mode.",
+    "keywords": "PlayStation 5, Power Saver for Games, energy consumption, performance, PS5 settings",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Distance to Empty Can Change During a Drive",
+    "date": "2026-12-30",
+    "url": "car-distance-to-empty-estimate-not-guaranteed-range.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand why your estimated remaining fuel range can move differently from the distance you have travelled.",
+    "keywords": "distance to empty, driving range estimate, fuel gauge, car instrument cluster",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why Table Tennis Doubles Players Take Turns Hitting the Ball",
+    "date": "2026-12-30",
+    "url": "table-tennis-doubles-serve-diagonal-rally-player-order.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Follow the diagonal service and alternating hit sequence in standard ITTF doubles.",
+    "keywords": "table tennis doubles, ITTF, diagonal service, alternating returns, serve order",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "Why Kubo Notices Shiraishi in Volume 1",
     "date": "2026-12-30",
     "url": "kubo-wont-let-me-be-invisible-volume-one-guide.html",
