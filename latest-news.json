@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "Why Kubo Notices Shiraishi in Volume 1",
+    "date": "2026-12-30",
+    "url": "kubo-wont-let-me-be-invisible-volume-one-guide.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Nene Yukimori’s school comedy about an overlooked classmate and the girl who notices him.",
+    "keywords": "Kubo Won’t Let Me Be Invisible, Nene Yukimori, manga, school comedy",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why a High-Angle Shot Changes How We Read a Scene",
+    "date": "2026-12-30",
+    "url": "film-high-angle-shot-looking-down-perspective.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Explore how looking down on a subject changes the feeling of scale, vulnerability and context.",
+    "keywords": "high angle shot, cinematography, camera placement, movie composition",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Technology",
+    "title": "How Sticky Keys Make Windows Shortcuts Easier",
+    "date": "2026-12-30",
+    "url": "windows-11-sticky-keys-sequential-shortcuts.html",
+    "alt": "Insight Forge Technology section illustration",
+    "description": "Use Windows accessibility settings to perform combinations like Ctrl+S without holding several keys at the same time.",
+    "keywords": "Windows 11 Sticky Keys, accessibility, keyboard shortcuts, modifier keys",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "Why a Comet Can Have Two Different Tails",
+    "date": "2026-12-30",
+    "url": "comets-dust-tail-ion-tail-different-directions.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Learn why dust and charged gas released from a comet can form visibly different streams.",
+    "keywords": "comet dust tail, ion tail, solar wind, radiation pressure, astronomy",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How to Download PS5 Game Updates Without Closing a Suspended Game",
+    "date": "2026-12-30",
+    "url": "ps5-automatic-game-update-download-install-rest-mode.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Separate automatic downloads from automatic installation on PlayStation 5 when you want to resume later.",
+    "keywords": "PS5 automatic updates, rest mode, game downloads, suspended game",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "Why Instant and Average Mileage Tell Different Stories",
+    "date": "2026-12-30",
+    "url": "car-instantaneous-average-fuel-economy-display.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Understand the difference between momentary fuel economy and the longer-term average on a car’s instrument panel.",
+    "keywords": "instantaneous fuel consumption, average mileage, km per litre, trip computer, Maruti Suzuki",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "When Does Touching the Net Become a Fault in Volleyball?",
+    "date": "2026-12-30",
+    "url": "indoor-volleyball-net-touch-player-ball-fault.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "A straightforward guide to the difference between player contact and a ball brushing the net under FIVB indoor rules.",
+    "keywords": "volleyball net touch, FIVB indoor volleyball rules, antennae, net fault",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "What to Notice in The Girl I Like Forgot Her Glasses, Volume 1",
     "date": "2026-12-30",
     "url": "girl-i-like-forgot-her-glasses-volume-one-reading-guide.html",
