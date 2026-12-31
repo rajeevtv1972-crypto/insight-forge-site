@@ -1,6 +1,76 @@
 [
   {
     "category": "Anime",
+    "title": "How Yona of the Dawn Begins Its Fantasy Adventure",
+    "date": "2026-12-31",
+    "url": "yona-of-the-dawn-volume-one-princess-fantasy.html",
+    "alt": "Insight Forge Anime section illustration",
+    "description": "A spoiler-free guide to Mizuho Kusanagi’s opening manga volume and its changing world.",
+    "keywords": "Yona of the Dawn, Mizuho Kusanagi, shojo manga, fantasy",
+    "image": "image/latest-anime.svg"
+  },
+  {
+    "category": "Movies",
+    "title": "Why Filmmakers Put the Camera Below a Character",
+    "date": "2026-12-31",
+    "url": "film-low-angle-shots-perspective.html",
+    "alt": "Insight Forge Movies section illustration",
+    "description": "Learn how a low-angle shot changes the relationship between a viewer and the subject.",
+    "keywords": "low-angle shot, cinematography, camera perspective, filmmaking",
+    "image": "image/latest-movies.svg"
+  },
+  {
+    "category": "Tech",
+    "title": "When Windows 11 Filter Keys Can Help With Typing",
+    "date": "2026-12-31",
+    "url": "windows-11-filter-keys-repeated-keystrokes.html",
+    "alt": "Insight Forge Tech section illustration",
+    "description": "Adjust keyboard sensitivity to reduce unintended brief or repeated key presses.",
+    "keywords": "Windows 11, Filter Keys, keyboard accessibility, typing",
+    "image": "image/latest-tech.svg"
+  },
+  {
+    "category": "Space",
+    "title": "What Titania’s Long Valleys Reveal About Uranus’s Largest Moon",
+    "date": "2026-12-31",
+    "url": "uranus-titania-fault-valleys-voyager.html",
+    "alt": "Insight Forge Space section illustration",
+    "description": "Voyager 2 photographs show evidence that Titania’s icy crust once changed shape.",
+    "keywords": "Titania, Uranus, Voyager 2, fault valleys, icy moons",
+    "image": "image/latest-space.svg"
+  },
+  {
+    "category": "Gaming",
+    "title": "How One DualSense Controller Can Remember Four Devices",
+    "date": "2026-12-31",
+    "url": "dualsense-four-bluetooth-pairing-slots.html",
+    "alt": "Insight Forge Gaming section illustration",
+    "description": "Use the Bluetooth pairing slots on a supported updated DualSense controller to move between devices.",
+    "keywords": "DualSense, PS5, Bluetooth, multiple devices, controller slots",
+    "image": "image/latest-gaming.svg"
+  },
+  {
+    "category": "Automobile",
+    "title": "What the Gear-Shift Arrow on a Manual Car Means",
+    "date": "2026-12-31",
+    "url": "manual-car-gear-shift-recommendation-arrow.html",
+    "alt": "Insight Forge Automobile section illustration",
+    "description": "Distinguish a suggested gear from a display of the gear actually selected.",
+    "keywords": "gear shift indicator, manual transmission, instrument cluster, driving",
+    "image": "image/latest-automobile.svg"
+  },
+  {
+    "category": "Sports",
+    "title": "Why a Tied Cricket Match Is Not the Same as a Draw",
+    "date": "2026-12-31",
+    "url": "cricket-tie-versus-draw-law-sixteen.html",
+    "alt": "Insight Forge Sports section illustration",
+    "description": "Understand the difference between equal completed scores and a match that ends without a decisive result.",
+    "keywords": "cricket rules, tie, draw, MCC Law 16, Test cricket",
+    "image": "image/latest-sports.svg"
+  },
+  {
+    "category": "Anime",
     "title": "What Makes A Galaxy Next Door Volume 1 an Unusual Romance",
     "date": "2026-12-30",
     "url": "a-galaxy-next-door-volume-one-manga-family-work.html",
